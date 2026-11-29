@@ -1502,7 +1502,7 @@
     "correct_name": "力積電",
     "confidence": "high",
     "max_score": 97,
-    "observations": 149,
+    "observations": 150,
     "distinct_videos": 0,
     "video_ids": [],
     "evidence": [
@@ -1547,7 +1547,7 @@
         "text_similarity": 0.333
       }
     ],
-    "updated_at": "2026-11-28T22:38:11"
+    "updated_at": "2026-11-29T22:56:07"
   },
   "創造力|3443": {
     "confidence": "high",
@@ -13946,5 +13946,60 @@
       }
     ],
     "updated_at": "2026-11-27T01:08:34"
+  },
+  "檯光電|2383": {
+    "wrong_keyword": "檯光電",
+    "correct_code": "2383",
+    "correct_name": "台光電",
+    "confidence": "high",
+    "max_score": 100,
+    "observations": 1,
+    "distinct_videos": 1,
+    "video_ids": [
+      "53a4f16e-95ac-4013-a353-25b8f19ed171"
+    ],
+    "evidence": [
+      {
+        "video_id": "53a4f16e-95ac-4013-a353-25b8f19ed171",
+        "channel": "韭菜畢業班",
+        "date": "2026-11-29",
+        "title": "EP279 | 台股震盪不止！拆解馬斯克從地面算力到太空 AI 的布局，台灣誰能受惠？",
+        "source": "full_video_validator",
+        "score": 100,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance<=1",
+          "phonetic_top1",
+          "stock_context"
+        ],
+        "context": "那Space的話就是雲端 或是軌道上面的這個算力的這一塊 還有他的心鍊這一塊 兩個合在一起的話 基本上就是一個完全是 閉環的一個生態系 算是蠻不錯的 那我覺得這邊可以提到兩家公司 第一家公司的話就是檯光電 那檯光電在法說會的時候 其實也有直接提到 就是他有參與到 S公司 他講S公司的 這個一個太空AI運算的這一塊 早期開發 因為裡面其實還是會用到一些運算板 或是說交換機材料 那這個交換機材料跟運算板的話 他等級是M8等級起跳 那其實我們之前就有跟各位聊過 就是ANGEL目前其實到2027年 他才有可能會到雙位數佔比 目前的話都是個位數佔比 那這一個陳數的話 一下子可能就會直接超過80成 那這個"
+      }
+    ],
+    "phonetic_candidates": [
+      {
+        "code": "2383",
+        "name": "台光電",
+        "score": 0.883,
+        "phonetic_similarity": 1.0,
+        "text_similarity": 0.667
+      },
+      {
+        "code": "3441",
+        "name": "聯一光電",
+        "score": 0.652,
+        "phonetic_similarity": 0.733,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "5220",
+        "name": "萬達光電",
+        "score": 0.639,
+        "phonetic_similarity": 0.714,
+        "text_similarity": 0.5
+      }
+    ],
+    "updated_at": "2026-11-29T23:04:48"
   }
 }
