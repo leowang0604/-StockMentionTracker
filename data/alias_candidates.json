@@ -1502,7 +1502,7 @@
     "correct_name": "力積電",
     "confidence": "high",
     "max_score": 97,
-    "observations": 151,
+    "observations": 152,
     "distinct_videos": 0,
     "video_ids": [],
     "evidence": [
@@ -1547,7 +1547,7 @@
         "text_similarity": 0.333
       }
     ],
-    "updated_at": "2026-12-01T07:20:16"
+    "updated_at": "2026-12-02T14:11:18"
   },
   "創造力|3443": {
     "confidence": "high",
@@ -7854,10 +7854,17 @@
     "wrong_keyword": "轟害"
   },
   "連發|1459": {
-    "confidence": "high",
+    "wrong_keyword": "連發",
     "correct_code": "1459",
     "correct_name": "聯發",
-    "distinct_videos": 1,
+    "confidence": "high",
+    "max_score": 100,
+    "observations": 2,
+    "distinct_videos": 2,
+    "video_ids": [
+      "6995f34d-cf5d-4bee-bf22-4a37e538e42a",
+      "bf6d3544-a101-4050-bd3c-acfe9708a17f"
+    ],
     "evidence": [
       {
         "channel": "財女珍妮",
@@ -7875,38 +7882,49 @@
         "source": "phonetic-discovery",
         "title": "2026/09/01(二) 輝達(NVDA)砸35億美元投資聯發科，買什麼？",
         "video_id": "bf6d3544-a101-4050-bd3c-acfe9708a17f"
+      },
+      {
+        "video_id": "6995f34d-cf5d-4bee-bf22-4a37e538e42a",
+        "channel": "兆華與股惑仔",
+        "date": "2026-12-02",
+        "title": "EP1235｜聽證會帶點壓力，反彈7200點後回檔，這波融資沒跟，還會攻？巴菲特過世，指標在AI時代失靈，但經典觀念永受用！ft.選股教練 陳唯泰",
+        "source": "phonetic-discovery",
+        "score": 100,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance<=1",
+          "phonetic_top1",
+          "stock_context"
+        ],
+        "context": "就 等於利多 大家都知道就不是利多的意思 還有就是買股票的時候 你要有想像力 但是賣股票的時候 你必須要理性 要現實 這些也都是 可能不是量化 但是是一種哲學 我覺得大家可以 參考看看今天就變成 金句連發之 這個股貨仔 至少以這一次來說 我也認為股市它 因為上面蟲蟲套牢賣壓 真的大 還有就是一年被下三次 魂都被嚇掉了 要花一點時間回來 但是至少目前 蟲蟲沒有利課跟 像那天黃人勳回歸 蟲蟲利課 這個融資大增100多億 就隔天全部又給你吐掉的時候 融資又大減100多億 所以後來就 沒事了 他就不跟了 覺得有點被耍了 但是這樣的蟲蟲情況 我覺得反而是 可以比較謹慎樂觀的 那回檔 以形態來說 本來就長"
       }
     ],
-    "max_score": 100,
-    "observations": 1,
     "phonetic_candidates": [
       {
         "code": "1459",
         "name": "聯發",
-        "phonetic_similarity": 1,
         "score": 0.825,
+        "phonetic_similarity": 1.0,
         "text_similarity": 0.5
       },
       {
         "code": "2482",
         "name": "連宇",
-        "phonetic_similarity": 0.667,
         "score": 0.608,
+        "phonetic_similarity": 0.667,
         "text_similarity": 0.5
       },
       {
         "code": "2454",
         "name": "聯發科",
-        "phonetic_similarity": 0.75,
         "score": 0.604,
+        "phonetic_similarity": 0.75,
         "text_similarity": 0.333
       }
     ],
-    "updated_at": "2026-09-01T20:07:37",
-    "video_ids": [
-      "bf6d3544-a101-4050-bd3c-acfe9708a17f"
-    ],
-    "wrong_keyword": "連發"
+    "updated_at": "2026-12-02T14:52:17"
   },
   "連發科|2454": {
     "wrong_keyword": "連發科",
@@ -13828,11 +13846,12 @@
     "correct_code": "2321",
     "correct_name": "東訊",
     "confidence": "high",
-    "max_score": 95,
-    "observations": 1,
-    "distinct_videos": 1,
+    "max_score": 100,
+    "observations": 2,
+    "distinct_videos": 2,
     "video_ids": [
-      "5bd715f9-551b-49c9-a571-a4444b764ec0"
+      "5bd715f9-551b-49c9-a571-a4444b764ec0",
+      "6995f34d-cf5d-4bee-bf22-4a37e538e42a"
     ],
     "evidence": [
       {
@@ -13854,6 +13873,30 @@
         "override_reason": "phonetic_top1_needs_review",
         "original_code": "8050",
         "original_name": "廣積",
+        "phonetic_top_score": 0.613,
+        "phonetic_lead": 0.009000000000000008,
+        "needs_review": true
+      },
+      {
+        "video_id": "6995f34d-cf5d-4bee-bf22-4a37e538e42a",
+        "channel": "兆華與股惑仔",
+        "date": "2026-12-02",
+        "title": "EP1235｜聽證會帶點壓力，反彈7200點後回檔，這波融資沒跟，還會攻？巴菲特過世，指標在AI時代失靈，但經典觀念永受用！ft.選股教練 陳唯泰",
+        "source": "full_video_validator",
+        "score": 100,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance<=1",
+          "phonetic_top1",
+          "stock_context"
+        ],
+        "context": "像 其實真的今年上半年 我就是有點點 不知道該怎麼辦 因為 太多 他都北比太高的公司 他一直漲 其實我看了我也覺得毛毛的 但是我有堅持住 我自己的原則 我沒有那個時候去做追高 不管那時候是 CPU 廣東訊 或者是 ABF 載板 對 我其實沒有去追高這些股票 對 所以我覺得這部分 我覺得從這個巴貝特 他的這個投資哲學裡面 也算是 也算是給我很大的一個啟發 然後再來就是 大家很熟悉 就是當潮水什麼 退潮之後才知道 誰在羅用 對 這可以泛用到所有的 那個各行各業 還不是只有在投資市場 對 所以這個其實從這一波的回檔 回檔就可以感受到 就是有些個股真的回得好深 對 跌掉五成的 但又跌到 只有跌三成左右",
+        "override_kind": "phonetic",
+        "override_reason": "phonetic_top1_needs_review",
+        "original_code": "AVGO",
+        "original_name": "Broadcom",
         "phonetic_top_score": 0.613,
         "phonetic_lead": 0.009000000000000008,
         "needs_review": true
@@ -13882,7 +13925,7 @@
         "text_similarity": 0.333
       }
     ],
-    "updated_at": "2026-11-27T01:08:34"
+    "updated_at": "2026-12-02T14:52:22"
   },
   "核生堂|3026": {
     "wrong_keyword": "核生堂",
