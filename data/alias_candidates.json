@@ -1502,7 +1502,7 @@
     "correct_name": "力積電",
     "confidence": "high",
     "max_score": 97,
-    "observations": 152,
+    "observations": 153,
     "distinct_videos": 0,
     "video_ids": [],
     "evidence": [
@@ -1547,7 +1547,7 @@
         "text_similarity": 0.333
       }
     ],
-    "updated_at": "2026-12-02T14:11:18"
+    "updated_at": "2026-12-03T18:31:01"
   },
   "創造力|3443": {
     "confidence": "high",
@@ -1737,11 +1737,12 @@
     "correct_name": "昇達科",
     "confidence": "high",
     "max_score": 100,
-    "observations": 3,
-    "distinct_videos": 2,
+    "observations": 4,
+    "distinct_videos": 3,
     "video_ids": [
       "6d1e4799-6904-4211-bcdb-192153d0bbbe",
-      "7da1440e-8d1b-4454-905c-1f80b07afbb5"
+      "7da1440e-8d1b-4454-905c-1f80b07afbb5",
+      "dfc2b11e-03be-4a48-a0ff-e1bfb7ebd8a6"
     ],
     "evidence": [
       {
@@ -1804,6 +1805,28 @@
           "stock_context"
         ],
         "context": "表說 在短線上的一個操作上面 也許大家就可以從這方向 去尋找一些 可能在盤面上相對 他這一波修正在相對低檔區 然後最近這個 籌碼跟現營轉強的股票 也許大家可以留意到標的 像你看到今天所謂的 來得光電 升達科 這些所謂的低軌位線股票 是逆勢大盤往往走高的 那更不要提到 更強的資安股票 是全面新的量能漲停 那當然我覺得資安股 比較偏主力色彩 所以不建議大家說 用追的方式去做個佈局 但台灣我覺得有一些資安股 是具備它的一個優勢存在的 比方說像今天的中華資安 那這個是中華電信旗下的子公司 我覺得這種就是 你應該知道說 他背後的一個資金的實力 跟他的客戶 都是這些大客戶 那就會有一些環踏公道 像中華資安"
+      },
+      {
+        "video_id": "dfc2b11e-03be-4a48-a0ff-e1bfb7ebd8a6",
+        "channel": "兆華與股惑仔",
+        "date": "2026-12-03",
+        "title": "EP1236｜低點漸遠、情緒轉好，太空AI或地面AI，只是換個名字作夢，上漲族群都一樣！聰明錢已進駐，反彈快的優先選！ft.型男股神 陳威良",
+        "source": "full_video_validator",
+        "score": 100,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance<=1",
+          "phonetic_top1",
+          "stock_context",
+          "strong_sector_match"
+        ],
+        "context": "的回到 至少說平均值 在逐步的往所謂的 可能近年來的區間上援來做 靠攏 那我覺得大家第一個 就是你要有夢 夢想的一個意價 它會逐步的開始擴散出去 所以剛好在低軌衛星 這個時候發威 我覺得很重要 因為像升達科或來得光電 這些普遍來看都是 目前 如果就算用明年的預估一片 才看 這個前瞻本益比 都已經是超過50倍了 真的是非常貴 可是它還是能夠噴上漲停板 像今天升達科又拉了一根 對 那這個其實蠻好的 因為基本上就能夠讓整個 台股的本益比 能夠慢慢的恢復一點活力 那某種程度上來說 其實低軌衛星這個事實挺身而出 也有點 稍稍的去填補這個CPO的洞 因為原本台股 如果說到高本益比的代表性 大概會是CPO ",
+        "override_kind": "contextual",
+        "override_reason": "scoped_context_alias",
+        "original_code": "3004",
+        "original_name": "豐達科"
       }
     ],
     "phonetic_candidates": [
@@ -1829,7 +1852,7 @@
         "text_similarity": 0.333
       }
     ],
-    "updated_at": "2026-11-17T00:42:01"
+    "updated_at": "2026-12-03T18:52:39"
   },
   "南亞可|1303": {
     "confidence": "high",
