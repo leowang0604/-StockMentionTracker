@@ -1502,7 +1502,7 @@
     "correct_name": "力積電",
     "confidence": "high",
     "max_score": 97,
-    "observations": 154,
+    "observations": 155,
     "distinct_videos": 0,
     "video_ids": [],
     "evidence": [
@@ -1547,7 +1547,7 @@
         "text_similarity": 0.333
       }
     ],
-    "updated_at": "2026-12-04T23:34:34"
+    "updated_at": "2026-12-05T22:52:47"
   },
   "創造力|3443": {
     "confidence": "high",
@@ -14067,5 +14067,60 @@
       }
     ],
     "updated_at": "2026-11-29T23:04:48"
+  },
+  "基優|5452": {
+    "wrong_keyword": "基優",
+    "correct_code": "5452",
+    "correct_name": "佶優",
+    "confidence": "high",
+    "max_score": 100,
+    "observations": 1,
+    "distinct_videos": 1,
+    "video_ids": [
+      "b7cb0ed8-8e5a-4c8f-9f22-5bc081865a8b"
+    ],
+    "evidence": [
+      {
+        "video_id": "b7cb0ed8-8e5a-4c8f-9f22-5bc081865a8b",
+        "channel": "兆華與股惑仔",
+        "date": "2026-12-05",
+        "title": "EP1238｜今年3次大跌，用技術面操作最能躲過？黃仁勳事件未平息，反彈7000點能放心嗎？這些股票已經表態！ft.朱家泓. 林穎",
+        "source": "phonetic-discovery",
+        "score": 100,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance<=1",
+          "phonetic_top1",
+          "stock_context"
+        ],
+        "context": "其實很多多頭股票 這些就可以優先了 我們就可以優先去鎖股操作 而且這些剛才這個林老師也講 這是國安基金買的股票 所以你也放棄 因為國安基金買的價錢跟你差不多 也在這個地方 所以大家現在可以優先考慮說 基優的股票 超跌的股票 然後做打底的股票 這時候你就可以開始來做了 我們原先是要往下佈局 現在就要打底佈局 在打底的時候 你就先買一張多頭確認 你在往上加碼 我們的技術面符合條件 你在慢慢往上做 因為在底部就這兩個狀況 一個就是繼續跌 一個就是不跌了 我想我們應該現在要往不跌的 股票去找 好的不跌的股票非常多 剛才講的大家都知道這些股票 還有很多像 像文報也是一樣 連續漲停 像跌得很深的 華邦電腦"
+      }
+    ],
+    "phonetic_candidates": [
+      {
+        "code": "5452",
+        "name": "佶優",
+        "score": 0.825,
+        "phonetic_similarity": 1.0,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "3176",
+        "name": "基亞",
+        "score": 0.565,
+        "phonetic_similarity": 0.6,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "3356",
+        "name": "奇偶",
+        "score": 0.52,
+        "phonetic_similarity": 0.8,
+        "text_similarity": 0.0
+      }
+    ],
+    "updated_at": "2026-12-05T23:16:02"
   }
 }
