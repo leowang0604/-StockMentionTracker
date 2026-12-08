@@ -1502,7 +1502,7 @@
     "correct_name": "力積電",
     "confidence": "high",
     "max_score": 97,
-    "observations": 156,
+    "observations": 157,
     "distinct_videos": 0,
     "video_ids": [],
     "evidence": [
@@ -1547,7 +1547,7 @@
         "text_similarity": 0.333
       }
     ],
-    "updated_at": "2026-12-06T22:58:41"
+    "updated_at": "2026-12-08T05:29:34"
   },
   "創造力|3443": {
     "confidence": "high",
@@ -14122,5 +14122,227 @@
       }
     ],
     "updated_at": "2026-12-05T23:16:02"
+  },
+  "安機資訊|6690": {
+    "wrong_keyword": "安機資訊",
+    "correct_code": "6690",
+    "correct_name": "安碁資訊",
+    "confidence": "high",
+    "max_score": 80,
+    "observations": 1,
+    "distinct_videos": 1,
+    "video_ids": [
+      "a2597336-869e-438f-8329-2f1aa32595ef"
+    ],
+    "evidence": [
+      {
+        "video_id": "a2597336-869e-438f-8329-2f1aa32595ef",
+        "channel": "兆華與股惑仔",
+        "date": "2026-12-07",
+        "title": "EP1239｜輝達財報不確定，訂單真延遲？國安加碼沒過關，台股難敵情緒亞洲最慘，失守年線！大跌大漲盤的操作節奏？ft.題材獵人 林漢偉",
+        "source": "phonetic-discovery",
+        "score": 80,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance<=1",
+          "phonetic_top1",
+          "stock_context",
+          "strong_sector_mismatch"
+        ],
+        "context": "經要的IP 的細緻材的設計 那這個會是未來 大家在所謂的後量子密碼 時代非常重要的 就是你要辨識 你相關的資料 透過這種所謂數位經要的晶片 來做一個物理性的一個防渡 那另外也可以看到 今天類似所謂的 安機資訊 相關的一些資安股 甚至說有一些工業電腦股票 也開始轉強 有一些網路設備的股票 也開始轉強 甚至大家可以看到 今天機體股票有兩檔股票拉尾盤 一檔是所謂的華邦電 那華邦電為什麼拉尾盤 因為華邦電它是 我們大概全球首家 有做到後量子密碼 這個相關認證的一個 快閃機體的廠商 那另外今天拉尾盤是群聯 那群聯為什麼拉 因為它現在是全球 大概所謂的開機系統裡面 相關的所謂的一個 IC設計的一個龍頭 它"
+      }
+    ],
+    "phonetic_candidates": [
+      {
+        "code": "6690",
+        "name": "安碁資訊",
+        "score": 0.84,
+        "phonetic_similarity": 0.889,
+        "text_similarity": 0.75
+      },
+      {
+        "code": "6938",
+        "name": "藍新資訊",
+        "score": 0.648,
+        "phonetic_similarity": 0.727,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "6697",
+        "name": "東捷資訊",
+        "score": 0.608,
+        "phonetic_similarity": 0.667,
+        "text_similarity": 0.5
+      }
+    ],
+    "updated_at": "2026-12-08T05:45:10"
+  },
+  "是放|6561": {
+    "wrong_keyword": "是放",
+    "correct_code": "6561",
+    "correct_name": "是方",
+    "confidence": "high",
+    "max_score": 95,
+    "observations": 1,
+    "distinct_videos": 1,
+    "video_ids": [
+      "a2597336-869e-438f-8329-2f1aa32595ef"
+    ],
+    "evidence": [
+      {
+        "video_id": "a2597336-869e-438f-8329-2f1aa32595ef",
+        "channel": "兆華與股惑仔",
+        "date": "2026-12-07",
+        "title": "EP1239｜輝達財報不確定，訂單真延遲？國安加碼沒過關，台股難敵情緒亞洲最慘，失守年線！大跌大漲盤的操作節奏？ft.題材獵人 林漢偉",
+        "source": "phonetic-discovery",
+        "score": 95,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance<=1",
+          "phonetic_top1"
+        ],
+        "context": "有題材性的 那現行為是多頭的 那有一些所謂的 族群性的股票 我覺得可能有一些短打的機會 好 這個 最近我有發現 有些銀行都有推定存的專案 哇 你想到這個上面來了 但是這個銀行真的缺錢 因為現在放款真的是放到銀行 自己都沒有錢了 所以有些定存的專案 我看都有大概2.2 2.3%的一個利率 當然定存是最保守的方式 那我是覺得如果 真的很擔心 也可以一部分放在這裡 因為也有人最近 就真的頻頻問我再勸 這卻現在缺點當然就是 因為這個還是要有可能升息 雖然12月升完之後 看看明年的點贈圖 為什麼說禮拜四是一個轉折 因為12月升息是板上叮叮的 這個不用想了 這肯定一碼就百分九幾了 不升的話真的是很詭異了 "
+      }
+    ],
+    "phonetic_candidates": [
+      {
+        "code": "6561",
+        "name": "是方",
+        "score": 0.825,
+        "phonetic_similarity": 1.0,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "2065",
+        "name": "世豐",
+        "score": 0.557,
+        "phonetic_similarity": 0.857,
+        "text_similarity": 0.0
+      },
+      {
+        "code": "6782",
+        "name": "視陽",
+        "score": 0.557,
+        "phonetic_similarity": 0.857,
+        "text_similarity": 0.0
+      }
+    ],
+    "updated_at": "2026-12-08T05:45:12"
+  },
+  "士指|1903": {
+    "wrong_keyword": "士指",
+    "correct_code": "1903",
+    "correct_name": "士紙",
+    "confidence": "high",
+    "max_score": 100,
+    "observations": 1,
+    "distinct_videos": 1,
+    "video_ids": [
+      "ca001983-ec6b-488a-bb1c-56f394a41aa4"
+    ],
+    "evidence": [
+      {
+        "video_id": "ca001983-ec6b-488a-bb1c-56f394a41aa4",
+        "channel": "財女珍妮",
+        "date": "2026-12-07",
+        "title": "2026/12/07(一) OpenAI成長放緩，費半又要崩？",
+        "source": "phonetic-discovery",
+        "score": 100,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance<=1",
+          "phonetic_top1",
+          "stock_context"
+        ],
+        "context": "特別久 好 那不管怎麼樣嘛 那現在整個報導 或者是很多相關的 研究機構 他們也有指出來 他們就是說 市場的反應就是覺得很不OK啊 所以導致的消費者啊 企業客戶支出未能如預期那樣增長 然後他說多位知情人士指出呢 這個狀況嚴重了 影響了公司的銷售表現 尤其是在剛剛結束的第三季 當時的業績呢 才剛有起色而已 就是之前大家還覺得 欸 GPD 好像變得很聰明了嘛 GPD 好像變得蠻厲害的 好像有一點 想要碾壓對手的感覺 結果現在呢 又有一種被反超的感覺了 那其他呢 包括金融時報也報導說 Open AI 這一輪的募資呢 目標從300億美元降到最多200億 估值也是從1.4兆 去降到了1.25兆 那想其他的"
+      }
+    ],
+    "phonetic_candidates": [
+      {
+        "code": "1903",
+        "name": "士紙",
+        "score": 0.825,
+        "phonetic_similarity": 1.0,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "5324",
+        "name": "士開",
+        "score": 0.608,
+        "phonetic_similarity": 0.667,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "1503",
+        "name": "士電",
+        "score": 0.454,
+        "phonetic_similarity": 0.429,
+        "text_similarity": 0.5
+      }
+    ],
+    "updated_at": "2026-12-08T06:05:13"
+  },
+  "偽創|3231": {
+    "wrong_keyword": "偽創",
+    "correct_code": "3231",
+    "correct_name": "緯創",
+    "confidence": "high",
+    "max_score": 100,
+    "observations": 1,
+    "distinct_videos": 1,
+    "video_ids": [
+      "ca001983-ec6b-488a-bb1c-56f394a41aa4"
+    ],
+    "evidence": [
+      {
+        "video_id": "ca001983-ec6b-488a-bb1c-56f394a41aa4",
+        "channel": "財女珍妮",
+        "date": "2026-12-07",
+        "title": "2026/12/07(一) OpenAI成長放緩，費半又要崩？",
+        "source": "full_video_validator",
+        "score": 100,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance<=1",
+          "phonetic_top1",
+          "stock_context",
+          "weak_sector_match",
+          "strong_sector_match"
+        ],
+        "context": "了之後呢 台灣的伺服器廠 其實也在11月中的時候 就開始暫停 對這五國出口AI的伺服器 那包括了 可能像華碩啊 季家這一類 他可能還有一些 東南亞的訂單沒有出完嘛 然後他們在幫客戶去申請許可 但是像是偽創啊 或者是像 鴻海啊這一類公司 他們都有說 我們是直接出貨給 NVIDIA 或者是一些美系的客戶 所以他們的影響呢 其實是比較小的 然後再加上上個禮拜 大家可以看到鴻海 它在這個 第四季的這個表現 就是營收的一個表現 其實也是表現得還蠻好的 就是有優於整個市場的預期 那公司也表示說 到2027年呢 其實AI的需求都還是非常的強勁 有信心呢 可以達到雙位數的成長 台股在這一波下殺之後啊 我覺得很"
+      }
+    ],
+    "phonetic_candidates": [
+      {
+        "code": "3231",
+        "name": "緯創",
+        "score": 0.825,
+        "phonetic_similarity": 1.0,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "6722",
+        "name": "輝創",
+        "score": 0.681,
+        "phonetic_similarity": 0.778,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "8016",
+        "name": "矽創",
+        "score": 0.681,
+        "phonetic_similarity": 0.778,
+        "text_similarity": 0.5
+      }
+    ],
+    "updated_at": "2026-12-08T06:05:22"
   }
 }
