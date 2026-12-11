@@ -1502,7 +1502,7 @@
     "correct_name": "力積電",
     "confidence": "high",
     "max_score": 97,
-    "observations": 159,
+    "observations": 160,
     "distinct_videos": 0,
     "video_ids": [],
     "evidence": [
@@ -1547,7 +1547,7 @@
         "text_similarity": 0.333
       }
     ],
-    "updated_at": "2026-12-10T06:28:14"
+    "updated_at": "2026-12-11T08:15:36"
   },
   "創造力|3443": {
     "confidence": "high",
@@ -13054,9 +13054,10 @@
     "correct_name": "博弘",
     "confidence": "high",
     "max_score": 100,
-    "observations": 1,
-    "distinct_videos": 1,
+    "observations": 2,
+    "distinct_videos": 2,
     "video_ids": [
+      "b2d68b64-bdb7-4b48-ae0d-f01076a9e47e",
       "ee1a310a-4dc0-4c84-8ae5-67cceafce51e"
     ],
     "evidence": [
@@ -13076,6 +13077,29 @@
           "stock_context"
         ],
         "context": "會被下修 所以我覺得昨天半導體 其實在疊這個 但是你說它是不是真的造成 基本面的繁裝 我覺得沒有 而且如果大家去看一下 半導體現在有一些公司 它的一個估值的話 其實我覺得它的估值 像是Avida 像是博童 都已經到了20倍以下了 我覺得這個就是時間的問題而已 那我昨天也有看到有聽眾 在我的YouTube下面的影片留言 就說那像美光啊 或者是一些存儲啊 他們現在的本益比 其實也是超級低嘛 那為什麼這一類的公司 它的跌幅就那麼慘了 其實大家要知道 如果今天是像Avida 博童這一類 他們是屬於IC設計嘛 屬於這種 青資產的公司 而且他們的產品呢 其實比較不是那種標準化的 通常我們在看 股票的時候 ",
+        "override_kind": "phonetic",
+        "override_reason": "clear_phonetic_winner",
+        "original_code": "AVGO",
+        "original_name": "Broadcom",
+        "phonetic_top_score": 0.717,
+        "phonetic_lead": 0.25299999999999995
+      },
+      {
+        "video_id": "b2d68b64-bdb7-4b48-ae0d-f01076a9e47e",
+        "channel": "財女珍妮",
+        "date": "2026-12-11",
+        "title": "2026/12/11(五)  AI缺錢了，資料中心開始停？",
+        "source": "full_video_validator",
+        "score": 100,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance<=1",
+          "phonetic_top1",
+          "stock_context"
+        ],
+        "context": "股票 也一樣會被通殺 所以不是你今天 你買防禦類股 你就不會賠錢 你今天就算 你買還是防禦類股 但是你買到一個很貴的價格 再劇你買到一個很貴的價格 你一樣有可能是賠錢的 那昨天萬紅從中一點綠 大概就是博童 因為昨天博童繳出了一份 還不錯的財報 所以呢 上漲了2%左右 拜託 他一度是上漲7%以上 7% 8%以上 所以所有的股票 都是在開盤的時候 都是先衝一波 然後就開始慢慢的下殺了 然後到最後 就是大家可以看到一片紅海 就是你早上起床的時候 老實說我早上起床的時候 看到App 那個這個訊息 或者是看到整個盤面的 這個表現的時候 我會整個殺掉 我想說我昨天去睡覺的時候 不是感覺好像還好嗎 對不對 ",
         "override_kind": "phonetic",
         "override_reason": "clear_phonetic_winner",
         "original_code": "AVGO",
@@ -13107,7 +13131,7 @@
         "text_similarity": 0.0
       }
     ],
-    "updated_at": "2026-11-05T22:46:41"
+    "updated_at": "2026-12-11T08:45:28"
   },
   "安基|6477": {
     "wrong_keyword": "安基",
@@ -14294,9 +14318,10 @@
     "correct_name": "緯創",
     "confidence": "high",
     "max_score": 100,
-    "observations": 1,
-    "distinct_videos": 1,
+    "observations": 2,
+    "distinct_videos": 2,
     "video_ids": [
+      "065238d7-28ed-492a-a77e-78d5abb3245b",
       "ca001983-ec6b-488a-bb1c-56f394a41aa4"
     ],
     "evidence": [
@@ -14318,6 +14343,23 @@
           "strong_sector_match"
         ],
         "context": "了之後呢 台灣的伺服器廠 其實也在11月中的時候 就開始暫停 對這五國出口AI的伺服器 那包括了 可能像華碩啊 季家這一類 他可能還有一些 東南亞的訂單沒有出完嘛 然後他們在幫客戶去申請許可 但是像是偽創啊 或者是像 鴻海啊這一類公司 他們都有說 我們是直接出貨給 NVIDIA 或者是一些美系的客戶 所以他們的影響呢 其實是比較小的 然後再加上上個禮拜 大家可以看到鴻海 它在這個 第四季的這個表現 就是營收的一個表現 其實也是表現得還蠻好的 就是有優於整個市場的預期 那公司也表示說 到2027年呢 其實AI的需求都還是非常的強勁 有信心呢 可以達到雙位數的成長 台股在這一波下殺之後啊 我覺得很"
+      },
+      {
+        "video_id": "065238d7-28ed-492a-a77e-78d5abb3245b",
+        "channel": "兆華與股惑仔",
+        "date": "2026-12-10",
+        "title": "EP1242｜升息了、輝達10Q財報交了，心裡石頭放一半，沒有更壞就是好？高息股變多、成交量變少，屬於內資的好時間！ft.選股教練 陳唯泰",
+        "source": "phonetic-discovery",
+        "score": 100,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance<=1",
+          "phonetic_top1",
+          "stock_context"
+        ],
+        "context": "200多 那漲到180 我就覺得 如果漲到180 已經有點太離譜了 我就下車 後面漲到260 怎麼會這樣 那時候有超級多 這類型的股票是這樣漲的 而他們本來都叫做高息股 那更黃潤 我們最常提到的廣達 偽創 都是那種後來漲了 3、4倍上去以上 那本來都是高息股 本來你會覺得偽創 40塊到60塊 就沒有什麼好做的 結果我沒有想到 會不到160到200 偽創還算漲得少的 偽創還算漲得少的 然後圍影 圍影以前也就是 高貨利的公司 可是誰會知道圍影 最後會漲到 儲權錢 6、7千塊錢 這想都沒想過 我說以前我們很容易 用這樣的想法去判斷 可是AI時代來的時候 我們每一個人 都換了一個角色 就像維泰有時候來"
       }
     ],
     "phonetic_candidates": [
@@ -14343,7 +14385,7 @@
         "text_similarity": 0.5
       }
     ],
-    "updated_at": "2026-12-08T06:05:22"
+    "updated_at": "2026-12-11T08:36:43"
   },
   "力使|4923": {
     "wrong_keyword": "力使",
@@ -14399,5 +14441,298 @@
       }
     ],
     "updated_at": "2026-12-09T02:23:40"
+  },
+  "合醫|4743": {
+    "wrong_keyword": "合醫",
+    "correct_code": "4743",
+    "correct_name": "合一",
+    "confidence": "high",
+    "max_score": 100,
+    "observations": 1,
+    "distinct_videos": 1,
+    "video_ids": [
+      "2f68b59d-5e62-4019-a5ee-a0d6c4875e50"
+    ],
+    "evidence": [
+      {
+        "video_id": "2f68b59d-5e62-4019-a5ee-a0d6c4875e50",
+        "channel": "兆華與股惑仔",
+        "date": "2026-12-11",
+        "title": "EP1243｜還是怕融資困難這題！Nscale停建資料中心，輝達只租不售策略，台積電缺工缺料，未來半年停滯難免，如何應對？操盤手 黃豐凱",
+        "source": "phonetic-discovery",
+        "score": 100,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance<=1",
+          "phonetic_top1",
+          "stock_context",
+          "strong_sector_match"
+        ],
+        "context": "他掛牌的前提就是 他要有一個授權 他要拿到一個授權 他能夠掛牌 所以你就知道說 你基本上你就知道說 未來有一個授權 那他有授權之後才會掛牌 那接著是今天的合同課其實也很強 合同課也很強 那合同課就是做合醫藥的 那其實你就可以去留意 幫他做合醫藥代工的集成生技 他最近正在進牌 那我覺得這個進牌價格 非常的划算 因為他前一次的憲針是半四十六 他這一次進牌居然只用三十幾塊進牌 所以我覺得佛心來的 因為你可以知道 合醫藥這東西 一定也是未來的趨勢 未來的趨勢 只是像齊成生目前比較做的 或是偏嫌癮之類的 未來如果他的合醫藥可以自帶合種 那個估值就完全不一樣 就更高了 而且他現在有個全球 全台最大的一個直"
+      }
+    ],
+    "phonetic_candidates": [
+      {
+        "code": "4743",
+        "name": "合一",
+        "score": 0.825,
+        "phonetic_similarity": 1.0,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "1618",
+        "name": "合機",
+        "score": 0.663,
+        "phonetic_similarity": 0.75,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "8937",
+        "name": "合騏*",
+        "score": 0.663,
+        "phonetic_similarity": 0.75,
+        "text_similarity": 0.5
+      }
+    ],
+    "updated_at": "2026-12-11T08:24:28"
+  },
+  "河龍科|7799": {
+    "wrong_keyword": "河龍科",
+    "correct_code": "7799",
+    "correct_name": "禾榮科",
+    "confidence": "high",
+    "max_score": 97,
+    "observations": 1,
+    "distinct_videos": 1,
+    "video_ids": [
+      "2f68b59d-5e62-4019-a5ee-a0d6c4875e50"
+    ],
+    "evidence": [
+      {
+        "video_id": "2f68b59d-5e62-4019-a5ee-a0d6c4875e50",
+        "channel": "兆華與股惑仔",
+        "date": "2026-12-11",
+        "title": "EP1243｜還是怕融資困難這題！Nscale停建資料中心，輝達只租不售策略，台積電缺工缺料，未來半年停滯難免，如何應對？操盤手 黃豐凱",
+        "source": "full_video_validator",
+        "score": 97,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance=2",
+          "phonetic_top1",
+          "stock_context"
+        ],
+        "context": "技股 他們開始出來抵擋 就說 這個 有AS的時候 我們生技都在那邊比哀 沒錯 沒有Ai 總該我們生技要開始怎麼樣 活跳跳的 所以你看這幾天 其實生技股就有一些公司 就特別的強 包括像我們之前提過的 像河龍科 像浩鼎 也基本上 這些都特別的強 那除了這個以外 其實我覺得還可以留意的就是 我先跟大家講過 就是你現在這個Ai 羊群養太大了 所以一直有這個羊群 偷偷跑出去的問題 就是這個柵欄 都沒有做好 你說資安的部分 對都沒有做好 那因為其實這過去的兩三年 其實資安公司很辛苦的 因為大型的公司 基本上都把資本支出 放在投Ai上面 沒有在投資安 所以他們覺得 好像 羊可以繼續養 原本的柵欄就夠了 但是",
+        "override_kind": "phonetic",
+        "override_reason": "clear_phonetic_winner",
+        "original_code": "1783",
+        "original_name": "和康生",
+        "phonetic_top_score": 0.685,
+        "phonetic_lead": 0.135
+      }
+    ],
+    "phonetic_candidates": [
+      {
+        "code": "7799",
+        "name": "禾榮科",
+        "score": 0.685,
+        "phonetic_similarity": 0.875,
+        "text_similarity": 0.333
+      },
+      {
+        "code": "6855",
+        "name": "數泓科",
+        "score": 0.55,
+        "phonetic_similarity": 0.667,
+        "text_similarity": 0.333
+      },
+      {
+        "code": "4989",
+        "name": "榮科",
+        "score": 0.523,
+        "phonetic_similarity": 0.625,
+        "text_similarity": 0.333
+      }
+    ],
+    "updated_at": "2026-12-11T08:24:36"
+  },
+  "利忘|3529": {
+    "wrong_keyword": "利忘",
+    "correct_code": "3529",
+    "correct_name": "力旺",
+    "confidence": "high",
+    "max_score": 82,
+    "observations": 1,
+    "distinct_videos": 1,
+    "video_ids": [
+      "2f68b59d-5e62-4019-a5ee-a0d6c4875e50"
+    ],
+    "evidence": [
+      {
+        "video_id": "2f68b59d-5e62-4019-a5ee-a0d6c4875e50",
+        "channel": "兆華與股惑仔",
+        "date": "2026-12-11",
+        "title": "EP1243｜還是怕融資困難這題！Nscale停建資料中心，輝達只租不售策略，台積電缺工缺料，未來半年停滯難免，如何應對？操盤手 黃豐凱",
+        "source": "full_video_validator",
+        "score": 82,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance=2",
+          "phonetic_top1"
+        ],
+        "context": "盤中很多人都有出到跌庭 但最後利忘是只有跌3%多 對 因為其實你看外資 其實就已經在買了 因為分盤交易對頭刑相對是比較不利的 所以頭刑可能暫時就縮手了 那你勢必分盤交易結束之後 它就會回來買 接著是看利忘 其實利忘是最明顯的 就是我剛剛講的 目前所有的網路的網安的攻擊問題 其實目前主要能夠對應上 其實是利端 並不是利忘 因為利忘其實是在後量值的部分 後量值 就是說 當這個未來比特幣 可能會被量值電腦攻擊 網路上有寫說 大概需要7台的量值電腦 是誰那麼無聊 花7台量值電腦的規模 去攻擊一個比特幣 我想應該沒有人做這件事情 但如果說 今天攻擊比特幣 我有很大的暴力 那可能 例如說有人放空比特幣 然",
+        "override_kind": "phonetic",
+        "override_reason": "clear_phonetic_winner",
+        "original_code": "6245",
+        "original_name": "立端",
+        "phonetic_top_score": 0.65,
+        "phonetic_lead": 0.10799999999999998
+      }
+    ],
+    "phonetic_candidates": [
+      {
+        "code": "3529",
+        "name": "力旺",
+        "score": 0.65,
+        "phonetic_similarity": 1.0,
+        "text_similarity": 0.0
+      },
+      {
+        "code": "6242",
+        "name": "立康",
+        "score": 0.542,
+        "phonetic_similarity": 0.833,
+        "text_similarity": 0.0
+      },
+      {
+        "code": "4426",
+        "name": "利勤",
+        "score": 0.5,
+        "phonetic_similarity": 0.5,
+        "text_similarity": 0.5
+      }
+    ],
+    "updated_at": "2026-12-11T08:24:36"
+  },
+  "安基生技|1294": {
+    "wrong_keyword": "安基生技",
+    "correct_code": "1294",
+    "correct_name": "漢田生技",
+    "confidence": "high",
+    "max_score": 82,
+    "observations": 1,
+    "distinct_videos": 1,
+    "video_ids": [
+      "2f68b59d-5e62-4019-a5ee-a0d6c4875e50"
+    ],
+    "evidence": [
+      {
+        "video_id": "2f68b59d-5e62-4019-a5ee-a0d6c4875e50",
+        "channel": "兆華與股惑仔",
+        "date": "2026-12-11",
+        "title": "EP1243｜還是怕融資困難這題！Nscale停建資料中心，輝達只租不售策略，台積電缺工缺料，未來半年停滯難免，如何應對？操盤手 黃豐凱",
+        "source": "full_video_validator",
+        "score": 82,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance=2",
+          "phonetic_top1"
+        ],
+        "context": "這個金額大概有將近20億美金 那其實 所以從浩鼎就看到 其實他有幾家掛牌的公司 我舉幾家就是已經掛牌 然後最近比較領紅的股票 然後再看他有一些 未來你可以關注 例如說你看浩鼎的這個授權 就看到他一家叫安基生技 那這一家在明年就要掛牌了 那他掛牌的前提就是 他要有一個授權 他要拿到一個授權 他能夠掛牌 所以你就知道說 你基本上你就知道說 未來有一個授權 那他有授權之後才會掛牌 那接著是今天的合同課其實也很強 合同課也很強 那合同課就是做合醫藥的 那其實你就可以去留意 幫他做合醫藥代工的集成生技 他最近正在進牌 那我覺得這個進牌價格 非常的划算 因為他前一次的憲針是半四十六 他這一次進牌居然只用三",
+        "override_kind": "phonetic",
+        "override_reason": "phonetic_top1_needs_review",
+        "original_code": "6589",
+        "original_name": "台康生技",
+        "phonetic_top_score": 0.639,
+        "phonetic_lead": 0.014000000000000012,
+        "needs_review": true
+      }
+    ],
+    "phonetic_candidates": [
+      {
+        "code": "1294",
+        "name": "漢田生技",
+        "score": 0.639,
+        "phonetic_similarity": 0.714,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "6885",
+        "name": "全福生技",
+        "score": 0.625,
+        "phonetic_similarity": 0.692,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "1796",
+        "name": "金穎生技",
+        "score": 0.593,
+        "phonetic_similarity": 0.643,
+        "text_similarity": 0.5
+      }
+    ],
+    "updated_at": "2026-12-11T08:24:37"
+  },
+  "藥娃藥|6446": {
+    "wrong_keyword": "藥娃藥",
+    "correct_code": "6446",
+    "correct_name": "藥華藥",
+    "confidence": "high",
+    "max_score": 100,
+    "observations": 1,
+    "distinct_videos": 1,
+    "video_ids": [
+      "2f68b59d-5e62-4019-a5ee-a0d6c4875e50"
+    ],
+    "evidence": [
+      {
+        "video_id": "2f68b59d-5e62-4019-a5ee-a0d6c4875e50",
+        "channel": "兆華與股惑仔",
+        "date": "2026-12-11",
+        "title": "EP1243｜還是怕融資困難這題！Nscale停建資料中心，輝達只租不售策略，台積電缺工缺料，未來半年停滯難免，如何應對？操盤手 黃豐凱",
+        "source": "full_video_validator",
+        "score": 100,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance<=1",
+          "phonetic_top1",
+          "stock_context"
+        ],
+        "context": "或是偏嫌癮之類的 未來如果他的合醫藥可以自帶合種 那個估值就完全不一樣 就更高了 而且他現在有個全球 全台最大的一個直直反應爐 直直反應爐 那我覺得這個也會為他的 業績帶來很大的貢獻 接著是生技的古王藥娃藥 他最近也去投了 台保的孫公司 這個美國的約額 那也簽了一個 代理的一個藥物的買賣合約 所以我覺得其實 大家在看龍頭的時候 其實你就知道說 有一些其實是 跟他們是有關係的 而且現在估值都很偏低 那我必須講 生技這種股票 其實不是看月營收的 你要知道 生技的股票一定是等來的 就是你知道他未來會發生什麼事情 如果剛剛講了 基層生有個全台最大的 這個直直反應機 那他這個如果一旦全產能下去之後 他的"
+      }
+    ],
+    "phonetic_candidates": [
+      {
+        "code": "6446",
+        "name": "藥華藥",
+        "score": 0.739,
+        "phonetic_similarity": 0.778,
+        "text_similarity": 0.667
+      },
+      {
+        "code": "4138",
+        "name": "曜亞",
+        "score": 0.406,
+        "phonetic_similarity": 0.625,
+        "text_similarity": 0.0
+      },
+      {
+        "code": "6838",
+        "name": "台新藥",
+        "score": 0.406,
+        "phonetic_similarity": 0.444,
+        "text_similarity": 0.333
+      }
+    ],
+    "updated_at": "2026-12-11T08:24:45"
   }
 }
