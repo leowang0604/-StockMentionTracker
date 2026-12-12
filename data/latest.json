@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T08:54:24",
+  "updated_at": "2026-12-12T08:51:57",
   "stocks_ranking": [
     {
       "code": "NVDA",
@@ -8347,6 +8347,18 @@
       "sector": "AI晶片",
       "contexts": [
         {
+          "video": "EP722 | 🦦",
+          "channel": "股癌",
+          "date": "2026-12-12",
+          "text": "但是在市場的估值 一定會有所衝擊 這個大家稍微看一下 那你說這可以改變 蠻多事情嗎 我是覺得還好 就是一個 也比較偏向是宣示意味的東西 簡單來說 這個有點類似是 你也不要只講Invidia 你說一條AMD 他們賣東西 他們真的有辦法去掌控這個東西 最終跑到哪 其實是非常困難的 為什麼 因為從一開始 大家在賣東西 都在賣什麼 Hyper Scaler 就是差不多兩三年前的財報 大家看到都在講說什麼 Hyper Scaler Call Service Provider 就是去賣給這些巨頭 後來是不是 你有注意到一個關鍵字 跑出來 Enterprise 什麼叫 Enterprise 就是賣給一般企業 那",
+          "matched_keyword": "AMD",
+          "analysis_source": "whisper",
+          "sentiment": "neutral",
+          "sentiment_score": 0.5,
+          "video_url": "",
+          "extraction_mode": "gemini"
+        },
+        {
           "video": "2026/12/10(四)  鷹派升息？輝達壓線過關，利空出盡了嗎？",
           "channel": "財女珍妮",
           "date": "2026-12-10",
@@ -8695,23 +8707,18 @@
           "sentiment_score": 0.0,
           "video_url": "",
           "extraction_mode": "keyword"
-        },
-        {
-          "video": "2026/11/16(一)  輝達接班人還有變數？Cerebras財報後大漲翻身？",
-          "channel": "財女珍妮",
-          "date": "2026-11-16",
-          "text": "很重要的 那到時候我們也會來跟大家分享 NVIDIA最新一期財報裡面 到底說了什麼 好那我們現在就一個華麗轉身對不對 因為大家都覺得說 你每天在講NVIDIA好像很無聊 那我們就來講一下 上個禮拜除了AMD啊 博通受惠之外呢 So Rebels算不算是一個 也是在這個事件發酵之後呢 的一個受惠者之一 我們先來介紹一下 So Rebels這家公司 他其實也是一個AI晶片啊 然後提供AI運算服務的 美國公司嘛 總部在加州 那他最大的特色是什麼呢 就是這種晶圓級的晶片 就是一般的晶片 都是一片晶圓去切出很多殼 就是小小的那個 可是他是把整片晶圓 做成一個超大晶片叫做WSE 所以今天如果我的這個運算啊 然後",
-          "matched_keyword": "AMD",
-          "analysis_source": "whisper",
-          "sentiment": "neutral",
-          "sentiment_score": 0.5,
-          "video_url": "",
-          "extraction_mode": "keyword"
         }
       ],
       "total_mentions": 31,
       "sentiment_score": 0.584,
       "daily": {
+        "2026-12-12": {
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 1,
+          "sentiment_score": 0.5
+        },
         "2026-12-10": {
           "mentions": 5,
           "bullish": 3,
@@ -8804,10 +8811,10 @@
           "sentiment_score": 0.5
         },
         "2026-11-16": {
-          "mentions": 3,
+          "mentions": 2,
           "bullish": 1,
           "bearish": 1,
-          "neutral": 1,
+          "neutral": 0,
           "sentiment_score": 0.5
         }
       }
@@ -10298,7 +10305,7 @@
       "code": "CCL",
       "name": "Carnival",
       "market": "US",
-      "sector": "零售電商",
+      "sector": "消費",
       "contexts": [
         {
           "video": "EP1241｜接近窒息量，用最悲觀的評估法，就不那麼悲觀了？再平衡的等待期，培養興趣、小額捐款也是一種投資！ft.型男股神 陳威良",
@@ -13408,6 +13415,18 @@
       "sector": "電源供應器",
       "contexts": [
         {
+          "video": "EP722 | 🦦",
+          "channel": "股癌",
+          "date": "2026-12-12",
+          "text": "福嗎 CC 這個 小弟 目前如果要開燈 只能夠開很小的 我還沒有像 市場大哥這麼帥 幹 我真的是 我第一次見證到 我嚇到 你想要哪一檔買最多 OK 我幫你收賬廳 我在想 如果那時候對方講說 我買最多是台達店 這個 如果大哥還鎖住的話 不知道我會嚇死 那 ok 他前面講的東西 其實我覺得是這樣 就如果說 你發現你每次都錯的話 你就跟自己對著就好 今天一樣幹話 可是真的這樣 就是你每次都錯 那代表說 你可能思維是完全反過來了 說不定就是 逆著想 就ok了 類似蒙哥教的 你就要反過來想 那再來就是 有識別到衛星蠻不錯的 所以你就注意到 其實識別到衛星 並不是一個 什麼像我們的專利 或什麼的吧 我看你就是在",
+          "matched_keyword": "台達店",
+          "analysis_source": "whisper",
+          "sentiment": "neutral",
+          "sentiment_score": 0.5,
+          "video_url": "",
+          "extraction_mode": "gemini"
+        },
+        {
           "video": "EP1234｜黃仁勳聽證會前，台股先攻，大事能化小？熱門股反彈最適合調整部位，融資問題還沒解決，再遇回檔該怎麼辦？ft.AI達人 蔡明翰",
           "channel": "兆華與股惑仔",
           "date": "2026-12-01",
@@ -13755,23 +13774,18 @@
           "sentiment_score": 0.4,
           "video_url": "",
           "extraction_mode": "gemini"
-        },
-        {
-          "video": "EP1212｜亞馬遜、英特爾都爆雷，台股殺破半年線，明知自由現金流會更糟，為何市場突然怕？再一次機會還是真正的危機？ft.操盤手 黃豐凱",
-          "channel": "兆華與股惑仔",
-          "date": "2026-10-30",
-          "text": "價便宜 對 評價便宜先疊了 然後本一比 對應到明年可能十多倍 直立率四五% 又回到 風又回到這個上面來 所以我覺得這個就是 市場上面的起落 在情緒上面的起伏 對 但是看到這些 像最近開法說的公司 除了台大店 優達 昨天講他是這個影轉盔 即使他已經確認 中科廠賣給台積電也沒用 今天還是吃蝶亭 所以最近在法說會上 好像怎麼樣講 也沒有辦法 把大家的信心講回來 聯定也是 國劇也是 沒有 我覺得 你要把題材股跟基本面 有料的公司拆開來看 你說像玉京光 優達 其實他們都是在吵題材 就是 呃 我說 玉京光基本面還行 我一個私募 然後有誰要來認 我就啦啦啦啦啦啦 對 然後你大盤一不行 他就掉下來 有大家也是 我要",
-          "matched_keyword": "台大店",
-          "analysis_source": "whisper",
-          "sentiment": "neutral",
-          "sentiment_score": 0.4,
-          "video_url": "",
-          "extraction_mode": "gemini"
         }
       ],
       "total_mentions": 31,
-      "sentiment_score": 0.456,
+      "sentiment_score": 0.46,
       "daily": {
+        "2026-12-12": {
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 1,
+          "sentiment_score": 0.5
+        },
         "2026-12-01": {
           "mentions": 2,
           "bullish": 0,
@@ -13892,10 +13906,10 @@
           "sentiment_score": 0.3
         },
         "2026-10-30": {
-          "mentions": 4,
+          "mentions": 3,
           "bullish": 0,
           "bearish": 0,
-          "neutral": 4,
+          "neutral": 3,
           "sentiment_score": 0.4
         }
       }
@@ -14961,6 +14975,42 @@
       "sector": "ETF・台股指數",
       "contexts": [
         {
+          "video": "EP722 | 🦦",
+          "channel": "股癌",
+          "date": "2026-12-12",
+          "text": "裡 就可能是裝一些怪怪的東西 可是久了之後 你現在要叫我講奇怪的東西 反而講不出來 我只會講生日快樂 我現在就是一個無情的生日快樂機器 那除了祝福家母生日快樂之外 再麻煩夢工大鼓勵家母 乖乖定期訂額買0050 VT就好了嗎 不要一直換標的 買些新上市 新聽到 自己完全搞不懂在幹嘛的ETF 那最後祝夢工全家安康 那首先先非常感謝 地方資深美少女的支持 那這邊給地方資深美少女 一段話 就是我自己也滿喜歡 也滿受用的 來自Peter Lynch 跟大家說 我覺得很奇怪 就是你今天去買一個 我忘記在講什麼商品 但我隨便舉例 你買一個鞋子 你那邊比半天 每家的價格怎麼樣 穿起來 這是不是什麼碳板鞋 它的底怎麼樣",
+          "matched_keyword": "0050",
+          "analysis_source": "whisper",
+          "sentiment": "neutral",
+          "sentiment_score": 0.5,
+          "video_url": "",
+          "extraction_mode": "gemini"
+        },
+        {
+          "video": "EP722 | 🦦",
+          "channel": "股癌",
+          "date": "2026-12-12",
+          "text": "就大多頭說 設廢票亂買都會賺錢 這是真的 因為所有資產都會上去 為什麼 其實通膨的力量 然後外加市場就是多頭 樂觀 就會衝上去 可是當盤面進入不好的狀態 你這樣做 就是非常非常容易受傷 那 定期訂了0050 VTK 我覺得它是一個 滿不錯的選擇 但是我也相信 就是一些地方資深美少年 他就沒事幹嘛 他想要類似大人的手遊 買買東西還是可以 只是就可以規劃一下 可能就是說 五成放保守的 那五成拿去玩 也不要說玩 就五成拿去 瘋頭一下 然後這個風險投資 去感受一下用腦的味道 OK 那這個是一個 可以做的事情 然後再來講說 夢宮其實有顧家好男人 這邊我要稍微的 打一個問號 老實講 我並不是一個特別顧家的人 我",
+          "matched_keyword": "0050",
+          "analysis_source": "whisper",
+          "sentiment": "neutral",
+          "sentiment_score": 0.5,
+          "video_url": "",
+          "extraction_mode": "gemini"
+        },
+        {
+          "video": "EP722 | 🦦",
+          "channel": "股癌",
+          "date": "2026-12-12",
+          "text": "的 那個一看就知道 下面一位 台南FJ 孟公寧好 身為2021年底 進入股市的菜及信號 有你的節目一路的陪伴 才能夠在每次定期定額大盤 越買越便宜的 2022年依舊不停的扣過去 那即使近期大盤 跌不少0050的 Youtube Day還有28% 算是很不錯的一年 那如果覺得盤不好 性情差 沒有出去跑10K 也沒有辦法解決的事情 如果有那就跑20K吧 掛好無誤 那最後想請你 祝我高中同學偉翔 新婚快樂 以及明天要參加 曾文水庫馬拉松 全馬祖的我 生日快樂 並順利完賽 最後祝你全家平安健康 不然我這兩個人在留言 讓我覺得非常舒服 就是 你知道其實我們出來錄節目 或是出來跟大家互動 我們就是要這種感覺 就是",
+          "matched_keyword": "0050",
+          "analysis_source": "whisper",
+          "sentiment": "neutral",
+          "sentiment_score": 0.5,
+          "video_url": "",
+          "extraction_mode": "gemini"
+        },
+        {
           "video": "2026/12/11(五)  AI缺錢了，資料中心開始停？",
           "channel": "財女珍妮",
           "date": "2026-12-11",
@@ -15284,47 +15334,18 @@
           "sentiment_score": 0.5,
           "video_url": "",
           "extraction_mode": "keyword"
-        },
-        {
-          "video": "EP1225｜輝達好財報，但董事會否決黃仁勳回任，洗融資和洗心態的時間！最壞打算下看本益成長比，已來到近年最便宜？ft.型男股神 陳威良",
-          "channel": "兆華與股惑仔",
-          "date": "2026-11-18",
-          "text": "我覺得差不多融資的清洗 就在這一兩天 要強調這個數字 是因為我覺得 畢竟買ETF跟買個股 通常心態策略都不太一樣 所以因為整個集中市場 它的融資很容易受到 就是萬一大家一直去買 不管是各種政惡也好 0050市值高股息主動是 如果大家一直用融資去買ETF 它會影響到 整體數字統計上面的判讀 好 融資到底洗好了沒 這可能是最近也在討論的 因為這一波累積上來 融資是相當高的 又創了一個新高之後 在當然上上禮拜五 是有洗掉了 上市加上貴有洗掉500億 可是很奇妙的是 可能還是會有分 因為這一次很多人講 下去買政惡 下去買0050 其實ETF再怎麼疊 也比較跟個股比起來 沒有疊那麼快 這就是買一籃子股票的好處",
-          "matched_keyword": "0050",
-          "analysis_source": "whisper",
-          "sentiment": "bearish",
-          "sentiment_score": 0.0,
-          "video_url": "",
-          "extraction_mode": "keyword"
-        },
-        {
-          "video": "EP1225｜輝達好財報，但董事會否決黃仁勳回任，洗融資和洗心態的時間！最壞打算下看本益成長比，已來到近年最便宜？ft.型男股神 陳威良",
-          "channel": "兆華與股惑仔",
-          "date": "2026-11-18",
-          "text": "是最近也在討論的 因為這一波累積上來 融資是相當高的 又創了一個新高之後 在當然上上禮拜五 是有洗掉了 上市加上貴有洗掉500億 可是很奇妙的是 可能還是會有分 因為這一次很多人講 下去買政惡 下去買0050 其實ETF再怎麼疊 也比較跟個股比起來 沒有疊那麼快 這就是買一籃子股票的好處 所以剛剛威朗 講了一個很重要的數據 如果是買ETF的朋友 你的心情真的不要太預足 不要太預足 要記得我們是在幹嘛 是在累積長線資產這件事情 當然我還是必須強調 很多人喜歡買政惡 但不要再融資買政惡 讓它變正 它會變正 因為融資斷就是斷 融資就是你維持率 整戶維持率不夠 它還是會斷 你用融資買ETF 雖然它疊的 可能不",
-          "matched_keyword": "0050",
-          "analysis_source": "whisper",
-          "sentiment": "bearish",
-          "sentiment_score": 0.0,
-          "video_url": "",
-          "extraction_mode": "keyword"
-        },
-        {
-          "video": "EP1224｜SemiAnalysis下修輝達出貨量，影響到2030年？AI估值修正，時間、資金、商品、抗壓性的評估！ft.AI達人 蔡明翰",
-          "channel": "兆華與股惑仔",
-          "date": "2026-11-17",
-          "text": "少有人做槓桿了 就是至少到10月這一波 7月那波我看很多人槓桿都出去了 那至少不要槓桿 那問題來了 很多人會覺得說 那我現在 滿手都是持股 都是好的 連發科 台大店 都套好多 那我現在要全部砍掉 去換0050嗎 其實 講一個大白話 如果您的規劃 是可以往未來的三五年去做的 你現階段 先做一下這樣的事情 我覺得沒什麼 我覺得是OK的 就是你把個股 換到市值型的商品 可是有一個前提是 你後續要持續的能夠做投入 對 如果你是要換完之後 在這邊一直等 也不見得等不到回來 可是那你的長期抗戰的心智 就要知道 也許要等一年 也許要等兩年 願不願意 還是在未來的過程中 你就用定期定額的方式 或者是有跌升 你就加碼一",
-          "matched_keyword": "0050",
-          "analysis_source": "whisper",
-          "sentiment": "bullish",
-          "sentiment_score": 1.0,
-          "video_url": "",
-          "extraction_mode": "keyword"
         }
       ],
       "total_mentions": 31,
-      "sentiment_score": 0.452,
+      "sentiment_score": 0.468,
       "daily": {
+        "2026-12-12": {
+          "mentions": 3,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 3,
+          "sentiment_score": 0.5
+        },
         "2026-12-11": {
           "mentions": 1,
           "bullish": 0,
@@ -15424,18 +15445,11 @@
           "sentiment_score": 0.5
         },
         "2026-11-18": {
-          "mentions": 4,
+          "mentions": 2,
           "bullish": 0,
-          "bearish": 3,
+          "bearish": 1,
           "neutral": 1,
-          "sentiment_score": 0.125
-        },
-        "2026-11-17": {
-          "mentions": 1,
-          "bullish": 1,
-          "bearish": 0,
-          "neutral": 0,
-          "sentiment_score": 1.0
+          "sentiment_score": 0.25
         }
       }
     },
@@ -18301,6 +18315,18 @@
       "sector": "雲端/AI",
       "contexts": [
         {
+          "video": "EP722 | 🦦",
+          "channel": "股癌",
+          "date": "2026-12-12",
+          "text": "我有不知道對不對 稍微跟大家分享一下 我的想法就是 如果我們真的是在singularity裡面 如果說我們在過去所看到的一切維珍 也就是AI的模型 大概每隔一兩個月 大家就會換手 前面你看還一堆人在笑Google 我想說你們到底在幹嘛 我們在節目裡在想說 為什麼你們要去笑人家 你們難不成 從過去的經驗還看不出來 他們會整天挪來輪去嗎 但我覺得就是有一些 不管是要賣報告的或什麼 他們就是要把事情講得很聳動 就要把人家往實力踩 然後最後再亨亨的打臉自己 就是你發現這個世界 其實是變化得超級快 而且一直有新的東西跑出來 一直有新的驚嘆號出現 在這樣狀況之下 我們是相信 就是後面隨時都會再出來 一個什麼cow m",
+          "matched_keyword": "Google",
+          "analysis_source": "whisper",
+          "sentiment": "neutral",
+          "sentiment_score": 0.5,
+          "video_url": "",
+          "extraction_mode": "gemini"
+        },
+        {
           "video": "EP1243｜還是怕融資困難這題！Nscale停建資料中心，輝達只租不售策略，台積電缺工缺料，未來半年停滯難免，如何應對？操盤手 黃豐凱",
           "channel": "兆華與股惑仔",
           "date": "2026-12-11",
@@ -18647,23 +18673,18 @@
           "sentiment_score": 0.5,
           "video_url": "",
           "extraction_mode": "keyword"
-        },
-        {
-          "video": "EP279 | 台股震盪不止！拆解馬斯克從地面算力到太空 AI 的布局，台灣誰能受惠？",
-          "channel": "韭菜畢業班",
-          "date": "2026-11-29",
-          "text": "它要在短短一年半 建立的這一個算利的容量 其實會壓縮到的是 可能可以對比其他一些小型的算利 他們是差了大概是 10倍的這個租借市場 那這個它目前的這個 13GW的這個算利容量的話 你要去算的話大概就是Google 它歷年來 可能近30年來才能建立的這個總規模 那當然就會想到一件事情 就是它SPAX 甚至是花了20億美元 去買了一批天然氣發電機組 然後去搬到自己的機房旁邊 幫自己發電 然後不靠電力公司供電 因為其他我們看到大型CSP廠機 是會去租借其他的這些電力 不讓自己發電 那它為什麼要買移動式的 很主要的原因就是因為這些機組 你可以直接用卡車 去拖拉到你資料中心旁邊 譬如像是田納西州夢菲斯的機房 或說德",
-          "matched_keyword": "Google",
-          "analysis_source": "whisper",
-          "sentiment": "neutral",
-          "sentiment_score": 0.5,
-          "video_url": "",
-          "extraction_mode": "keyword"
         }
       ],
       "total_mentions": 30,
       "sentiment_score": 0.452,
       "daily": {
+        "2026-12-12": {
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 1,
+          "sentiment_score": 0.5
+        },
         "2026-12-11": {
           "mentions": 2,
           "bullish": 0,
@@ -18728,10 +18749,10 @@
           "sentiment_score": 0.0
         },
         "2026-11-29": {
-          "mentions": 2,
+          "mentions": 1,
           "bullish": 0,
           "bearish": 0,
-          "neutral": 2,
+          "neutral": 1,
           "sentiment_score": 0.5
         }
       }
@@ -19211,6 +19232,18 @@
       "sector": "雲端/AI",
       "contexts": [
         {
+          "video": "EP722 | 🦦",
+          "channel": "股癌",
+          "date": "2026-12-12",
+          "text": "者喜歡的一點 但光就可能身為AI Agent的 各種操作跟實務上的經營 我覺得目前我是稍微的喜歡Grockbot一點 然後再來就是在資安方面 或是在資料的保全方面 其實我也會比較喜歡別家 沒有這麼喜歡Meta 沒有任何的而已 但是我就覺得Meta是一個 在道德上可能 我自己會覺得有一點爭議的公司 不然至今像那個三寶爸的詐騙留言 它可以不停地洗 它都用一樣的方式在貼 然後都擋不下來 你就知道這家公司的態度是什麼 所以我對它會稍微有所提防 那現在滿多人是直接不設防 反正AI Agent進來 我就把所有的全線都開給它 我建議大家 你要開全線的時候 你最好是一步一步 就是最小的可行性去放給它做 而不是一開始把",
+          "matched_keyword": "Meta",
+          "analysis_source": "whisper",
+          "sentiment": "neutral",
+          "sentiment_score": 0.5,
+          "video_url": "",
+          "extraction_mode": "keyword"
+        },
+        {
           "video": "EP1243｜還是怕融資困難這題！Nscale停建資料中心，輝達只租不售策略，台積電缺工缺料，未來半年停滯難免，如何應對？操盤手 黃豐凱",
           "channel": "兆華與股惑仔",
           "date": "2026-12-11",
@@ -19563,23 +19596,18 @@
           "sentiment_score": 0.5,
           "video_url": "",
           "extraction_mode": "keyword"
-        },
-        {
-          "video": "EP714 | 🥏",
-          "channel": "股癌",
-          "date": "2026-11-14",
-          "text": "果想要有一些 額外收入 對交易有研究 想要可能大家分 往前衝 或者說在大數的拼音之下 可以長得更快的話 那大家可以去參考一下 優勢資本 這個是我們老朋友 優秀的優 然後是呢 是公式的 是優勢資本 他們臉書的賬號上面 下來也開始在發一些真材 那劉老闆有請我稍微的 幫忙他們推廣一下 他們的地友其實是滿好的 就是說 如果你可以順利的通關 他儲備交易員的話 你三個月是可以累積新資 40萬 然後漸進式的拿上去 就是說你如果有成功的 跑完就可以拿到40萬 那算是非常不錯 他也是在業界 就是薪水是非常感給的 所以如果對於交易 是有興趣的朋友們 其實可以去嘗試看看 那再來 接下來我們就來進入上話題 我們先繼續老黃",
-          "matched_keyword": "臉書",
-          "analysis_source": "whisper",
-          "sentiment": "neutral",
-          "sentiment_score": 0.5,
-          "video_url": "",
-          "extraction_mode": "keyword"
         }
       ],
       "total_mentions": 30,
       "sentiment_score": 0.48,
       "daily": {
+        "2026-12-12": {
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 1,
+          "sentiment_score": 0.5
+        },
         "2026-12-11": {
           "mentions": 5,
           "bullish": 0,
@@ -19670,13 +19698,6 @@
           "bearish": 0,
           "neutral": 1,
           "sentiment_score": 0.75
-        },
-        "2026-11-14": {
-          "mentions": 1,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 1,
-          "sentiment_score": 0.5
         }
       }
     },
@@ -19686,6 +19707,18 @@
       "market": "US",
       "sector": "AI晶片",
       "contexts": [
+        {
+          "video": "EP722 | 🦦",
+          "channel": "股癌",
+          "date": "2026-12-12",
+          "text": "觀的那一面 我會盡量往好的一面看 所以我覺得像 NSCAL 他所遇到的事情 應該是 有辦法被其他的 巨頭門給化解 但當然他對於供應鏈 一定不是好事情 為什麼 因為 這個就是 像我們那時候 跟大家聊到 Marvel跑去 吃了Luminten這個事件 因為就代表說 獨立的雷射場就少了一家 那這代表的是什麼呢 就是在未來的意價上 因為供應鏈 要怎麼樣可以有更好的價格呢 就是大家都在搶我的產品 然後我就可以駕高者得嘛 可是當今天來搶的人變少了 那就有點恐怖 所以 我覺得這個對供應鏈來說 是不好的消息 但是對於整個產業 應該是重心的一個事情 他應該不是一個不好的消息 所以這邊也 簡單的分享一下 那因為下市場上 鬼故",
+          "matched_keyword": "Marvel",
+          "analysis_source": "whisper",
+          "sentiment": "neutral",
+          "sentiment_score": 0.5,
+          "video_url": "",
+          "extraction_mode": "keyword"
+        },
         {
           "video": "2026/12/10(四)  鷹派升息？輝達壓線過關，利空出盡了嗎？",
           "channel": "財女珍妮",
@@ -20042,23 +20075,18 @@
           "sentiment_score": 0.5,
           "video_url": "",
           "extraction_mode": "keyword"
-        },
-        {
-          "video": "2026/10/20(二) 費半止跌，反彈該跑嗎？之我好期待才報季快點來",
-          "channel": "財女珍妮",
-          "date": "2026-10-20",
-          "text": "了我們看到的 半導體跟伺服器之外呢 像是網路啊 光通訊啊 這一類的 它其實也涵蓋了支出 大概有2150億美元左右 那我們今天去看通訊部分 那當然網路晶片啊 光模組啊 高速互聯啊 涵蓋的公司就會有博通 Marvel, Arrest, Cisco 或者是Coherent Lumentine這些公司 就是只要你跟高速互聯 低延遲啊 遠距傳輸啊 有關係的公司都會在這邊 所以如果我們今天去看 GPU就是半導體 然後還有像是 光通訊這一類呢 它還是佔了總支出 非常大的一個 環節 那再延伸出去了 像是記憶體啊 存儲啊 電力啊 資料中心這一類的 它當然也會有 蠻大的一個比重的 好,這麼多的錢啊 那你流到的其實 我覺得算是",
-          "matched_keyword": "Marvel",
-          "analysis_source": "whisper",
-          "sentiment": "neutral",
-          "sentiment_score": 0.5,
-          "video_url": "",
-          "extraction_mode": "gemini"
         }
       ],
       "total_mentions": 30,
       "sentiment_score": 0.467,
       "daily": {
+        "2026-12-12": {
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 1,
+          "sentiment_score": 0.5
+        },
         "2026-12-10": {
           "mentions": 1,
           "bullish": 1,
@@ -20116,13 +20144,6 @@
           "sentiment_score": 0.3
         },
         "2026-10-28": {
-          "mentions": 1,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 1,
-          "sentiment_score": 0.5
-        },
-        "2026-10-20": {
           "mentions": 1,
           "bullish": 0,
           "bearish": 0,
@@ -22935,6 +22956,18 @@
       "sector": "CCL",
       "contexts": [
         {
+          "video": "EP722 | 🦦",
+          "channel": "股癌",
+          "date": "2026-12-12",
+          "text": "我從今年開始 試做中短期的題材交易 幾乎每一筆都失敗 不知道對技術線型 不太理解 還是每次都買在錯的位置 還是單純資訊太慢 或是理解有誤 又或是不懂停歷的點位 11月有注意到 衛星是勉強有屌柱的族群 2383 第一單買進了一週 噴了30% 以為自己很屌 聽到上週節目 提到用屁股想的 只要在搶反彈材 意識到目前的點位 都還在記線下 沒錯 這就是 我就是無形中在賭突破嗎 原來我連阿剛的屁股都不如 果不其然 美國鬼故事碟BUFF 不用幾天 就讓獲利調回剩各位數 但同時又會想 明明是買M10中版的故事 那確都沒有發酵 到底是 台美人不會做股票 還是在大舉悲觀氛圍中 想要逆勢技術又不好 本身就是期望值偏低的錯誤",
+          "matched_keyword": "2383",
+          "analysis_source": "whisper",
+          "sentiment": "bullish",
+          "sentiment_score": 1.0,
+          "video_url": "",
+          "extraction_mode": "keyword"
+        },
+        {
           "video": "EP1236｜低點漸遠、情緒轉好，太空AI或地面AI，只是換個名字作夢，上漲族群都一樣！聰明錢已進駐，反彈快的優先選！ft.型男股神 陳威良",
           "channel": "兆華與股惑仔",
           "date": "2026-12-03",
@@ -23285,23 +23318,18 @@
           "sentiment_score": 0.5,
           "video_url": "",
           "extraction_mode": "keyword"
-        },
-        {
-          "video": "EP1173｜華許說完讓升息機率大增，9月魔咒能破嗎？MSCI拉尾，Q4還有做夢行情！欣興賣不掉怎辦，盤點各利空該有的跌幅？ft.題材獵人 林漢偉",
-          "channel": "兆華與股惑仔",
-          "date": "2026-08-31",
-          "text": "實會大家跟你講 貝拉魯病 即將在8月份 開始做一個小量出貨 然後第四季會開始快速的拉貨 所以也代表說很多公園 其實現在的營收 也會開始開出 很亮眼的成績單 所以8月營收 我覺得對於指數來講是利多 然後台積電9月10號 也要公佈他的8月營收 那台積電我們講以他的 財策來算 他的這個 我記得7月份營收 好像是4600多億 歷史新高 但是大家講說 如果要達到財策的話 8月9月這兩個月加起來 要一兆的營收 所以平均起來 一個月要五千億的營收 所以我覺得就是代表 從這段時間一直到9月10號之前 可能營收的利多 對於指數來講 還是有正面的幫助 所以剛剛提到 今天的亮出來之後 但有些股票漲 有些股票跌 但我覺得大",
-          "matched_keyword": "台積電",
-          "analysis_source": "whisper",
-          "sentiment": "neutral",
-          "sentiment_score": 0.5,
-          "video_url": "",
-          "extraction_mode": "gemini"
         }
       ],
       "total_mentions": 30,
-      "sentiment_score": 0.568,
+      "sentiment_score": 0.585,
       "daily": {
+        "2026-12-12": {
+          "mentions": 1,
+          "bullish": 1,
+          "bearish": 0,
+          "neutral": 0,
+          "sentiment_score": 1.0
+        },
         "2026-12-03": {
           "mentions": 1,
           "bullish": 1,
@@ -23469,13 +23497,6 @@
           "bearish": 0,
           "neutral": 1,
           "sentiment_score": 0.5
-        },
-        "2026-08-31": {
-          "mentions": 1,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 1,
-          "sentiment_score": 0.5
         }
       }
     },
@@ -23485,6 +23506,42 @@
       "market": "TW",
       "sector": "記憶體",
       "contexts": [
+        {
+          "video": "EP722 | 🦦",
+          "channel": "股癌",
+          "date": "2026-12-12",
+          "text": "出售的話 應該都會有很多人想要接手 所以應該不會是一個 太大的問題 簡單的說一下 然後再來就是 在Invidia這邊 為了可能在國會這裡 可以逃出深添 我開始做出了一系列的規劃 所以目前有提到說 在東南亞的生意 可能會改成是蜘蛛不賣 也就是由他們自己 可能下來層級 我作為一個 駐令房 我把東西租給別人 那來去審查 就是到底我的中端的消費者是誰 那這件事情 首先我自己會比較在意的是 那這個算力是要掛在哪 這個機子是要掛在哪 是掛在 像本來他可能養 CoreWeef就有一個親兒子 我可能請CoreWeef 在那邊拿東西放在那裡 我一樣是先賣給CoreWeef 然後再租給別人 還說是掛在Invidia自",
+          "matched_keyword": "南亞",
+          "analysis_source": "whisper",
+          "sentiment": "neutral",
+          "sentiment_score": 0.5,
+          "video_url": "",
+          "extraction_mode": "keyword"
+        },
+        {
+          "video": "EP722 | 🦦",
+          "channel": "股癌",
+          "date": "2026-12-12",
+          "text": "利率 因為你做租賃生意 跟你本來賣東西 你的整個財物的架構 跟估值全部都要重新做過 這對我來講 會是一個蠻嚴重的事情 不是說不好 就是說你很多東西 要重新的去賭過 但有可能他有去搞一個 不知道 就在東南亞的某一個子公司 反正就是 應該會稍微的報一下 不會直接掛在公司的本體 但這個確實是一個 值得關注的對象 如果說是掛在自己公司的本體 可能就會對於毛利率 造成一些影響 雖然它就是一個數字遊戲 但是在市場的估值 一定會有所衝擊 這個大家稍微看一下 那你說這可以改變 蠻多事情嗎 我是覺得還好 就是一個 也比較偏向是宣示意味的東西 簡單來說 這個有點類似是 你也不要只講Invidia 你說一條AMD 他們",
+          "matched_keyword": "南亞",
+          "analysis_source": "whisper",
+          "sentiment": "neutral",
+          "sentiment_score": 0.5,
+          "video_url": "",
+          "extraction_mode": "keyword"
+        },
+        {
+          "video": "EP722 | 🦦",
+          "channel": "股癌",
+          "date": "2026-12-12",
+          "text": "可以存活下來 老黃這樣做是很合理的 那在市場端的 我們要注意的就是 這筆帳是要怎麼算 是要掛在誰那裡 對毛利的影響是什麼 那對生意模式的影響是什麼 這可能都要去稍微的顧忌一下 那好在於是 目前我們看東南亞這邊 可能就是 Up to 20%的一個算力 是在這裡 並沒有說什麼50%或80% 因為主要多數的算力監視 都還是在美國本土 所以影響是稍微的有限 但是是值得關注的一個題目 然後這個可能在 接下來幾週 我們要看他的詳情是怎麼樣去推 然後再來就是分享一些 供應鏈的消息 一樣這個就先示威說 是市場的情報 簡單來講就是我們看到 CSP真的有出現 砍單的情形 但是很有趣的一點 是他們目前在做的砍單是 在R",
+          "matched_keyword": "南亞",
+          "analysis_source": "whisper",
+          "sentiment": "bearish",
+          "sentiment_score": 0.0,
+          "video_url": "",
+          "extraction_mode": "keyword"
+        },
         {
           "video": "EP721 | 🌵",
           "channel": "股癌",
@@ -23808,47 +23865,18 @@
           "sentiment_score": 0.5,
           "video_url": "",
           "extraction_mode": "keyword"
-        },
-        {
-          "video": "EP1217｜擋AI發展爆恐慌，3737史上最大跌點！台指期和台積電跌停、直接到年線，金管會、國安說話了，企業自救會開始？ft.操盤手 黃豐凱",
-          "channel": "兆華與股惑仔",
-          "date": "2026-11-06",
-          "text": "雖然收盤我沒有注意看 可能是小諜小 小紅小長 你聊我來看 小紅小長 但是我覺得他已經告訴你說什麼 告訴你說 我還是市場 稀缺的東西 對 因為我如果沒有記錯的話 其實 包括像投信 在近一個月 還在大買南亞 那 投信其實之前也在買富橋 我如果沒記錯的話 那你去看主力的買賣超裡面 主力很集中的在買富橋 所以告訴你說 至少目前你看到市場 就是我剛剛講的 你現在 從現在看到2027、2028 撥千步撥千殺 就是缺了一大糊塗 股價打下來 其實某種程度 是一個 好的進場的點位 只是當然這時間點 我不會叫大家冒完去進場 因為你還是要等到 整個波浪比較 沒那麼大 再去做進場的動作 波浪還很大 你要冒險的進去游泳",
-          "matched_keyword": "南亞",
-          "analysis_source": "whisper",
-          "sentiment": "neutral",
-          "sentiment_score": 0.5,
-          "video_url": "",
-          "extraction_mode": "keyword"
-        },
-        {
-          "video": "EP1212｜亞馬遜、英特爾都爆雷，台股殺破半年線，明知自由現金流會更糟，為何市場突然怕？再一次機會還是真正的危機？ft.操盤手 黃豐凱",
-          "channel": "兆華與股惑仔",
-          "date": "2026-10-30",
-          "text": "小擔心 想要問凱哥 那他也反映在最近的盤事上嗎 因為很多人說 這樣子的話 明年上半年的訂單 可能在入帳的預期上面 都會慢一點 慢一點 擴產也會慢一點 慢一點 台大鏈的問題不在於擴廠 因為台大鏈擴廠在東南亞 所以他不在台灣擴廠 但是我們 我記得有一次來 是我來次跟趙華還有跟艾倫的時候 我們有一個密集 這麼久了 也是上禮拜 上禮拜我們的趙華艾倫說 台電持續在擴廠裡面 其實設備跟廠物 應該是會受惠的 因為目前看起來 他的擴廠是很積極的 他有20座先進廠要蓋 你看今天盤中 其實像楊基 像漢堂 他們相對比較抗諜 我告訴你說 其實確實有這個需求在 但是確實以台灣目前來講 確實是缺工很嚴重 對 缺工很嚴重 所以",
-          "matched_keyword": "南亞",
-          "analysis_source": "whisper",
-          "sentiment": "neutral",
-          "sentiment_score": 0.5,
-          "video_url": "",
-          "extraction_mode": "keyword"
-        },
-        {
-          "video": "EP270 | 記憶體財報  /  智原&穩懋",
-          "channel": "韭菜畢業班",
-          "date": "2026-10-28",
-          "text": "現在前面就有一台車 然後你看到那個四個數字 你就會覺得說我一定要買 然後過幾天真的漲停 就說 對啊 那個是老天在給我的禮物 這樣子 或是你在跟你朋友講說 你在哪裡上班 我在2330 我在2303 我在1303 都有可能 就是各四個樣 昨天跟我朋友聊天的時候 他說你到底在七七八八殺小 然後我們第一個想法竟然是 欸 是台拉店那一包又出什麼問題嗎 裡面的機電器有發生什麼狀況嗎 還是說最近股價可能也比較震盪 是你那邊有聽到什麼消息嗎 嗨大家好我是叔叔 這一次韭菜畢業班 如果還沒知道我們節目的朋友的話 可以點擊一下上角 最重要你就可以在第一時間的時候 我們節目的官方通知 那如果對於產業以及用股市上 沒有方向有朋",
-          "matched_keyword": "1303",
-          "analysis_source": "whisper",
-          "sentiment": "neutral",
-          "sentiment_score": 0.5,
-          "video_url": "",
-          "extraction_mode": "keyword"
         }
       ],
       "total_mentions": 30,
-      "sentiment_score": 0.524,
+      "sentiment_score": 0.507,
       "daily": {
+        "2026-12-12": {
+          "mentions": 3,
+          "bullish": 0,
+          "bearish": 1,
+          "neutral": 2,
+          "sentiment_score": 0.333
+        },
         "2026-12-09": {
           "mentions": 3,
           "bullish": 1,
@@ -23941,27 +23969,6 @@
           "sentiment_score": 0.7
         },
         "2026-11-09": {
-          "mentions": 1,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 1,
-          "sentiment_score": 0.5
-        },
-        "2026-11-06": {
-          "mentions": 1,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 1,
-          "sentiment_score": 0.5
-        },
-        "2026-10-30": {
-          "mentions": 1,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 1,
-          "sentiment_score": 0.5
-        },
-        "2026-10-28": {
           "mentions": 1,
           "bullish": 0,
           "bearish": 0,
@@ -41476,10 +41483,22 @@
           "sentiment_score": 0.0,
           "video_url": "",
           "extraction_mode": "keyword"
+        },
+        {
+          "video": "EP722 | 🦦",
+          "channel": "股癌",
+          "date": "2026-12-12",
+          "text": "s是處於一個非常 formal的狀態 而且一般來講 就是對方都會告訴你 你現在不買 那你接下來 下一個Q來買 我就要漲價或什麼的 所以大家都會買多一點 所以可能有一些 Double Booking的清新產生 那如果他沒有去改這個 Rec數的話 我們可以先把它視為 就是他可能在本來 零件方面買的是偏多 然後外交我們現在要知道說 因為中國的算力被封掉 所以一瞬間 就是他可能有些東西 可以直接去接手 他就不需要完全的去買更多的料 去做未來的 備料的一個操作 所以也可能是因為這樣的一個情形 他把這樣的數字去做一個下調 但是我相信這個東西 應該很快在市場裡面去做喘開 那其實老實講 盤也已經疊成這樣 你說這個",
+          "matched_keyword": "新產",
+          "analysis_source": "whisper",
+          "sentiment": "neutral",
+          "sentiment_score": 0.5,
+          "video_url": "",
+          "extraction_mode": "keyword"
         }
       ],
-      "total_mentions": 26,
-      "sentiment_score": 0.558,
+      "total_mentions": 27,
+      "sentiment_score": 0.556,
       "daily": {
         "2026-04-23": {
           "mentions": 1,
@@ -41606,6 +41625,13 @@
           "bearish": 1,
           "neutral": 0,
           "sentiment_score": 0.0
+        },
+        "2026-12-12": {
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 1,
+          "sentiment_score": 0.5
         }
       }
     },
@@ -46305,7 +46331,7 @@
       "code": "TECH",
       "name": "Bio-Techne",
       "market": "US",
-      "sector": "生技製藥",
+      "sector": "醫療",
       "contexts": [
         {
           "video": "EP653 | 🕊️",
@@ -81519,6 +81545,118 @@
       }
     },
     {
+      "code": "BKNG",
+      "name": "Booking Holdings",
+      "market": "US",
+      "sector": "消費",
+      "contexts": [
+        {
+          "video": "EP653 | 🕊️",
+          "channel": "股癌",
+          "date": "2026-04-15",
+          "text": "去搶貨 或者說可能 general purpose 的這些 cpu 不一定拉得到 然後開始有大量的 on base的 custom made cpu 開始要 去去做更多的加單的話 其實除了這些 cpu 相關的一些 lake 一些元件 可能也會都會一起被拉到 那當然說 這裡面有沒有什麼 double booking 一定都是有 可是沒有關係 在第一波就讓記憶體 也是一堆人在囤貨 可是他就是會一直漲 所以有可能 他也會產生一些結構性的問題 也就是 簡單來講 現在在市場裡面的供應是不夠的 那當大家可能在某些特殊的應用上面 需要用到大量的東西 然後有一些新的應用的產生 導致說 哇 我們以前去布的 GPU 跟 ASI",
+          "matched_keyword": "Booking",
+          "analysis_source": "whisper",
+          "sentiment": "neutral",
+          "sentiment_score": 0.5,
+          "video_url": ""
+        },
+        {
+          "video": "EP678 | 🎮",
+          "channel": "股癌",
+          "date": "2026-07-11",
+          "text": "要退出 那後來在Zackber的訪問裡面 好像是昨天還潛填 他出來證實了 就是我們這邊的意見才是對的 就是他並沒有要退出 他甚至是要滿倉殺進去 他要更加用力的做多 那其實我們已經有去注意到 他在未來去Booking的 大家Center這個GWASU是很高的 如果說他真的要說的話 他不會這樣去做Booking 那再來就是其實Meta他本身 就是AI的一個超級大的買房 他買了很多的東西 所以當他今天找到一個出海口 可以去把一些 我們也不要把他稱為是閒置算力 你就把他想像成是說 就是你最新最強大的 像接下來要出VIA Ruby 或是後來的什麼飛門之類的 你會用這個東西拿去算 可能最新的AI模型 那你舊的Hoppe",
+          "matched_keyword": "Booking",
+          "analysis_source": "whisper",
+          "sentiment": "neutral",
+          "sentiment_score": 0.5,
+          "video_url": "",
+          "extraction_mode": "keyword",
+          "mention_count": 2
+        },
+        {
+          "video": "2026/09/23(三) 費半續強，台股創高，反彈剛開始？",
+          "channel": "財女珍妮",
+          "date": "2026-09-23",
+          "text": "這些公司 他的獲利的空間也會被壓榨 那他的股價就會先有反應了 即便是現在 還沒有真的實際到衝擊到他們的財報 所以昨天銀行類股 你可以看到表現是還蠻差的 那像是一些消費類股 表現的也稍微比較差一點 像是Booking.com 像是Airbnb 你看在昨天 他股價都是下跌的 這一個Meta的AI代理 可以掀起這麼大的硬體跟軟體平台的風暴 我覺得應該也是大家在之前 沒有想到的一件事情 好 那我們再回顧一下 這MUSE到底是怎麼樣 把AI代理去帶進到我們日常的交易流程的 大家可以想像一下 如果今天你想要安排一個 比如說我想要從台灣 然後到日本 然後去東京玩的一個家庭旅行好了 那我當然希望我的機票是低於特定價格 那大",
+          "matched_keyword": "Booking",
+          "analysis_source": "whisper",
+          "sentiment": "bearish",
+          "sentiment_score": 0.0,
+          "video_url": "",
+          "extraction_mode": "keyword"
+        },
+        {
+          "video": "2026/09/23(三) 費半續強，台股創高，反彈剛開始？",
+          "channel": "財女珍妮",
+          "date": "2026-09-23",
+          "text": "過往 繁複的流程 然後簡化 自動化 或者是直接交給AI agent去做 但是對於這些公司來說 他是會改變網路產業的流量分配的 就像我們剛剛講到 你過去消費者是先進到Google 去搜尋這些東西 比如說booking.com 比如說Amazon 或者是一些品牌的網站 未來你只要提出需求 是AI幫你決定 要去查哪一些平台 AI幫你決定 要把這些訂單交給誰的 那誰擁有最大的主導權呢 就是掌握使用者意圖的平台 他有機會可以去搜取 訂閱費 廣告費 推薦費 或者是交易的抽成 所以Mata現在證明的是什麼事情 證明的是我的用戶量 我的使用者非常大 我的family apps 不管今天是IG 不管今天是Facebook 或",
+          "matched_keyword": "Booking",
+          "analysis_source": "whisper",
+          "sentiment": "bullish",
+          "sentiment_score": 1.0,
+          "video_url": "",
+          "extraction_mode": "keyword"
+        },
+        {
+          "video": "2026/09/23(三) 費半續強，台股創高，反彈剛開始？",
+          "channel": "財女珍妮",
+          "date": "2026-09-23",
+          "text": "浪費我的時間 跟經歷去做那些 很反覆的動作 所以我就一直讓他扣款的 的一些東西 那有哪一些公司呢 比如說像AT&T T-Mobile 或者是像是Netflix 或者是像Pyramon Expedia Booking.com 這些公司呢 其實 都是在高盛這種 消費者貫性的股票 可是昨天 昨天他們反而變成 市場上面拋售的逐軸 高盛呢 把他們也列入到 風險欄子裡面 為什麼呢 因為AI降低了 比較成本跟轉換的成本嗎 所以如果今天 我們在用Muze 或者是我們以後用了 任何一個AI agent AI帶領 他可以去 自己比較存款利率 哪一家的銀行啊 給我的存款利率比較高嘛 哪一個保費呢 他涵蓋的範圍更廣 可是他的價格又",
+          "matched_keyword": "Booking",
+          "analysis_source": "whisper",
+          "sentiment": "bearish",
+          "sentiment_score": 0.0,
+          "video_url": "",
+          "extraction_mode": "keyword"
+        },
+        {
+          "video": "EP722 | 🦦",
+          "channel": "股癌",
+          "date": "2026-12-12",
+          "text": "components是處於一個非常 formal的狀態 而且一般來講 就是對方都會告訴你 你現在不買 那你接下來 下一個Q來買 我就要漲價或什麼的 所以大家都會買多一點 所以可能有一些 Double Booking的清新產生 那如果他沒有去改這個 Rec數的話 我們可以先把它視為 就是他可能在本來 零件方面買的是偏多 然後外交我們現在要知道說 因為中國的算力被封掉 所以一瞬間 就是他可能有些東西 可以直接去接手 他就不需要完全的去買更多的料 去做未來的 備料的一個操作 所以也可能是因為這樣的一個情形 他把這樣的數字去做一個下調 但是我相信這個東西 應該很快在市場裡面去做喘開 那其實老實講 盤也已經疊成這樣",
+          "matched_keyword": "Booking",
+          "analysis_source": "whisper",
+          "sentiment": "neutral",
+          "sentiment_score": 0.5,
+          "video_url": "",
+          "extraction_mode": "keyword"
+        }
+      ],
+      "total_mentions": 7,
+      "sentiment_score": 0.429,
+      "daily": {
+        "2026-04-15": {
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 1,
+          "sentiment_score": 0.5
+        },
+        "2026-07-11": {
+          "mentions": 2,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 2,
+          "sentiment_score": 0.5
+        },
+        "2026-09-23": {
+          "mentions": 3,
+          "bullish": 1,
+          "bearish": 2,
+          "neutral": 0,
+          "sentiment_score": 0.333
+        },
+        "2026-12-12": {
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 1,
+          "sentiment_score": 0.5
+        }
+      }
+    },
+    {
       "code": "1503",
       "name": "士電",
       "market": "TW",
@@ -82155,7 +82293,7 @@
       "code": "ADI",
       "name": "ADI",
       "market": "US",
-      "sector": "半導體",
+      "sector": "科技",
       "contexts": [
         {
           "video": "2026/05/05(二) Palantir為什麼不漲？#PLTR #ON #NVDA #MU",
@@ -82731,99 +82869,6 @@
           "bearish": 1,
           "neutral": 4,
           "sentiment_score": 0.48
-        }
-      }
-    },
-    {
-      "code": "BKNG",
-      "name": "Booking Holdings",
-      "market": "US",
-      "sector": "零售電商",
-      "contexts": [
-        {
-          "video": "EP653 | 🕊️",
-          "channel": "股癌",
-          "date": "2026-04-15",
-          "text": "去搶貨 或者說可能 general purpose 的這些 cpu 不一定拉得到 然後開始有大量的 on base的 custom made cpu 開始要 去去做更多的加單的話 其實除了這些 cpu 相關的一些 lake 一些元件 可能也會都會一起被拉到 那當然說 這裡面有沒有什麼 double booking 一定都是有 可是沒有關係 在第一波就讓記憶體 也是一堆人在囤貨 可是他就是會一直漲 所以有可能 他也會產生一些結構性的問題 也就是 簡單來講 現在在市場裡面的供應是不夠的 那當大家可能在某些特殊的應用上面 需要用到大量的東西 然後有一些新的應用的產生 導致說 哇 我們以前去布的 GPU 跟 ASI",
-          "matched_keyword": "Booking",
-          "analysis_source": "whisper",
-          "sentiment": "neutral",
-          "sentiment_score": 0.5,
-          "video_url": ""
-        },
-        {
-          "video": "EP678 | 🎮",
-          "channel": "股癌",
-          "date": "2026-07-11",
-          "text": "要退出 那後來在Zackber的訪問裡面 好像是昨天還潛填 他出來證實了 就是我們這邊的意見才是對的 就是他並沒有要退出 他甚至是要滿倉殺進去 他要更加用力的做多 那其實我們已經有去注意到 他在未來去Booking的 大家Center這個GWASU是很高的 如果說他真的要說的話 他不會這樣去做Booking 那再來就是其實Meta他本身 就是AI的一個超級大的買房 他買了很多的東西 所以當他今天找到一個出海口 可以去把一些 我們也不要把他稱為是閒置算力 你就把他想像成是說 就是你最新最強大的 像接下來要出VIA Ruby 或是後來的什麼飛門之類的 你會用這個東西拿去算 可能最新的AI模型 那你舊的Hoppe",
-          "matched_keyword": "Booking",
-          "analysis_source": "whisper",
-          "sentiment": "neutral",
-          "sentiment_score": 0.5,
-          "video_url": "",
-          "extraction_mode": "keyword",
-          "mention_count": 2
-        },
-        {
-          "video": "2026/09/23(三) 費半續強，台股創高，反彈剛開始？",
-          "channel": "財女珍妮",
-          "date": "2026-09-23",
-          "text": "這些公司 他的獲利的空間也會被壓榨 那他的股價就會先有反應了 即便是現在 還沒有真的實際到衝擊到他們的財報 所以昨天銀行類股 你可以看到表現是還蠻差的 那像是一些消費類股 表現的也稍微比較差一點 像是Booking.com 像是Airbnb 你看在昨天 他股價都是下跌的 這一個Meta的AI代理 可以掀起這麼大的硬體跟軟體平台的風暴 我覺得應該也是大家在之前 沒有想到的一件事情 好 那我們再回顧一下 這MUSE到底是怎麼樣 把AI代理去帶進到我們日常的交易流程的 大家可以想像一下 如果今天你想要安排一個 比如說我想要從台灣 然後到日本 然後去東京玩的一個家庭旅行好了 那我當然希望我的機票是低於特定價格 那大",
-          "matched_keyword": "Booking",
-          "analysis_source": "whisper",
-          "sentiment": "bearish",
-          "sentiment_score": 0.0,
-          "video_url": "",
-          "extraction_mode": "keyword"
-        },
-        {
-          "video": "2026/09/23(三) 費半續強，台股創高，反彈剛開始？",
-          "channel": "財女珍妮",
-          "date": "2026-09-23",
-          "text": "過往 繁複的流程 然後簡化 自動化 或者是直接交給AI agent去做 但是對於這些公司來說 他是會改變網路產業的流量分配的 就像我們剛剛講到 你過去消費者是先進到Google 去搜尋這些東西 比如說booking.com 比如說Amazon 或者是一些品牌的網站 未來你只要提出需求 是AI幫你決定 要去查哪一些平台 AI幫你決定 要把這些訂單交給誰的 那誰擁有最大的主導權呢 就是掌握使用者意圖的平台 他有機會可以去搜取 訂閱費 廣告費 推薦費 或者是交易的抽成 所以Mata現在證明的是什麼事情 證明的是我的用戶量 我的使用者非常大 我的family apps 不管今天是IG 不管今天是Facebook 或",
-          "matched_keyword": "Booking",
-          "analysis_source": "whisper",
-          "sentiment": "bullish",
-          "sentiment_score": 1.0,
-          "video_url": "",
-          "extraction_mode": "keyword"
-        },
-        {
-          "video": "2026/09/23(三) 費半續強，台股創高，反彈剛開始？",
-          "channel": "財女珍妮",
-          "date": "2026-09-23",
-          "text": "浪費我的時間 跟經歷去做那些 很反覆的動作 所以我就一直讓他扣款的 的一些東西 那有哪一些公司呢 比如說像AT&T T-Mobile 或者是像是Netflix 或者是像Pyramon Expedia Booking.com 這些公司呢 其實 都是在高盛這種 消費者貫性的股票 可是昨天 昨天他們反而變成 市場上面拋售的逐軸 高盛呢 把他們也列入到 風險欄子裡面 為什麼呢 因為AI降低了 比較成本跟轉換的成本嗎 所以如果今天 我們在用Muze 或者是我們以後用了 任何一個AI agent AI帶領 他可以去 自己比較存款利率 哪一家的銀行啊 給我的存款利率比較高嘛 哪一個保費呢 他涵蓋的範圍更廣 可是他的價格又",
-          "matched_keyword": "Booking",
-          "analysis_source": "whisper",
-          "sentiment": "bearish",
-          "sentiment_score": 0.0,
-          "video_url": "",
-          "extraction_mode": "keyword"
-        }
-      ],
-      "total_mentions": 6,
-      "sentiment_score": 0.417,
-      "daily": {
-        "2026-04-15": {
-          "mentions": 1,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 1,
-          "sentiment_score": 0.5
-        },
-        "2026-07-11": {
-          "mentions": 2,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 2,
-          "sentiment_score": 0.5
-        },
-        "2026-09-23": {
-          "mentions": 3,
-          "bullish": 1,
-          "bearish": 2,
-          "neutral": 0,
-          "sentiment_score": 0.333
         }
       }
     },
@@ -89664,6 +89709,206 @@
       }
     },
     {
+      "code": "6210",
+      "name": "慶生",
+      "market": "TW",
+      "sector": "資訊服務",
+      "contexts": [
+        {
+          "video": "EP662 | ⛑️",
+          "channel": "股癌",
+          "date": "2026-05-16",
+          "text": "喝邊的風 再吹著頭發飄東 就像簡單愛古來的優質好節目 因為憑證英雄的 邏輯魔法師 家人們及室的 猛攻老公 那請老公用猛男的聲音 帶驚喜感 那祝福邏輯魔法師的 家人們5月17號 生日快樂 我一定好飯店要慶生 謝謝夢攻 老公愛你 下面一位 坦肯齊 發瘋啦 嚴厲斥責 猛攻請幫我用川普的聲音說 Oh I like China Yeah 那這裡的3K真好玩 下面一位 Bonnie Pitt 你的好鄰居 Monochka 你好 我的生活圈跟你幾乎重疊 超常遇到你看你的家人 很常早上帶狗狗散步 都會看到你老婆帶著小兒子散步 但都沒有你 想說你是不是去打網球 那這是留言也沒有要說什麼 只是覺得為什麼你業配情趣 用",
+          "matched_keyword": "慶生",
+          "analysis_source": "whisper",
+          "sentiment": "neutral",
+          "sentiment_score": 0.5,
+          "video_url": "",
+          "extraction_mode": "keyword"
+        },
+        {
+          "video": "EP664 | 🐟",
+          "channel": "股癌",
+          "date": "2026-05-23",
+          "text": "的 你當初不是講說 他健康快樂就好 你怎麼現在要求一大堆 我希望我一直 可以維持這樣的初衷 我下面有一位 大豬豬反方向的中 穿梭時間的畫面如中 從反方向開始移動 安安 夢宮恰卡 雖然知道 您不怎麼喜歡慶生 但還是要預祝您生日快樂 吃骨擋擋噴高高 也祝您一家和古友們 身體健康 失去瞬間感愛 您PS 怕到時候留不到 所以提早開始留言 這個還是蠻感動的 雖然我自己 對我真的沒有在過生日 我自己也會忘記自己的生日 我什麼的 那只是 非常感謝一些聽眾 有記得小弟的生日 光這樣子 我就覺得非常開心 那也希望您 平安健康快樂 下面有一位 ROPERT 槓桿夢宮恰卡 午安 我有一個三月入股市的朋友 每天都在說 怎",
+          "matched_keyword": "慶生",
+          "analysis_source": "whisper",
+          "sentiment": "neutral",
+          "sentiment_score": 0.5,
+          "video_url": "",
+          "extraction_mode": "keyword"
+        },
+        {
+          "video": "EP664 | 🐟",
+          "channel": "股癌",
+          "date": "2026-05-23",
+          "text": "送給我們家最愛夢宮的 左鷹區骨海女神 本來今年排班輪到地底來搶留言 但是兒子畢竟比較不靠譜 結論夢宮還是一定要生女兒 而且跟你越像 你越知道要愛他一輩子 瓜好笑 那祝媽咪永遠這麼健康喜樂 希望你在國外慶生的旅程中 聽到留言 但失敗 繼續努力到 母親節也都沒有成功 但不管哪一天都一樣 那最後請用某男的聲音 阿牧我們永遠愛你 這個好像很常看到 左鷹區女古神 還是說左鷹區有很多個女古神之類 但這個應該是一個 很合樂的熔熔的家庭 整天都要來幫他媽媽留言 希望這個地方的 自身美少女 這個身體健康快樂平安 下面有位 Vander Dung 設備蠟場狗 夢宮Chika 我是在Vander工作的打工仔 去年兩個二",
+          "matched_keyword": "慶生",
+          "analysis_source": "whisper",
+          "sentiment": "neutral",
+          "sentiment_score": 0.5,
+          "video_url": "",
+          "extraction_mode": "keyword"
+        },
+        {
+          "video": "EP669 | 🎈",
+          "channel": "股癌",
+          "date": "2026-06-10",
+          "text": "那是自己的目標了 那邊可以去 持續的成長大概是很好 只是說把所有的經歷都丟在那 那我就沒有這麼喜歡 所以當然我今年的願望 還是希望身體健康 不管是對自己 或是家人朋友都是 那像是昨天有一些朋友 在幫我慶生的時候 那吹蠟燭的時候 也是在講身體健康 因為其實對於 像自己或是身邊的人來講 身體健康真的是最重要的東西 已經沒有什麼比這個更重要 然後以前可能還會 到20幾歲的時候 一些身邊的朋友聚在一起 會講說希望大家快點發財 可是我覺得這幾天的行情 沒有發財的人可能是少數 所以當然我們講這個 沒有要去刺激任何人的意思 就是說在自己的觀察 生活權真的就是這樣一個情形 所以就是身體健康 變成是大家最重要的東西",
+          "matched_keyword": "慶生",
+          "analysis_source": "whisper",
+          "sentiment": "neutral",
+          "sentiment_score": 0.5,
+          "video_url": "",
+          "extraction_mode": "keyword"
+        },
+        {
+          "video": "EP722 | 🦦",
+          "channel": "股癌",
+          "date": "2026-12-12",
+          "text": "下 自己的一些心得 接下來我們就先開個部分 地位 Lonely 孟公主 不好意思 每年到我的生日 凡事都會很不順利 運氣也特別差 感情也是這幾天 有個人拼了命 想要幫我改變這個想法 不斷陪伴 我還幫我慶生 很不幸的阻礙我發生車禍 第一時間打給他 他也是惡化不說的 衝過來陪我 離開前他側面 環抱我的肩膀 忍不住淚崩了 那種溫暖是我渴望的 但他說只是朋友的關係 不是情侶間的關係 我該怎麼調適心情呢 覺得活著好累 好 這個大頭肌看起來是一個美眉 那看起來這個男生 絕對是對你有興趣 只是他可能有一些帥哥兵 或是 他可能不想嚇到你 他就告訴你說只是朋友 但是只是朋友不會做這些事情 朋友不會做這些事情 所以這",
+          "matched_keyword": "慶生",
+          "analysis_source": "whisper",
+          "sentiment": "neutral",
+          "sentiment_score": 0.5,
+          "video_url": "",
+          "extraction_mode": "keyword"
+        }
+      ],
+      "total_mentions": 5,
+      "sentiment_score": 0.5,
+      "daily": {
+        "2026-05-16": {
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 1,
+          "sentiment_score": 0.5
+        },
+        "2026-05-23": {
+          "mentions": 2,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 2,
+          "sentiment_score": 0.5
+        },
+        "2026-06-10": {
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 1,
+          "sentiment_score": 0.5
+        },
+        "2026-12-12": {
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 1,
+          "sentiment_score": 0.5
+        }
+      }
+    },
+    {
+      "code": "GRMN",
+      "name": "Garmin",
+      "market": "US",
+      "sector": "消費",
+      "contexts": [
+        {
+          "video": "EP1081｜發哥帶IC設計衝，記憶體能回神？台股續創高沒壓力，如何兼顧行情和風險？熱門題材中沒業績的會飆，有業績的走更遠！ft.操盤手 黃豐凱",
+          "channel": "兆華與股惑仔",
+          "date": "2026-04-21",
+          "text": "比你去追那些標股 其實我覺得 你會更容易更好睡覺 對 真的 操作上 要記住一件事情 就是盡量 不要讓自己患得患失 這個很重要 因為這樣你的路才會走得遠 好 那這位朋友 有一位朋友 他應該也認識我們相當久 是不是也會傳一些訊息給我 看起來也是愛動物的人士 因為有一次 現在應該可以講 有一次其實有那個 Garmin的運動手錶 有找我幫忙做宣傳 那因為我平常運動 就是確實在Garmin 所以那時候我就有確實 接著那個宣傳 後來這個朋友就有留言 跟我說 Garmin以前有出了一款商品 但沒有真正上市 這邊就閒聊 希望Garmin不要生氣 就是沒有上市 只是在公佈 他們在測試的階段 被罵爆是什麼呢 就好像是狗的 那",
+          "matched_keyword": "Garmin",
+          "analysis_source": "whisper",
+          "sentiment": "neutral",
+          "sentiment_score": 0.5,
+          "video_url": "",
+          "extraction_mode": "keyword"
+        },
+        {
+          "video": "EP1081｜發哥帶IC設計衝，記憶體能回神？台股續創高沒壓力，如何兼顧行情和風險？熱門題材中沒業績的會飆，有業績的走更遠！ft.操盤手 黃豐凱",
+          "channel": "兆華與股惑仔",
+          "date": "2026-04-21",
+          "text": "就是沒有上市 只是在公佈 他們在測試的階段 被罵爆是什麼呢 就好像是狗的 那個電擊的訓練項圈 但是後來因為 一有這個念頭 或是好像有這個消息出來 那市場就罵爆 你怎麼可以用電擊項圈 怎麼可以一個大品牌 做這個事情 他們後來那個產品 就沒有上市了 其實這是10年前的事 然後這個朋友就有留言 跟我說 Garmin那時候做那件事 怎樣 我說你看 喜歡動物的人 真的對一點點這種 事情是真的不能接受 當然真的 訓練動物真的不要用 這種虐待的方式 非常認同 不過就原諒他 因為後來那個商品 是真的沒上市 他們再也沒有 這類型的商品 真的有點嚇到 這朋友有傳訊息給我 他有提到說 他第一次學到 資產配置的觀念 就是在我的",
+          "matched_keyword": "Garmin",
+          "analysis_source": "whisper",
+          "sentiment": "neutral",
+          "sentiment_score": 0.5,
+          "video_url": "",
+          "extraction_mode": "keyword"
+        },
+        {
+          "video": "EP707 | 🦋",
+          "channel": "股癌",
+          "date": "2026-10-21",
+          "text": "是一個很籠統的說法 就有在做交易的 每個人都可以說自己是交易圈 所以它就是一個很大的圈子 那在我自己身邊 有在帶民表的 我覺得相對是少一點 相對是少一點 一般來講 就是帶什麼Apple Watch 跟Garmin可能是比較多一點 但大家可能都有一些手錶 只是可能年輕的時候 比較喜歡帶 然後到老的時候 你就注意到 就是很高比例都會跑去帶 這種智慧手錶 因為要去監控自己的 什麼心跳之類的 但有時候想要Fancy一下的時候 還是會有一些酷酷的手錶 那對我小時候對於手錶 也不多小時候 對於手錶是有一些執念 因為那時候我認為是這樣 就是看到我爸爸 好像存錢存酒 然後終於去當鋪 搞一個二手的老律師 那個東西有刺激到我",
+          "matched_keyword": "Garmin",
+          "analysis_source": "whisper",
+          "sentiment": "neutral",
+          "sentiment_score": 0.5,
+          "video_url": "",
+          "extraction_mode": "keyword"
+        },
+        {
+          "video": "EP721 | 🌵",
+          "channel": "股癌",
+          "date": "2026-12-09",
+          "text": "0名在家鎮,親夫考妻協背包 股市長跌我管不了,睡眠品質至少自己能顧好 資訊來連結點下去就能入手又會只有12月23號 有興趣的朋友可以參考看看 最近柏惟總常常誠愛落定的感覺 我必須得說在一兩禮拜前去完成Garmin 21K 對我來說是可能在過去的幾年來Highlight事件之一 會一直去想它 可是稍微得希望一個禮拜之後 就是日子照樣過,馬照騎,舞照跳 刻表就要再繼續的安排下去 只是下去跑這些刻表就覺得 真的是人只要把極限給拉上去之後 過往一些看起來是很難的訓練 像他的刻表已經變成是7公里、8公里保底了 我以前還有什麼3公里、5公里的刻表 現在都沒有,現在7、8公里以上 然後跑起來還是非常的輕鬆 所以人是可以",
+          "matched_keyword": "Garmin",
+          "analysis_source": "whisper",
+          "sentiment": "neutral",
+          "sentiment_score": 0.5,
+          "video_url": "",
+          "extraction_mode": "keyword"
+        },
+        {
+          "video": "EP722 | 🦦",
+          "channel": "股癌",
+          "date": "2026-12-12",
+          "text": "再跑 以上想聽聽您的心得分享 也建議謝謝 祝您能早日完成全馬愛您 那非常感謝這位兄弟的肯定 竟然來問一個 就是跑零可能才三個月不到的人 但我竟可能來回答你 那對我算是有很多幫助 不然說像我那時候 在 Garmin 跑完之後 然後 Garmin 的那個提分 還非常 nice 還問了他們 Garmin 的總教練 然後我的可能影片還照片給大家看 然後對方就有提醒 我要說我右腳踝的活動度 是沒有這麼好 然後再來就是屁股的發力不夠 就即便我在節目 跟大家分享說 我是用屁股發力 大家直接說屁股發力不夠 所以我畢竟說 就我還是有我的限制 大家不要把我當成 是某個什麼老師 IT 電影 我是你們的類似夥伴 我們是在同一個起",
+          "matched_keyword": "Garmin",
+          "analysis_source": "whisper",
+          "sentiment": "neutral",
+          "sentiment_score": 0.5,
+          "video_url": "",
+          "extraction_mode": "keyword"
+        }
+      ],
+      "total_mentions": 5,
+      "sentiment_score": 0.5,
+      "daily": {
+        "2026-04-21": {
+          "mentions": 2,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 2,
+          "sentiment_score": 0.5
+        },
+        "2026-10-21": {
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 1,
+          "sentiment_score": 0.5
+        },
+        "2026-12-09": {
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 1,
+          "sentiment_score": 0.5
+        },
+        "2026-12-12": {
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 1,
+          "sentiment_score": 0.5
+        }
+      }
+    },
+    {
       "code": "3714",
       "name": "富采",
       "market": "TW",
@@ -90326,87 +90571,6 @@
           "sentiment_score": 0.5
         },
         "2026-06-03": {
-          "mentions": 1,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 1,
-          "sentiment_score": 0.5
-        }
-      }
-    },
-    {
-      "code": "6210",
-      "name": "慶生",
-      "market": "TW",
-      "sector": "資訊服務",
-      "contexts": [
-        {
-          "video": "EP662 | ⛑️",
-          "channel": "股癌",
-          "date": "2026-05-16",
-          "text": "喝邊的風 再吹著頭發飄東 就像簡單愛古來的優質好節目 因為憑證英雄的 邏輯魔法師 家人們及室的 猛攻老公 那請老公用猛男的聲音 帶驚喜感 那祝福邏輯魔法師的 家人們5月17號 生日快樂 我一定好飯店要慶生 謝謝夢攻 老公愛你 下面一位 坦肯齊 發瘋啦 嚴厲斥責 猛攻請幫我用川普的聲音說 Oh I like China Yeah 那這裡的3K真好玩 下面一位 Bonnie Pitt 你的好鄰居 Monochka 你好 我的生活圈跟你幾乎重疊 超常遇到你看你的家人 很常早上帶狗狗散步 都會看到你老婆帶著小兒子散步 但都沒有你 想說你是不是去打網球 那這是留言也沒有要說什麼 只是覺得為什麼你業配情趣 用",
-          "matched_keyword": "慶生",
-          "analysis_source": "whisper",
-          "sentiment": "neutral",
-          "sentiment_score": 0.5,
-          "video_url": "",
-          "extraction_mode": "keyword"
-        },
-        {
-          "video": "EP664 | 🐟",
-          "channel": "股癌",
-          "date": "2026-05-23",
-          "text": "的 你當初不是講說 他健康快樂就好 你怎麼現在要求一大堆 我希望我一直 可以維持這樣的初衷 我下面有一位 大豬豬反方向的中 穿梭時間的畫面如中 從反方向開始移動 安安 夢宮恰卡 雖然知道 您不怎麼喜歡慶生 但還是要預祝您生日快樂 吃骨擋擋噴高高 也祝您一家和古友們 身體健康 失去瞬間感愛 您PS 怕到時候留不到 所以提早開始留言 這個還是蠻感動的 雖然我自己 對我真的沒有在過生日 我自己也會忘記自己的生日 我什麼的 那只是 非常感謝一些聽眾 有記得小弟的生日 光這樣子 我就覺得非常開心 那也希望您 平安健康快樂 下面有一位 ROPERT 槓桿夢宮恰卡 午安 我有一個三月入股市的朋友 每天都在說 怎",
-          "matched_keyword": "慶生",
-          "analysis_source": "whisper",
-          "sentiment": "neutral",
-          "sentiment_score": 0.5,
-          "video_url": "",
-          "extraction_mode": "keyword"
-        },
-        {
-          "video": "EP664 | 🐟",
-          "channel": "股癌",
-          "date": "2026-05-23",
-          "text": "送給我們家最愛夢宮的 左鷹區骨海女神 本來今年排班輪到地底來搶留言 但是兒子畢竟比較不靠譜 結論夢宮還是一定要生女兒 而且跟你越像 你越知道要愛他一輩子 瓜好笑 那祝媽咪永遠這麼健康喜樂 希望你在國外慶生的旅程中 聽到留言 但失敗 繼續努力到 母親節也都沒有成功 但不管哪一天都一樣 那最後請用某男的聲音 阿牧我們永遠愛你 這個好像很常看到 左鷹區女古神 還是說左鷹區有很多個女古神之類 但這個應該是一個 很合樂的熔熔的家庭 整天都要來幫他媽媽留言 希望這個地方的 自身美少女 這個身體健康快樂平安 下面有位 Vander Dung 設備蠟場狗 夢宮Chika 我是在Vander工作的打工仔 去年兩個二",
-          "matched_keyword": "慶生",
-          "analysis_source": "whisper",
-          "sentiment": "neutral",
-          "sentiment_score": 0.5,
-          "video_url": "",
-          "extraction_mode": "keyword"
-        },
-        {
-          "video": "EP669 | 🎈",
-          "channel": "股癌",
-          "date": "2026-06-10",
-          "text": "那是自己的目標了 那邊可以去 持續的成長大概是很好 只是說把所有的經歷都丟在那 那我就沒有這麼喜歡 所以當然我今年的願望 還是希望身體健康 不管是對自己 或是家人朋友都是 那像是昨天有一些朋友 在幫我慶生的時候 那吹蠟燭的時候 也是在講身體健康 因為其實對於 像自己或是身邊的人來講 身體健康真的是最重要的東西 已經沒有什麼比這個更重要 然後以前可能還會 到20幾歲的時候 一些身邊的朋友聚在一起 會講說希望大家快點發財 可是我覺得這幾天的行情 沒有發財的人可能是少數 所以當然我們講這個 沒有要去刺激任何人的意思 就是說在自己的觀察 生活權真的就是這樣一個情形 所以就是身體健康 變成是大家最重要的東西",
-          "matched_keyword": "慶生",
-          "analysis_source": "whisper",
-          "sentiment": "neutral",
-          "sentiment_score": 0.5,
-          "video_url": "",
-          "extraction_mode": "keyword"
-        }
-      ],
-      "total_mentions": 4,
-      "sentiment_score": 0.5,
-      "daily": {
-        "2026-05-16": {
-          "mentions": 1,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 1,
-          "sentiment_score": 0.5
-        },
-        "2026-05-23": {
-          "mentions": 2,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 2,
-          "sentiment_score": 0.5
-        },
-        "2026-06-10": {
           "mentions": 1,
           "bullish": 0,
           "bearish": 0,
@@ -91870,7 +92034,7 @@
       "code": "GLW",
       "name": "Corning Inc.",
       "market": "US",
-      "sector": "光通訊",
+      "sector": "科技",
       "contexts": [
         {
           "video": "EP225 | 台、美股重點一次說，消費性電腦與緯穎展望，康寧與AAOI長約發酵，聽眾QA",
@@ -91951,7 +92115,7 @@
       "code": "DDOG",
       "name": "Datadog",
       "market": "US",
-      "sector": "AI軟體",
+      "sector": "企業軟體",
       "contexts": [
         {
           "video": "2026/05/08(五)美股下跌還能買嗎？ #ANET #DDOG #FTNT",
@@ -94596,87 +94760,6 @@
           "bearish": 0,
           "neutral": 0,
           "sentiment_score": 1.0
-        }
-      }
-    },
-    {
-      "code": "GRMN",
-      "name": "Garmin",
-      "market": "US",
-      "sector": "消費",
-      "contexts": [
-        {
-          "video": "EP1081｜發哥帶IC設計衝，記憶體能回神？台股續創高沒壓力，如何兼顧行情和風險？熱門題材中沒業績的會飆，有業績的走更遠！ft.操盤手 黃豐凱",
-          "channel": "兆華與股惑仔",
-          "date": "2026-04-21",
-          "text": "比你去追那些標股 其實我覺得 你會更容易更好睡覺 對 真的 操作上 要記住一件事情 就是盡量 不要讓自己患得患失 這個很重要 因為這樣你的路才會走得遠 好 那這位朋友 有一位朋友 他應該也認識我們相當久 是不是也會傳一些訊息給我 看起來也是愛動物的人士 因為有一次 現在應該可以講 有一次其實有那個 Garmin的運動手錶 有找我幫忙做宣傳 那因為我平常運動 就是確實在Garmin 所以那時候我就有確實 接著那個宣傳 後來這個朋友就有留言 跟我說 Garmin以前有出了一款商品 但沒有真正上市 這邊就閒聊 希望Garmin不要生氣 就是沒有上市 只是在公佈 他們在測試的階段 被罵爆是什麼呢 就好像是狗的 那",
-          "matched_keyword": "Garmin",
-          "analysis_source": "whisper",
-          "sentiment": "neutral",
-          "sentiment_score": 0.5,
-          "video_url": "",
-          "extraction_mode": "keyword"
-        },
-        {
-          "video": "EP1081｜發哥帶IC設計衝，記憶體能回神？台股續創高沒壓力，如何兼顧行情和風險？熱門題材中沒業績的會飆，有業績的走更遠！ft.操盤手 黃豐凱",
-          "channel": "兆華與股惑仔",
-          "date": "2026-04-21",
-          "text": "就是沒有上市 只是在公佈 他們在測試的階段 被罵爆是什麼呢 就好像是狗的 那個電擊的訓練項圈 但是後來因為 一有這個念頭 或是好像有這個消息出來 那市場就罵爆 你怎麼可以用電擊項圈 怎麼可以一個大品牌 做這個事情 他們後來那個產品 就沒有上市了 其實這是10年前的事 然後這個朋友就有留言 跟我說 Garmin那時候做那件事 怎樣 我說你看 喜歡動物的人 真的對一點點這種 事情是真的不能接受 當然真的 訓練動物真的不要用 這種虐待的方式 非常認同 不過就原諒他 因為後來那個商品 是真的沒上市 他們再也沒有 這類型的商品 真的有點嚇到 這朋友有傳訊息給我 他有提到說 他第一次學到 資產配置的觀念 就是在我的",
-          "matched_keyword": "Garmin",
-          "analysis_source": "whisper",
-          "sentiment": "neutral",
-          "sentiment_score": 0.5,
-          "video_url": "",
-          "extraction_mode": "keyword"
-        },
-        {
-          "video": "EP707 | 🦋",
-          "channel": "股癌",
-          "date": "2026-10-21",
-          "text": "是一個很籠統的說法 就有在做交易的 每個人都可以說自己是交易圈 所以它就是一個很大的圈子 那在我自己身邊 有在帶民表的 我覺得相對是少一點 相對是少一點 一般來講 就是帶什麼Apple Watch 跟Garmin可能是比較多一點 但大家可能都有一些手錶 只是可能年輕的時候 比較喜歡帶 然後到老的時候 你就注意到 就是很高比例都會跑去帶 這種智慧手錶 因為要去監控自己的 什麼心跳之類的 但有時候想要Fancy一下的時候 還是會有一些酷酷的手錶 那對我小時候對於手錶 也不多小時候 對於手錶是有一些執念 因為那時候我認為是這樣 就是看到我爸爸 好像存錢存酒 然後終於去當鋪 搞一個二手的老律師 那個東西有刺激到我",
-          "matched_keyword": "Garmin",
-          "analysis_source": "whisper",
-          "sentiment": "neutral",
-          "sentiment_score": 0.5,
-          "video_url": "",
-          "extraction_mode": "keyword"
-        },
-        {
-          "video": "EP721 | 🌵",
-          "channel": "股癌",
-          "date": "2026-12-09",
-          "text": "0名在家鎮,親夫考妻協背包 股市長跌我管不了,睡眠品質至少自己能顧好 資訊來連結點下去就能入手又會只有12月23號 有興趣的朋友可以參考看看 最近柏惟總常常誠愛落定的感覺 我必須得說在一兩禮拜前去完成Garmin 21K 對我來說是可能在過去的幾年來Highlight事件之一 會一直去想它 可是稍微得希望一個禮拜之後 就是日子照樣過,馬照騎,舞照跳 刻表就要再繼續的安排下去 只是下去跑這些刻表就覺得 真的是人只要把極限給拉上去之後 過往一些看起來是很難的訓練 像他的刻表已經變成是7公里、8公里保底了 我以前還有什麼3公里、5公里的刻表 現在都沒有,現在7、8公里以上 然後跑起來還是非常的輕鬆 所以人是可以",
-          "matched_keyword": "Garmin",
-          "analysis_source": "whisper",
-          "sentiment": "neutral",
-          "sentiment_score": 0.5,
-          "video_url": "",
-          "extraction_mode": "keyword"
-        }
-      ],
-      "total_mentions": 4,
-      "sentiment_score": 0.5,
-      "daily": {
-        "2026-04-21": {
-          "mentions": 2,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 2,
-          "sentiment_score": 0.5
-        },
-        "2026-10-21": {
-          "mentions": 1,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 1,
-          "sentiment_score": 0.5
-        },
-        "2026-12-09": {
-          "mentions": 1,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 1,
-          "sentiment_score": 0.5
         }
       }
     },
@@ -97925,7 +98008,7 @@
       "code": "DASH",
       "name": "DoorDash",
       "market": "US",
-      "sector": "零售電商",
+      "sector": "消費",
       "contexts": [
         {
           "video": "EP217 | 台、美股重點一次說，Google TPU 各代產品結構與台廠供應鏈， 台積電封裝技術進展與風險，CPO量產前注意",
@@ -100327,10 +100410,79 @@
       }
     },
     {
+      "code": "CAT",
+      "name": "Caterpillar Inc.",
+      "market": "US",
+      "sector": "工業",
+      "contexts": [
+        {
+          "video": "EP222 | 台、美股重點一次說， 美股巨頭財報總結，臻鼎-KY與mSAP需求，致茂與鴻勁的產品結構差異與互補",
+          "channel": "韭菜畢業班",
+          "date": "2026-05-03",
+          "text": "增了63% 然後是突破200億美元 然後再來就是說 他的營業利潤率的話 也是從去年的17.8% 飆升到現在32.9% 所以幾乎是近兩倍的一個翻漲 然後再來就是說 這四家巨頭是一口氣的 把2026年的總cat pass 資本支出 上週到了7251美元 這個其實是相對的漂亮的 那再來就是說 這一次其他家的營收 我們看到像微軟 年增率大約是18% 那Amazon的話 Q1是大約年增了17% 那Meta Q1大約是年增了33%附近 所以其實縱觀來講 上標的最快的 以定利潤來講的話 是Google沒有錯的 那再來就是 Google現在的在手訂單的話 現在幾乎是翻倍的一個水準 達到了一個創紀錄的 美元的4620",
+          "matched_keyword": "CAT",
+          "analysis_source": "whisper",
+          "sentiment": "bullish",
+          "sentiment_score": 1.0,
+          "video_url": "",
+          "extraction_mode": "keyword"
+        },
+        {
+          "video": "2026/05/04(一) 伊朗提談判新方案，戰爭已結束？AI續強，軟體復活了嗎 #CAT #TEAM",
+          "channel": "財女珍妮",
+          "date": "2026-05-04",
+          "text": "一嘛 通常美股啊 在禮拜五的時候 他們公佈財報的公司 數量都會比較少 而且比較不會有大型的公司 但是我個人呢 在上個禮拜很想講的一家公司 就是開拓重工 也就是Cath Banner 他的一個股價代號是CAT 在上個禮拜財報公佈之後 我們先來看他最下面的這個 股價線圖 大家有沒有看到 在上個禮拜公佈之後 他是單日大漲了10% 我看到好多人說是哦 實在是感動的痛哭流涕 好 就是你看到他那個 就是在 哦對 在財報之後呢 他股價漲的是10% 那我覺得這家公司呢 是蠻多投資人 他沒有去注意到的AI受益者 或者是基礎建設的受惠者 但是他的股價在過去一年 大家要不要看一下 漲的是多麼的漂亮 你可以看得出來 這是一",
+          "matched_keyword": "CAT",
+          "analysis_source": "whisper",
+          "sentiment": "neutral",
+          "sentiment_score": 0.5,
+          "video_url": "",
+          "extraction_mode": "keyword"
+        },
+        {
+          "video": "EP722 | 🦦",
+          "channel": "股癌",
+          "date": "2026-12-12",
+          "text": "置中的Dial Center 可能就是沒有辦法完成 那當然它就有造成 一些市場的影響 為什麼 因為它的伺服器是拿Dial的 所以Dial就有疊下去 它的散熱可能是拿Vertif 也掉下去 再來它可能用Caterpillar的東西 也是一起摔 反正就是市場加反應很快 然後大家對於供應鏈的 各種 就是騎乘轉合 誰是用誰的東西 誰跟誰有關係 都已經非常非常的熟悉了 就是吸反應一樣 那當然其實也不是只有說 什麼Unscaled 就是Unscaled這個事情 也不是只有疊 它的供應鏈是 就是帶動整個市場 我覺得禮拜我可能 滿大一部分是在摔這個 因為大家可能看到 哇靠 有Neocloud終於要爆炸了 那現場結論 就是我覺得這件",
+          "matched_keyword": "Caterpillar",
+          "analysis_source": "whisper",
+          "sentiment": "neutral",
+          "sentiment_score": 0.5,
+          "video_url": "",
+          "extraction_mode": "keyword"
+        }
+      ],
+      "total_mentions": 3,
+      "sentiment_score": 0.667,
+      "daily": {
+        "2026-05-03": {
+          "mentions": 1,
+          "bullish": 1,
+          "bearish": 0,
+          "neutral": 0,
+          "sentiment_score": 1.0
+        },
+        "2026-05-04": {
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 1,
+          "sentiment_score": 0.5
+        },
+        "2026-12-12": {
+          "mentions": 1,
+          "bullish": 0,
+          "bearish": 0,
+          "neutral": 1,
+          "sentiment_score": 0.5
+        }
+      }
+    },
+    {
       "code": "CDNS",
       "name": "Cadence Design Systems",
       "market": "US",
-      "sector": "企業軟體",
+      "sector": "科技",
       "contexts": [
         {
           "video": "EP649 | 💌",
@@ -100563,7 +100715,7 @@
       "code": "CHTR",
       "name": "Charter Communications",
       "market": "US",
-      "sector": "高速連接",
+      "sector": "通訊媒體",
       "contexts": [
         {
           "video": "EP649 | 💌",
@@ -101291,56 +101443,6 @@
           "sentiment_score": 0.8
         },
         "2026-05-07": {
-          "mentions": 1,
-          "bullish": 0,
-          "bearish": 0,
-          "neutral": 1,
-          "sentiment_score": 0.5
-        }
-      }
-    },
-    {
-      "code": "CAT",
-      "name": "Caterpillar Inc.",
-      "market": "US",
-      "sector": "工業",
-      "contexts": [
-        {
-          "video": "EP222 | 台、美股重點一次說， 美股巨頭財報總結，臻鼎-KY與mSAP需求，致茂與鴻勁的產品結構差異與互補",
-          "channel": "韭菜畢業班",
-          "date": "2026-05-03",
-          "text": "增了63% 然後是突破200億美元 然後再來就是說 他的營業利潤率的話 也是從去年的17.8% 飆升到現在32.9% 所以幾乎是近兩倍的一個翻漲 然後再來就是說 這四家巨頭是一口氣的 把2026年的總cat pass 資本支出 上週到了7251美元 這個其實是相對的漂亮的 那再來就是說 這一次其他家的營收 我們看到像微軟 年增率大約是18% 那Amazon的話 Q1是大約年增了17% 那Meta Q1大約是年增了33%附近 所以其實縱觀來講 上標的最快的 以定利潤來講的話 是Google沒有錯的 那再來就是 Google現在的在手訂單的話 現在幾乎是翻倍的一個水準 達到了一個創紀錄的 美元的4620",
-          "matched_keyword": "CAT",
-          "analysis_source": "whisper",
-          "sentiment": "bullish",
-          "sentiment_score": 1.0,
-          "video_url": "",
-          "extraction_mode": "keyword"
-        },
-        {
-          "video": "2026/05/04(一) 伊朗提談判新方案，戰爭已結束？AI續強，軟體復活了嗎 #CAT #TEAM",
-          "channel": "財女珍妮",
-          "date": "2026-05-04",
-          "text": "一嘛 通常美股啊 在禮拜五的時候 他們公佈財報的公司 數量都會比較少 而且比較不會有大型的公司 但是我個人呢 在上個禮拜很想講的一家公司 就是開拓重工 也就是Cath Banner 他的一個股價代號是CAT 在上個禮拜財報公佈之後 我們先來看他最下面的這個 股價線圖 大家有沒有看到 在上個禮拜公佈之後 他是單日大漲了10% 我看到好多人說是哦 實在是感動的痛哭流涕 好 就是你看到他那個 就是在 哦對 在財報之後呢 他股價漲的是10% 那我覺得這家公司呢 是蠻多投資人 他沒有去注意到的AI受益者 或者是基礎建設的受惠者 但是他的股價在過去一年 大家要不要看一下 漲的是多麼的漂亮 你可以看得出來 這是一",
-          "matched_keyword": "CAT",
-          "analysis_source": "whisper",
-          "sentiment": "neutral",
-          "sentiment_score": 0.5,
-          "video_url": "",
-          "extraction_mode": "keyword"
-        }
-      ],
-      "total_mentions": 2,
-      "sentiment_score": 0.75,
-      "daily": {
-        "2026-05-03": {
-          "mentions": 1,
-          "bullish": 1,
-          "bearish": 0,
-          "neutral": 0,
-          "sentiment_score": 1.0
-        },
-        "2026-05-04": {
           "mentions": 1,
           "bullish": 0,
           "bearish": 0,
@@ -102303,7 +102405,7 @@
       "code": "DECK",
       "name": "Deckers Brands",
       "market": "US",
-      "sector": "零售電商",
+      "sector": "消費",
       "contexts": [
         {
           "video": "EP656 | 🍇",
@@ -105929,7 +106031,7 @@
       "code": "ABNB",
       "name": "Airbnb",
       "market": "US",
-      "sector": "零售電商",
+      "sector": "消費",
       "contexts": [
         {
           "video": "2026/04/02 (四）史上最大IPO， SpaceX 要來了！",
@@ -109071,7 +109173,7 @@
       "code": "SATS",
       "name": "EchoStar",
       "market": "US",
-      "sector": "高速連接",
+      "sector": "通訊媒體",
       "contexts": [
         {
           "video": "2026/03/24 (二）川普TACO， 反彈該跑？輝達(NVDA) 佈局電力",
@@ -109731,7 +109833,7 @@
       "code": "BIIB",
       "name": "Biogen",
       "market": "US",
-      "sector": "生技製藥",
+      "sector": "醫療",
       "contexts": [
         {
           "video": "2026/04/16 (四）美股創新高 ，泡沫示警？ASML財報，Tesla AI5晶片設計定案",
@@ -118961,7 +119063,7 @@
     {
       "sector": "資訊服務",
       "market": "TW",
-      "total_mentions": 121,
+      "total_mentions": 122,
       "stock_codes": [
         "6274",
         "8042",
@@ -119212,21 +119314,6 @@
       ]
     },
     {
-      "sector": "零售電商",
-      "market": "US",
-      "total_mentions": 94,
-      "stock_codes": [
-        "CCL",
-        "COST",
-        "WMT",
-        "BKNG",
-        "TGT",
-        "DASH",
-        "DECK",
-        "ABNB"
-      ]
-    },
-    {
       "sector": "ETF・高股息",
       "market": "TW",
       "total_mentions": 92,
@@ -119265,20 +119352,6 @@
         "3081",
         "4979",
         "6451"
-      ]
-    },
-    {
-      "sector": "半導體",
-      "market": "US",
-      "total_mentions": 81,
-      "stock_codes": [
-        "INTC",
-        "ON",
-        "TXN",
-        "ADI",
-        "ON Semiconductor",
-        "MCHP",
-        "ON Semiconductor Corporation"
       ]
     },
     {
@@ -119342,6 +119415,19 @@
       ]
     },
     {
+      "sector": "半導體",
+      "market": "US",
+      "total_mentions": 75,
+      "stock_codes": [
+        "INTC",
+        "ON",
+        "TXN",
+        "ON Semiconductor",
+        "MCHP",
+        "ON Semiconductor Corporation"
+      ]
+    },
+    {
       "sector": "面板",
       "market": "TW",
       "total_mentions": 74,
@@ -119383,6 +119469,23 @@
         "2421",
         "6208",
         "6230"
+      ]
+    },
+    {
+      "sector": "科技",
+      "market": "US",
+      "total_mentions": 64,
+      "stock_codes": [
+        "SNDK",
+        "INTU",
+        "NOW",
+        "ADI",
+        "MPWR",
+        "GLW",
+        "CDNS",
+        "TER",
+        "NTAP",
+        "SWKS"
       ]
     },
     {
@@ -119474,6 +119577,22 @@
       ]
     },
     {
+      "sector": "消費",
+      "market": "US",
+      "total_mentions": 54,
+      "stock_codes": [
+        "CCL",
+        "BKNG",
+        "GRMN",
+        "DASH",
+        "DECK",
+        "ABNB",
+        "EXPE",
+        "NKE",
+        "F"
+      ]
+    },
+    {
       "sector": "油電燃氣",
       "market": "TW",
       "total_mentions": 52,
@@ -119496,20 +119615,6 @@
       ]
     },
     {
-      "sector": "科技",
-      "market": "US",
-      "total_mentions": 52,
-      "stock_codes": [
-        "SNDK",
-        "INTU",
-        "NOW",
-        "MPWR",
-        "TER",
-        "NTAP",
-        "SWKS"
-      ]
-    },
-    {
       "sector": "伺服器",
       "market": "US",
       "total_mentions": 52,
@@ -119518,19 +119623,6 @@
         "HPQ",
         "HPE",
         "SMCI"
-      ]
-    },
-    {
-      "sector": "AI軟體",
-      "market": "US",
-      "total_mentions": 51,
-      "stock_codes": [
-        "SNOW",
-        "AI",
-        "PATH",
-        "DDOG",
-        "MDB",
-        "PLTR"
       ]
     },
     {
@@ -119562,14 +119654,13 @@
       ]
     },
     {
-      "sector": "光通訊",
+      "sector": "零售電商",
       "market": "US",
-      "total_mentions": 48,
+      "total_mentions": 50,
       "stock_codes": [
-        "COHR",
-        "LITE",
-        "GLW",
-        "AAOI"
+        "COST",
+        "WMT",
+        "TGT"
       ]
     },
     {
@@ -119593,6 +119684,18 @@
       ]
     },
     {
+      "sector": "AI軟體",
+      "market": "US",
+      "total_mentions": 47,
+      "stock_codes": [
+        "SNOW",
+        "AI",
+        "PATH",
+        "MDB",
+        "PLTR"
+      ]
+    },
+    {
       "sector": "塑膠工業",
       "market": "TW",
       "total_mentions": 47,
@@ -119608,16 +119711,23 @@
       ]
     },
     {
-      "sector": "生技製藥",
+      "sector": "光通訊",
       "market": "US",
       "total_mentions": 44,
       "stock_codes": [
-        "TECH",
-        "MRNA",
-        "JNJ",
-        "AMGN",
-        "BIIB",
-        "LLY"
+        "COHR",
+        "LITE",
+        "AAOI"
+      ]
+    },
+    {
+      "sector": "企業軟體",
+      "market": "US",
+      "total_mentions": 43,
+      "stock_codes": [
+        "IBM",
+        "ADBE",
+        "DDOG"
       ]
     },
     {
@@ -119653,13 +119763,17 @@
       ]
     },
     {
-      "sector": "企業軟體",
+      "sector": "醫療",
       "market": "US",
       "total_mentions": 41,
       "stock_codes": [
-        "IBM",
-        "ADBE",
-        "CDNS"
+        "TECH",
+        "UNH",
+        "HUM",
+        "CVS",
+        "BIIB",
+        "CI",
+        "CNC"
       ]
     },
     {
@@ -119696,6 +119810,21 @@
       ]
     },
     {
+      "sector": "金融保險業",
+      "market": "TW",
+      "total_mentions": 40,
+      "stock_codes": [
+        "2850",
+        "2880",
+        "6005",
+        "2855",
+        "2845",
+        "2832",
+        "2849",
+        "5876"
+      ]
+    },
+    {
       "sector": "生技醫療業",
       "market": "TW",
       "total_mentions": 40,
@@ -119726,21 +119855,6 @@
         "TSLA",
         "RIVN",
         "NIO"
-      ]
-    },
-    {
-      "sector": "金融保險業",
-      "market": "TW",
-      "total_mentions": 39,
-      "stock_codes": [
-        "2850",
-        "2880",
-        "6005",
-        "2855",
-        "2845",
-        "2832",
-        "2849",
-        "5876"
       ]
     },
     {
@@ -119994,12 +120108,12 @@
     {
       "sector": "工業",
       "market": "US",
-      "total_mentions": 29,
+      "total_mentions": 30,
       "stock_codes": [
         "FAST",
         "UBER",
-        "MAS",
         "CAT",
+        "MAS",
         "EME",
         "UPS",
         "MMM",
@@ -120190,6 +120304,17 @@
       ]
     },
     {
+      "sector": "生技製藥",
+      "market": "US",
+      "total_mentions": 19,
+      "stock_codes": [
+        "MRNA",
+        "JNJ",
+        "AMGN",
+        "LLY"
+      ]
+    },
+    {
       "sector": "玻璃陶瓷",
       "market": "TW",
       "total_mentions": 18,
@@ -120255,15 +120380,14 @@
       ]
     },
     {
-      "sector": "醫療",
+      "sector": "通訊媒體",
       "market": "US",
-      "total_mentions": 16,
+      "total_mentions": 15,
       "stock_codes": [
-        "UNH",
-        "HUM",
-        "CVS",
-        "CI",
-        "CNC"
+        "VZ",
+        "T",
+        "CHTR",
+        "SATS"
       ]
     },
     {
@@ -120288,18 +120412,6 @@
       ]
     },
     {
-      "sector": "高速連接",
-      "market": "US",
-      "total_mentions": 13,
-      "stock_codes": [
-        "CRDO",
-        "ALAB",
-        "CHTR",
-        "SATS",
-        "APH"
-      ]
-    },
-    {
       "sector": "IC測試",
       "market": "TW",
       "total_mentions": 12,
@@ -120313,15 +120425,6 @@
       "total_mentions": 12,
       "stock_codes": [
         "4420"
-      ]
-    },
-    {
-      "sector": "通訊媒體",
-      "market": "US",
-      "total_mentions": 12,
-      "stock_codes": [
-        "VZ",
-        "T"
       ]
     },
     {
@@ -120355,6 +120458,16 @@
         "2941",
         "5902",
         "6728"
+      ]
+    },
+    {
+      "sector": "高速連接",
+      "market": "US",
+      "total_mentions": 10,
+      "stock_codes": [
+        "CRDO",
+        "ALAB",
+        "APH"
       ]
     },
     {
@@ -120458,17 +120571,6 @@
         "3086",
         "6180",
         "6542"
-      ]
-    },
-    {
-      "sector": "消費",
-      "market": "US",
-      "total_mentions": 8,
-      "stock_codes": [
-        "GRMN",
-        "EXPE",
-        "NKE",
-        "F"
       ]
     },
     {
@@ -135642,6 +135744,29 @@
         "MSFT",
         "TSLA",
         "META"
+      ],
+      "analysis_source": "whisper",
+      "thumbnail_url": null
+    },
+    {
+      "video_id": "8787d9d0-f781-4f17-8260-a4db2c62a89f",
+      "title": "EP722 | 🦦",
+      "channel": "股癌",
+      "date": "2026-12-12",
+      "stocks_found": [
+        "GRMN",
+        "2308",
+        "2383",
+        "MRVL",
+        "META",
+        "1303",
+        "BKNG",
+        "0050",
+        "AMD",
+        "GOOGL",
+        "CAT",
+        "2850",
+        "6210"
       ],
       "analysis_source": "whisper",
       "thumbnail_url": null
