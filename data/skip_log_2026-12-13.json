@@ -1,0 +1,66 @@
+[
+  {
+    "keyword": "信大",
+    "pos": 7187,
+    "reason": "context_required",
+    "detail": "1109/信大水泥/水泥",
+    "video_id": "f9cb66be-9be0-4261-8783-d3bfe6043295",
+    "channel": "韭菜畢業班",
+    "date": "2026-12-13",
+    "title": "EP283 | 租房子開民宿，房東說了算：AI業的新規則"
+  },
+  {
+    "keyword": "微創",
+    "reason": "whisper_correction_low_context",
+    "detail": "近音修正缺少股票語境證據: 2377/微星",
+    "video_id": "f9cb66be-9be0-4261-8783-d3bfe6043295",
+    "channel": "韭菜畢業班",
+    "date": "2026-12-13",
+    "title": "EP283 | 租房子開民宿，房東說了算：AI業的新規則"
+  },
+  {
+    "keyword": "信華",
+    "reason": "gemini_extraction_rejected",
+    "detail": "無法對應任何已知股票",
+    "video_id": "f9cb66be-9be0-4261-8783-d3bfe6043295",
+    "channel": "韭菜畢業班",
+    "date": "2026-12-13",
+    "title": "EP283 | 租房子開民宿，房東說了算：AI業的新規則"
+  },
+  {
+    "keyword": "檯光店",
+    "reason": "whisper_correction_rejected",
+    "detail": "統一修正決策拒絕: 檯光店->2383/台光電; reason=weak_phonetic_or_context",
+    "video_id": "f9cb66be-9be0-4261-8783-d3bfe6043295",
+    "channel": "韭菜畢業班",
+    "date": "2026-12-13",
+    "title": "EP283 | 租房子開民宿，房東說了算：AI業的新規則"
+  },
+  {
+    "keyword": "星星",
+    "reason": "gemini_extraction_rejected",
+    "detail": "無法對應任何已知股票",
+    "video_id": "f9cb66be-9be0-4261-8783-d3bfe6043295",
+    "channel": "韭菜畢業班",
+    "date": "2026-12-13",
+    "title": "EP283 | 租房子開民宿，房東說了算：AI業的新規則"
+  },
+  {
+    "keyword": "拼多多",
+    "reason": "gemini_extraction_rejected",
+    "detail": "名稱未出現在原文（可能幻覺）: COST/Costco",
+    "video_id": "f9cb66be-9be0-4261-8783-d3bfe6043295",
+    "channel": "韭菜畢業班",
+    "date": "2026-12-13",
+    "title": "EP283 | 租房子開民宿，房東說了算：AI業的新規則"
+  },
+  {
+    "keyword": "比特幣",
+    "reason": "gemini_extraction_rejected",
+    "detail": "名稱未出現在原文（可能幻覺）: 2908/特力",
+    "video_id": "f9cb66be-9be0-4261-8783-d3bfe6043295",
+    "channel": "韭菜畢業班",
+    "date": "2026-12-13",
+    "title": "EP283 | 租房子開民宿，房東說了算：AI業的新規則"
+  }
+]

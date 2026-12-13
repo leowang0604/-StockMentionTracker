@@ -1502,7 +1502,7 @@
     "correct_name": "力積電",
     "confidence": "high",
     "max_score": 97,
-    "observations": 161,
+    "observations": 162,
     "distinct_videos": 0,
     "video_ids": [],
     "evidence": [
@@ -1547,7 +1547,7 @@
         "text_similarity": 0.333
       }
     ],
-    "updated_at": "2026-12-12T08:28:39"
+    "updated_at": "2026-12-13T06:39:15"
   },
   "創造力|3443": {
     "confidence": "high",
@@ -14734,5 +14734,60 @@
       }
     ],
     "updated_at": "2026-12-11T08:24:45"
+  },
+  "成的|4554": {
+    "wrong_keyword": "成的",
+    "correct_code": "4554",
+    "correct_name": "橙的",
+    "confidence": "high",
+    "max_score": 100,
+    "observations": 1,
+    "distinct_videos": 1,
+    "video_ids": [
+      "f9cb66be-9be0-4261-8783-d3bfe6043295"
+    ],
+    "evidence": [
+      {
+        "video_id": "f9cb66be-9be0-4261-8783-d3bfe6043295",
+        "channel": "韭菜畢業班",
+        "date": "2026-12-13",
+        "title": "EP283 | 租房子開民宿，房東說了算：AI業的新規則",
+        "source": "phonetic-discovery",
+        "score": 100,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance<=1",
+          "phonetic_top1",
+          "stock_context"
+        ],
+        "context": "求的話 我就會去 才出貨給你 就等於說它是用一個 我只跟最大的人交易的這一件事情 然後去屁除掉說 接下來有可能會被質疑的一塊 因為光這一個五大的核心客戶 我們講的就是大型 CSP 啦 它就占了大概 八成的一個需求 然後像是總裁就在 巴克萊斯科技大會上面 就講了這一件事情 就主要是為了避免 同一筆算力在 各個環節內被重複的計算 所以呢 現在只要看到 新雲端的這些廠商來敲門的話 第一句話就是說 你最終的訂單 到底是不是第五大客戶 就是這五大客戶 如果不是 我們不用談了 我們沒有興趣 我覺得他也可能是怕到就是說 政府他現在就是會搞你這一塊 那我不如就不要 或者是說他可能也知道 冷知的一個風險 連環報"
+      }
+    ],
+    "phonetic_candidates": [
+      {
+        "code": "4554",
+        "name": "橙的",
+        "score": 0.825,
+        "phonetic_similarity": 1.0,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "4123",
+        "name": "晟德",
+        "score": 0.65,
+        "phonetic_similarity": 1.0,
+        "text_similarity": 0.0
+      },
+      {
+        "code": "9934",
+        "name": "成霖",
+        "score": 0.581,
+        "phonetic_similarity": 0.625,
+        "text_similarity": 0.5
+      }
+    ],
+    "updated_at": "2026-12-13T06:46:05"
   }
 }
