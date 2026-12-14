@@ -1502,7 +1502,7 @@
     "correct_name": "力積電",
     "confidence": "high",
     "max_score": 97,
-    "observations": 162,
+    "observations": 163,
     "distinct_videos": 0,
     "video_ids": [],
     "evidence": [
@@ -1547,7 +1547,7 @@
         "text_similarity": 0.333
       }
     ],
-    "updated_at": "2026-12-13T06:39:15"
+    "updated_at": "2026-12-14T06:48:44"
   },
   "創造力|3443": {
     "confidence": "high",
@@ -14789,5 +14789,67 @@
       }
     ],
     "updated_at": "2026-12-13T06:46:05"
+  },
+  "薄通|6179": {
+    "wrong_keyword": "薄通",
+    "correct_code": "6179",
+    "correct_name": "亞通",
+    "confidence": "high",
+    "max_score": 100,
+    "observations": 1,
+    "distinct_videos": 1,
+    "video_ids": [
+      "07b298fe-147e-4b71-9183-8ae57ba53d73"
+    ],
+    "evidence": [
+      {
+        "video_id": "07b298fe-147e-4b71-9183-8ae57ba53d73",
+        "channel": "財女珍妮",
+        "date": "2026-12-14",
+        "title": "2026/12/14(一) 年底還有反彈嗎？",
+        "source": "full_video_validator",
+        "score": 100,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance<=1",
+          "phonetic_top1",
+          "stock_context"
+        ],
+        "context": "你相比於之前大多頭的時候 真的有少了比較多了嘛 所以我覺得 大家來看一下 S&P 500指數的表現 其實也是一樣 上個禮拜五的時候 漲幅最多的我們有講到嗎 是半導體類股嗎 像是MVR漲了1.6%左右 薄通在上個禮拜 算是半導體裡面最強的 其實我想要強調一件事情 就是我們之前不是也有講薄通嗎 雖然你說 我們講的那個時間點到現階段 薄通還是下跌的沒錯 但是如果相比於其他的 那個AI概念股的話 為什麼薄通他這一次在財報之後 他可以有比較強勁的表現 甚至在上個禮拜 逆勢上漲的原因 其實還是因為他的估值很低 然後他跟MVR相比 他又沒有 這些 可能一些禁令 走私的問題出來 再來 就是現在很多的機構 他們",
+        "override_kind": "phonetic",
+        "override_reason": "phonetic_top1_needs_review",
+        "original_code": "QCOM",
+        "original_name": "Qualcomm",
+        "phonetic_top_score": 0.639,
+        "phonetic_lead": 0.0,
+        "needs_review": true
+      }
+    ],
+    "phonetic_candidates": [
+      {
+        "code": "6179",
+        "name": "亞通",
+        "score": 0.639,
+        "phonetic_similarity": 0.714,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "6229",
+        "name": "研通",
+        "score": 0.639,
+        "phonetic_similarity": 0.714,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "8011",
+        "name": "台通",
+        "score": 0.639,
+        "phonetic_similarity": 0.714,
+        "text_similarity": 0.5
+      }
+    ],
+    "updated_at": "2026-12-14T06:57:35"
   }
 }
