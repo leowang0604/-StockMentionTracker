@@ -1502,7 +1502,7 @@
     "correct_name": "力積電",
     "confidence": "high",
     "max_score": 97,
-    "observations": 163,
+    "observations": 164,
     "distinct_videos": 0,
     "video_ids": [],
     "evidence": [
@@ -1547,7 +1547,7 @@
         "text_similarity": 0.333
       }
     ],
-    "updated_at": "2026-12-14T06:48:44"
+    "updated_at": "2026-12-15T13:04:17"
   },
   "創造力|3443": {
     "confidence": "high",
@@ -5961,10 +5961,19 @@
     "wrong_keyword": "盛鴻"
   },
   "真頂ky|4958": {
-    "confidence": "high",
+    "wrong_keyword": "真頂ky",
     "correct_code": "4958",
     "correct_name": "臻鼎-KY",
-    "distinct_videos": 3,
+    "confidence": "high",
+    "max_score": 97,
+    "observations": 4,
+    "distinct_videos": 4,
+    "video_ids": [
+      "330e69f9-30f7-4200-8af9-2ef56362c222",
+      "a275583d-746e-416d-a7ca-7bf69a134775",
+      "d86bbd8d-81f8-43eb-ade0-805bcbe02c1d",
+      "dbb62609-b8ec-4995-85a8-41c643834ec6"
+    ],
     "evidence": [
       {
         "channel": "兆華與股惑仔",
@@ -6031,40 +6040,55 @@
         "source": "explicit-ky-discovery",
         "title": "EP1173｜華許說完讓升息機率大增，9月魔咒能破嗎？MSCI拉尾，Q4還有做夢行情！欣興賣不掉怎辦，盤點各利空該有的跌幅？ft.題材獵人 林漢偉",
         "video_id": "dbb62609-b8ec-4995-85a8-41c643834ec6"
+      },
+      {
+        "video_id": "330e69f9-30f7-4200-8af9-2ef56362c222",
+        "channel": "兆華與股惑仔",
+        "date": "2026-12-15",
+        "title": "EP1245｜漲時無極限、跌時無下限，再度回測前低，市場陷入沒賺錢、低消費的負循環？AI新品依舊在，再平衡要多久時間？ft.題材獵人 林漢偉",
+        "source": "explicit-ky-discovery",
+        "score": 97,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "phonetic_top1",
+          "stock_context",
+          "strong_sector_match"
+        ],
+        "context": "那就變得有點貴了 那再看到台灣你說 今天跌最重 還在破底的是誰 就宅版 那宅版為什麼 就是開始呈現跌跌不休 因為很簡單 他本益比一直在往下修正 就算修正到這邊 其實大家去看一下 所謂的景數啊 南電啊 真頂ky 本益比相較過去的平均 本益比來看 都還是偏高 那現在唯一本益比 比較合理的是星星 因為他的業績是真的 我覺得有比較明顯的成長 所以這些我覺得代表說 如果我們講說 現在以前是本益比 在比誰的比較高 誰的本盟比高 現在是回頭來看 誰的本益比最合理 那剛提到嘛 如果輝達只有8倍本益比 如果台積電只能夠拿15倍本益比 如果現在你看到三星 海力是美光 都拿2倍本益比的時候 對整個AI供應鏈 我覺得",
+        "override_kind": "explicit_ky",
+        "override_reason": "official_ky_identity_with_clear_phonetic_core",
+        "original_code": "4958",
+        "original_name": "臻鼎-KY",
+        "phonetic_top_score": 0.8,
+        "phonetic_lead": 0.30000000000000004
       }
     ],
-    "max_score": 85,
-    "observations": 3,
     "phonetic_candidates": [
       {
         "code": "4958",
         "name": "臻鼎-KY",
-        "phonetic_similarity": 1,
         "score": 0.65,
-        "text_similarity": 0
+        "phonetic_similarity": 1.0,
+        "text_similarity": 0.0
       },
       {
         "code": "5543",
         "name": "桓鼎-KY",
-        "phonetic_similarity": 0.7,
         "score": 0.455,
-        "text_similarity": 0
+        "phonetic_similarity": 0.7,
+        "text_similarity": 0.0
       },
       {
         "code": "1558",
         "name": "伸興",
-        "phonetic_similarity": 0.6,
         "score": 0.39,
-        "text_similarity": 0
+        "phonetic_similarity": 0.6,
+        "text_similarity": 0.0
       }
     ],
-    "updated_at": "2026-08-31T21:54:54",
-    "video_ids": [
-      "a275583d-746e-416d-a7ca-7bf69a134775",
-      "d86bbd8d-81f8-43eb-ade0-805bcbe02c1d",
-      "dbb62609-b8ec-4995-85a8-41c643834ec6"
-    ],
-    "wrong_keyword": "真頂ky"
+    "updated_at": "2026-12-15T13:19:02"
   },
   "碩合|3691": {
     "confidence": "high",
@@ -14851,5 +14875,65 @@
       }
     ],
     "updated_at": "2026-12-14T06:57:35"
+  },
+  "貓連 KY|3665": {
+    "wrong_keyword": "貓連 KY",
+    "correct_code": "3665",
+    "correct_name": "貿聯-KY",
+    "confidence": "high",
+    "max_score": 85,
+    "observations": 1,
+    "distinct_videos": 1,
+    "video_ids": [
+      "330e69f9-30f7-4200-8af9-2ef56362c222"
+    ],
+    "evidence": [
+      {
+        "video_id": "330e69f9-30f7-4200-8af9-2ef56362c222",
+        "channel": "兆華與股惑仔",
+        "date": "2026-12-15",
+        "title": "EP1245｜漲時無極限、跌時無下限，再度回測前低，市場陷入沒賺錢、低消費的負循環？AI新品依舊在，再平衡要多久時間？ft.題材獵人 林漢偉",
+        "source": "explicit-ky-discovery",
+        "score": 85,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "phonetic_top1",
+          "stock_context"
+        ],
+        "context": "家已經漲了 所以就只好印出了那種 再上調10% 20%的報告 就變無限上綱 但現在無限下綱 像我現在看到 南亞科雙紅 我這邊有一份 偽創台達電製帽 台光電奇紅星星 景碩紅素 星雲 日月光 旺夕 紅鏡 貓連 KY 鏡像點 這些都是關鍵指標股 最近外資有調降目標價的 但是你說調降有沒有 調降很多 他就從原本的天上調下來 例如說景碩今天都跌到三百八了 可是他是從一千三百八的目標價 調到七百 離七百也是一個腰斬好嗎 所以外資現在會有一波的降頻潮 那到什麼時候也會麻木掉呢 就怎麼降 股票也不跌了 以前光寶科就遇過 光寶科跌到九幾塊 外資就再出一個報告 把你調降到九十四塊 我一下好像就九十四塊 印象很深 ",
+        "override_kind": "explicit_ky",
+        "override_reason": "official_ky_identity_with_clear_phonetic_core",
+        "original_code": "3665",
+        "original_name": "貿聯-KY",
+        "phonetic_top_score": 0.8,
+        "phonetic_lead": 0.11399999999999999
+      }
+    ],
+    "phonetic_candidates": [
+      {
+        "code": "3665",
+        "name": "貿聯-KY",
+        "score": 0.79,
+        "phonetic_similarity": 1.0,
+        "text_similarity": 0.4
+      },
+      {
+        "code": "4935",
+        "name": "茂林-KY",
+        "score": 0.718,
+        "phonetic_similarity": 0.889,
+        "text_similarity": 0.4
+      },
+      {
+        "code": "4763",
+        "name": "材料*-KY",
+        "score": 0.573,
+        "phonetic_similarity": 0.667,
+        "text_similarity": 0.4
+      }
+    ],
+    "updated_at": "2026-12-15T13:19:02"
   }
 }
