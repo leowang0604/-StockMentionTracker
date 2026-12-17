@@ -1503,7 +1503,7 @@
     "correct_name": "力積電",
     "confidence": "high",
     "max_score": 97,
-    "observations": 166,
+    "observations": 167,
     "distinct_videos": 0,
     "video_ids": [],
     "evidence": [
@@ -1548,7 +1548,7 @@
         "text_similarity": 0.333
       }
     ],
-    "updated_at": "2026-12-16T23:16:26"
+    "updated_at": "2026-12-17T20:50:54"
   },
   "創造力|3443": {
     "confidence": "high",
@@ -15055,5 +15055,121 @@
       }
     ],
     "updated_at": "2026-12-17T00:02:31"
+  },
+  "音樂達|2356": {
+    "wrong_keyword": "音樂達",
+    "correct_code": "2356",
+    "correct_name": "英業達",
+    "confidence": "high",
+    "max_score": 97,
+    "observations": 1,
+    "distinct_videos": 1,
+    "video_ids": [
+      "e069a68a-6f7d-42d5-8155-a6fddbfe3206"
+    ],
+    "evidence": [
+      {
+        "video_id": "e069a68a-6f7d-42d5-8155-a6fddbfe3206",
+        "channel": "兆華與股惑仔",
+        "date": "2026-12-17",
+        "title": "EP1247｜川普G20釋出晶片善意，國安基金加碼至1兆，反彈有理如何延續？利空會有消化完的一天，誰會是活下來的公司？ft.選股教練 陳唯泰",
+        "source": "full_video_validator",
+        "score": 97,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance=2",
+          "phonetic_top1",
+          "stock_context"
+        ],
+        "context": "生之後 去尋找所謂的這個 投資的一個 這個策略跟方法 那因為這次的新的規定 主要是針對海外 所以其實 對於就是在美國有設廠的 這些的一個 主張公司 包括像是廣達 鴻海 然後偽創 這相關的公司 甚至包括音樂達等等 我覺得他們其實未來 很有機會會成為 大哲很大的一個 的一個特殊地位 因為未來 會打他必須要去做實地查核 當然是越近越好 所以我覺得 雖然說現在大家會說 那這個樣子的 晶片指租不賣 會好到ACK 我覺得這件事情沒有錯 但是如果說 從這個投資的價值來看 我知道ACK他們會好 然後2027年也會好 但是如果說就投資價值來看 我反而現在會去考慮 去佈局一些就是 廣達或者是鴻海 或者是 偽創這類",
+        "override_kind": "phonetic",
+        "override_reason": "clear_phonetic_winner",
+        "original_code": "1720",
+        "original_name": "生達",
+        "phonetic_top_score": 0.604,
+        "phonetic_lead": 0.11599999999999999
+      }
+    ],
+    "phonetic_candidates": [
+      {
+        "code": "2356",
+        "name": "英業達",
+        "score": 0.604,
+        "phonetic_similarity": 0.75,
+        "text_similarity": 0.333
+      },
+      {
+        "code": "4995",
+        "name": "晶達",
+        "score": 0.488,
+        "phonetic_similarity": 0.571,
+        "text_similarity": 0.333
+      },
+      {
+        "code": "6576",
+        "name": "逸達",
+        "score": 0.488,
+        "phonetic_similarity": 0.571,
+        "text_similarity": 0.333
+      }
+    ],
+    "updated_at": "2026-12-17T20:59:01"
+  },
+  "鍵點|8021": {
+    "wrong_keyword": "鍵點",
+    "correct_code": "8021",
+    "correct_name": "尖點",
+    "confidence": "high",
+    "max_score": 100,
+    "observations": 1,
+    "distinct_videos": 1,
+    "video_ids": [
+      "4091b2b0-3cfd-4858-a1de-6f8229a221ae"
+    ],
+    "evidence": [
+      {
+        "video_id": "4091b2b0-3cfd-4858-a1de-6f8229a221ae",
+        "channel": "投資癮",
+        "date": "2026-12-17",
+        "title": "EP361 切這一兆小蛋糕",
+        "source": "phonetic-discovery",
+        "score": 100,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance<=1",
+          "phonetic_top1",
+          "stock_context"
+        ],
+        "context": "那些沒有破錢低的 像昨天市場因破了錢低之後 但是沒有出量 直接接個吉拉反彈之後 今天又大漲上去了 不過大漲上去之後 你還是看到 整個趨勢還是還是下降趨勢 所以不會太過於積極 但我自己有點用過去那幾個關鍵點 去找尋一些已經上升趨勢的 或盤省創高的一些公司 其實慢慢越來越多 我自己蠻喜歡的 只不過我不可能每一次公司都買進 是可以啦 只是你的部位就很小 很小的部位真的翻展了三倍 五倍 十倍 對你的整體績效來說是沒有太大意 所以需要先發散再緊縮 集中之後才有可能放大獲利 你不可能每一次公司都壓大住 所以會慢慢去篩選書裡 把我自己的分類做好 我覺得這件事情已經開始了 但是我不知道市場外的聲音是怎麼樣 包"
+      }
+    ],
+    "phonetic_candidates": [
+      {
+        "code": "8021",
+        "name": "尖點",
+        "score": 0.825,
+        "phonetic_similarity": 1.0,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "2303",
+        "name": "聯電",
+        "score": 0.569,
+        "phonetic_similarity": 0.875,
+        "text_similarity": 0.0
+      },
+      {
+        "code": "6843",
+        "name": "進典",
+        "score": 0.569,
+        "phonetic_similarity": 0.875,
+        "text_similarity": 0.0
+      }
+    ],
+    "updated_at": "2026-12-17T21:13:16"
   }
 }
