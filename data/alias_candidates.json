@@ -1057,11 +1057,12 @@
     "correct_name": "中美晶",
     "confidence": "high",
     "max_score": 100,
-    "observations": 8,
-    "distinct_videos": 8,
+    "observations": 9,
+    "distinct_videos": 9,
     "video_ids": [
       "0da08e88-66a9-4152-a636-ec02d830e286",
       "4851850f-b15c-4ee9-a8fe-1c23e6067ac3",
+      "4e120b5a-1c5e-4c55-a01a-a8245eb9334e",
       "4e6f1716-0c30-47aa-bfd2-9da24b94aa65",
       "5de1d356-c872-4704-ac95-f15b4b112d8a",
       "806c884a-70ff-43e5-9377-62e92a34fdc9",
@@ -1070,27 +1071,6 @@
       "dfc29c49-1cbb-4889-8050-8da76b7df44b"
     ],
     "evidence": [
-      {
-        "channel": "韭菜畢業班",
-        "context": "等一下也可以聊一下 立機電也是自己有出來 再繼續說 他後續的一個佈局是這樣 我們今天這一集也會聊到 所以我們看到 各大族群其實都有所表現 那當然我們 還是有注意到 細金園是有正當休息 那其中我們看到 中美金 他是在細金園 如果大家有看財地圖的話 他氣氛只是 現在是直接飆到最高 那也很明顯的 可以看到他表現 其實是 禮拜三相對最好的 那前幾天表現 其實是 環球金跟合金在做表現 但是我覺得這種東西 就有時候就是這樣 他雖然說今天是這個東西當道 就最強的就是這個東西 但不一定隔天就代表還是他 大家還是要注意一下 那個氣氛值上面的變化 那我覺得 已經漲了兩三天的東西 稍微休息一下 震盪一下 我覺得這也",
-        "date": "2026-07-15",
-        "original_code": "2891",
-        "original_name": "中信金",
-        "override_kind": "contextual",
-        "override_reason": "scoped_context_alias",
-        "reasons": [
-          "known_stock_code",
-          "code_name_match",
-          "original_in_context",
-          "name_distance<=1",
-          "phonetic_top1",
-          "strong_sector_match"
-        ],
-        "score": 100,
-        "source": "full_video_validator",
-        "title": "EP243 | 聯電發光 / 台塑集團",
-        "video_id": "4e6f1716-0c30-47aa-bfd2-9da24b94aa65"
-      },
       {
         "channel": "韭菜畢業班",
         "context": "個消息而受到太大幅度的影響 那因為主要原因 我們其實就分成幾個層面 來跟大家聊一下好了 以台灣的太陽來講 我們可能會去看就是帽迪 但是帽迪他 其實在2010年就已經成立了美國的職公司了 然後再來就像是中美金跟聯合再生 其實在2026年的7月21日的時候 也有宣佈他們會去在美國投資太陽的模組廠 所以在地的採購這些補貼他也會遲到 同時也是可以 就是之後如果出現這種消息的話 並不會影響著太多 另外一件事就我們可以看到 像環球金 他也在美國投資了7.5B美元 去設置一個矽金原廠 所以這個也其實也就完全符合 現在美國本土產能要求這件事情 那其實在這樣子的狀況之下 不需要繳這一個232關稅的前提之下 我覺",
@@ -1178,6 +1158,27 @@
         "override_reason": "scoped_context_alias",
         "original_code": "2891",
         "original_name": "中信金"
+      },
+      {
+        "video_id": "4e120b5a-1c5e-4c55-a01a-a8245eb9334e",
+        "channel": "兆華與股惑仔",
+        "date": "2026-12-16",
+        "title": "EP1246｜破底V轉又放量，狂拉2099點，誰是逆轉幫手？輝達、FED兩把刀在砍，還沒脫離險境，右側短打、左側調整！ft.冠軍操盤手 楊雲翔",
+        "source": "full_video_validator",
+        "score": 100,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance<=1",
+          "phonetic_top1",
+          "strong_sector_match"
+        ],
+        "context": "前一以上的收益 那當然不會是這樣子 他應該是 也是用提列的方式 所以南亞會 前一波會這樣漲 當然就因素 可是南亞相對於說他的 PB值現在應該是不低了 就高了 對 是不低了 那其他來講 我覺得說 其實像中美金這種也是 他中美金 他現在只剩下 大概PB值大概剩下1 對 那另外有一些 一些比較小的 像集團 像君豪 可能沒有注意到君豪 下面有所謂的君華 君華 對 君豪他持有 君豪是持有56% 所以變成說君豪六幾塊錢 然後他的 禁止110塊 可是相對於君豪 回饋回來 基本上一年可能 君豪是 EPS大概是快30塊錢 所以可能貢獻回來 等於是貢獻他 大概3塊的EPS 那如果就幾十塊錢的 這個股價來講 就是有",
+        "override_kind": "contextual",
+        "override_reason": "scoped_context_alias",
+        "original_code": "2891",
+        "original_name": "中信金"
       }
     ],
     "phonetic_candidates": [
@@ -1203,7 +1204,7 @@
         "text_similarity": 0.667
       }
     ],
-    "updated_at": "2026-10-08T21:59:16"
+    "updated_at": "2026-12-17T00:02:37"
   },
   "以發|6425": {
     "confidence": "high",
@@ -1502,7 +1503,7 @@
     "correct_name": "力積電",
     "confidence": "high",
     "max_score": 97,
-    "observations": 165,
+    "observations": 166,
     "distinct_videos": 0,
     "video_ids": [],
     "evidence": [
@@ -1547,7 +1548,7 @@
         "text_similarity": 0.333
       }
     ],
-    "updated_at": "2026-12-16T07:49:04"
+    "updated_at": "2026-12-16T23:16:26"
   },
   "創造力|3443": {
     "confidence": "high",
@@ -14935,5 +14936,124 @@
       }
     ],
     "updated_at": "2026-12-15T13:19:02"
+  },
+  "君華|6640": {
+    "wrong_keyword": "君華",
+    "correct_code": "6640",
+    "correct_name": "均華",
+    "confidence": "medium",
+    "max_score": 65,
+    "observations": 1,
+    "distinct_videos": 1,
+    "video_ids": [
+      "4e120b5a-1c5e-4c55-a01a-a8245eb9334e"
+    ],
+    "evidence": [
+      {
+        "video_id": "4e120b5a-1c5e-4c55-a01a-a8245eb9334e",
+        "channel": "兆華與股惑仔",
+        "date": "2026-12-16",
+        "title": "EP1246｜破底V轉又放量，狂拉2099點，誰是逆轉幫手？輝達、FED兩把刀在砍，還沒脫離險境，右側短打、左側調整！ft.冠軍操盤手 楊雲翔",
+        "source": "phonetic-discovery",
+        "score": 65,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance<=1",
+          "phonetic_top1",
+          "strong_sector_mismatch"
+        ],
+        "context": "不低了 就高了 對 是不低了 那其他來講 我覺得說 其實像中美金這種也是 他中美金 他現在只剩下 大概PB值大概剩下1 對 那另外有一些 一些比較小的 像集團 像君豪 可能沒有注意到君豪 下面有所謂的君華 君華 對 君豪他持有 君豪是持有56% 所以變成說君豪六幾塊錢 然後他的 禁止110塊 可是相對於君豪 回饋回來 基本上一年可能 君豪是 EPS大概是快30塊錢 所以可能貢獻回來 等於是貢獻他 大概3塊的EPS 那如果就幾十塊錢的 這個股價來講 就是有類似這樣就是說 如果這種 大幅的回饋 然後你的子公司又是 這種高價 然後會有機會強噴 可是你的子公司 如果他PB值比較高 那可以用這樣的 方式"
+      }
+    ],
+    "phonetic_candidates": [
+      {
+        "code": "6640",
+        "name": "均華",
+        "score": 0.825,
+        "phonetic_similarity": 1.0,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "1565",
+        "name": "精華",
+        "score": 0.639,
+        "phonetic_similarity": 0.714,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "2707",
+        "name": "晶華",
+        "score": 0.639,
+        "phonetic_similarity": 0.714,
+        "text_similarity": 0.5
+      }
+    ],
+    "updated_at": "2026-12-17T00:02:21"
+  },
+  "華芳店|2344": {
+    "wrong_keyword": "華芳店",
+    "correct_code": "2344",
+    "correct_name": "華邦電",
+    "confidence": "high",
+    "max_score": 100,
+    "observations": 1,
+    "distinct_videos": 1,
+    "video_ids": [
+      "4e120b5a-1c5e-4c55-a01a-a8245eb9334e"
+    ],
+    "evidence": [
+      {
+        "video_id": "4e120b5a-1c5e-4c55-a01a-a8245eb9334e",
+        "channel": "兆華與股惑仔",
+        "date": "2026-12-16",
+        "title": "EP1246｜破底V轉又放量，狂拉2099點，誰是逆轉幫手？輝達、FED兩把刀在砍，還沒脫離險境，右側短打、左側調整！ft.冠軍操盤手 楊雲翔",
+        "source": "full_video_validator",
+        "score": 100,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance=2",
+          "phonetic_top1",
+          "stock_context",
+          "weak_sector_match",
+          "strong_sector_match"
+        ],
+        "context": "天就看 他很記憶體都有 我先去看他的華興 他的PV值大概有0.5幾 也就是說 他20幾塊禁止是大概46.8元 當然你不能單看禁止 因為他被歸類在傳產 可是他旗下的職公司 都是電子公司 那最大的幾家就是華芳店 跟華興科 現在這兩家都是一直銀售在強噴 然後EP在成長 那現在我看到是說 比如說我們講說華芳 這個華興來講 他的股本在440億 可是第三季 光華芳店貢獻給他的 就將近有80幾億的收益 那等於是你換算 如果華芳店加華興科 整體來講 他可能一季就貢獻他快100億 那100億就是兩塊多 單季就兩塊多 那如果就以這樣來講 他為什麼今年被估值估值說 今年可能華興會賺7塊錢 其實這7塊錢 你也大概有接",
+        "override_kind": "phonetic",
+        "override_reason": "phonetic_top1_needs_review",
+        "original_code": "1305",
+        "original_name": "華夏",
+        "phonetic_top_score": 0.708,
+        "phonetic_lead": 0.05999999999999994,
+        "needs_review": true
+      }
+    ],
+    "phonetic_candidates": [
+      {
+        "code": "2344",
+        "name": "華邦電",
+        "score": 0.708,
+        "phonetic_similarity": 0.909,
+        "text_similarity": 0.333
+      },
+      {
+        "code": "6788",
+        "name": "華景電",
+        "score": 0.648,
+        "phonetic_similarity": 0.818,
+        "text_similarity": 0.333
+      },
+      {
+        "code": "1603",
+        "name": "華電",
+        "score": 0.53,
+        "phonetic_similarity": 0.636,
+        "text_similarity": 0.333
+      }
+    ],
+    "updated_at": "2026-12-17T00:02:31"
   }
 }
