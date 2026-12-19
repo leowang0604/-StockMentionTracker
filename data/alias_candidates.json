@@ -1503,7 +1503,7 @@
     "correct_name": "力積電",
     "confidence": "high",
     "max_score": 97,
-    "observations": 168,
+    "observations": 169,
     "distinct_videos": 0,
     "video_ids": [],
     "evidence": [
@@ -1548,7 +1548,7 @@
         "text_similarity": 0.333
       }
     ],
-    "updated_at": "2026-12-18T20:51:53"
+    "updated_at": "2026-12-19T19:58:50"
   },
   "創造力|3443": {
     "confidence": "high",
@@ -15171,5 +15171,60 @@
       }
     ],
     "updated_at": "2026-12-17T21:13:16"
+  },
+  "衛星|2377": {
+    "wrong_keyword": "衛星",
+    "correct_code": "2377",
+    "correct_name": "微星",
+    "confidence": "high",
+    "max_score": 100,
+    "observations": 1,
+    "distinct_videos": 1,
+    "video_ids": [
+      "4c0e562f-4f8b-4e2b-8e19-6f77f53a613d"
+    ],
+    "evidence": [
+      {
+        "video_id": "4c0e562f-4f8b-4e2b-8e19-6f77f53a613d",
+        "channel": "股癌",
+        "date": "2026-12-19",
+        "title": "EP724 | 🌧️",
+        "source": "phonetic-discovery",
+        "score": 100,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance<=1",
+          "phonetic_top1",
+          "stock_context"
+        ],
+        "context": "再來就是 就算大家有看到這個趨勢 可是他就在那邊一直牛皮 一直洗一直甩 然後甩到大家都不相信的時候 可能才動起來 但今年就是屬於那種非常乾脆的行情 就是只要有各種題材被丟出來 被大家發現 在可能年初的衛星到光 然後到後來的各式各樣的元件 到近期的話就是衛星跟自然 年初的衛星跟蝦蝦的衛星 又有點不太一樣 蝦蝦的衛星比較偏向是衛星運算 但總之就是這些題材丟出來 不管它背後代表的基本面 何時會兌現 可是就是立刻都有反應 所以這個以交易的角度來講 就是屬於一個非常好作盤 那當然在回檔的時候 那是另外一回事 就是不要說回檔之後 然後開始抱怨說 什麼這個標的殺人 重點是 那你為什麼要在最高點的時候追進去 "
+      }
+    ],
+    "phonetic_candidates": [
+      {
+        "code": "2377",
+        "name": "微星",
+        "score": 0.825,
+        "phonetic_similarity": 1.0,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "6185",
+        "name": "幃翔",
+        "score": 0.569,
+        "phonetic_similarity": 0.875,
+        "text_similarity": 0.0
+      },
+      {
+        "code": "6669",
+        "name": "緯穎",
+        "score": 0.557,
+        "phonetic_similarity": 0.857,
+        "text_similarity": 0.0
+      }
+    ],
+    "updated_at": "2026-12-19T20:10:33"
   }
 }
