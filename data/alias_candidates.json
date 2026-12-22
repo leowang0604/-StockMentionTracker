@@ -1503,7 +1503,7 @@
     "correct_name": "力積電",
     "confidence": "high",
     "max_score": 97,
-    "observations": 171,
+    "observations": 172,
     "distinct_videos": 0,
     "video_ids": [],
     "evidence": [
@@ -1548,7 +1548,7 @@
         "text_similarity": 0.333
       }
     ],
-    "updated_at": "2026-12-21T23:17:41"
+    "updated_at": "2026-12-22T21:43:06"
   },
   "創造力|3443": {
     "confidence": "high",
@@ -15226,5 +15226,183 @@
       }
     ],
     "updated_at": "2026-12-19T20:10:33"
+  },
+  "颱藥|4746": {
+    "wrong_keyword": "颱藥",
+    "correct_code": "4746",
+    "correct_name": "台耀",
+    "confidence": "high",
+    "max_score": 97,
+    "observations": 1,
+    "distinct_videos": 1,
+    "video_ids": [
+      "f3df151c-0610-445f-9b49-4d513f9717ff"
+    ],
+    "evidence": [
+      {
+        "video_id": "f3df151c-0610-445f-9b49-4d513f9717ff",
+        "channel": "兆華與股惑仔",
+        "date": "2026-12-22",
+        "title": "EP1250｜美國晶片禁令過關，台股反應慢半拍？主流產業強恆強，載板、CCL、散熱哭泣，夢的智邦還是受了傷？ft.型男股神 陳威良",
+        "source": "full_video_validator",
+        "score": 97,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance=2",
+          "phonetic_top1",
+          "stock_context"
+        ],
+        "context": "經賺了17.85元 這完全就是中華資安的兩倍 所以我如果現在 同樣大概有五六十萬 我要往哪裡擺 我覺得這個真的沒有標準答案 是看你選擇短線重視 還是長線重質 那同樣道理 之前也有這個股友問到 627是颱藥 颱藥今天剩下565元了 它的價格都比中華資安還低 可是它前三季已經賺了25.41元 那我比突然覺得稀涼了起來 對 這個就是市場現在的資金告訴你 風往自安吹 那如果你要逆勢 就是要用時間去等 風往自安吹 而且我覺得台灣市場 當然我想全世界的股票市場 可能都有這樣的現象 但因為我們人在台灣 比較知道在玩什麼東西 什麼意思呢 就是一開始自安吹 會先想到的是比較多是軟體 那後來如果你延伸到有一些國防",
+        "override_kind": "phonetic",
+        "override_reason": "phonetic_top1_needs_review",
+        "original_code": "3044",
+        "original_name": "健鼎",
+        "phonetic_top_score": 0.65,
+        "phonetic_lead": 0.0,
+        "needs_review": true
+      }
+    ],
+    "phonetic_candidates": [
+      {
+        "code": "4746",
+        "name": "台耀",
+        "score": 0.65,
+        "phonetic_similarity": 1.0,
+        "text_similarity": 0.0
+      },
+      {
+        "code": "6274",
+        "name": "台燿",
+        "score": 0.65,
+        "phonetic_similarity": 1.0,
+        "text_similarity": 0.0
+      },
+      {
+        "code": "6838",
+        "name": "台新藥",
+        "score": 0.55,
+        "phonetic_similarity": 0.667,
+        "text_similarity": 0.333
+      }
+    ],
+    "updated_at": "2026-12-22T21:54:33"
+  },
+  "上穎|2049": {
+    "wrong_keyword": "上穎",
+    "correct_code": "2049",
+    "correct_name": "上銀",
+    "confidence": "high",
+    "max_score": 100,
+    "observations": 1,
+    "distinct_videos": 1,
+    "video_ids": [
+      "f3df151c-0610-445f-9b49-4d513f9717ff"
+    ],
+    "evidence": [
+      {
+        "video_id": "f3df151c-0610-445f-9b49-4d513f9717ff",
+        "channel": "兆華與股惑仔",
+        "date": "2026-12-22",
+        "title": "EP1250｜美國晶片禁令過關，台股反應慢半拍？主流產業強恆強，載板、CCL、散熱哭泣，夢的智邦還是受了傷？ft.型男股神 陳威良",
+        "source": "full_video_validator",
+        "score": 100,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance<=1",
+          "phonetic_top1",
+          "stock_context"
+        ],
+        "context": "了 我快速滑一下 應該剩五十檔 有二十檔東西不見了 出掉了 我很遜啦 我很遜是說 這一波我明明就知道 子安跟機器人不錯 那剛剛溫良說 那你買哪一檔 我說你不要在傷口上撒鹽 真的撒鹽 但是我個人的話 像上穎我是真的很看好說 上穎他繼續長 是有 是對這個族群比較健康的 因為他就是大哥 對 這個族群真的要有大哥 以前上穎就是股性最差的 他的子宮是大贏 我也還比較好一點 對 那這一次的話就不只上穎 很多這個 可能大家第一代的 例如說像視覺的 嘉能 這個索羅門 有在漲 然後最貴的 新代 股王也在漲 其實新代在漲 我覺得也很重要 沒錯 對 新代和上穎 是我會看 這個族群 他的延續性好不好 非常重要的兩檔股",
+        "override_kind": "phonetic",
+        "override_reason": "phonetic_top1_needs_review",
+        "original_code": "1316",
+        "original_name": "上曜",
+        "phonetic_top_score": 0.753,
+        "phonetic_lead": 0.0
+      }
+    ],
+    "phonetic_candidates": [
+      {
+        "code": "2049",
+        "name": "上銀",
+        "score": 0.753,
+        "phonetic_similarity": 0.889,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "6728",
+        "name": "上洋",
+        "score": 0.753,
+        "phonetic_similarity": 0.889,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "4770",
+        "name": "上品",
+        "score": 0.681,
+        "phonetic_similarity": 0.778,
+        "text_similarity": 0.5
+      }
+    ],
+    "updated_at": "2026-12-22T21:54:35"
+  },
+  "嘉能|2374": {
+    "wrong_keyword": "嘉能",
+    "correct_code": "2374",
+    "correct_name": "佳能",
+    "confidence": "high",
+    "max_score": 100,
+    "observations": 1,
+    "distinct_videos": 1,
+    "video_ids": [
+      "f3df151c-0610-445f-9b49-4d513f9717ff"
+    ],
+    "evidence": [
+      {
+        "video_id": "f3df151c-0610-445f-9b49-4d513f9717ff",
+        "channel": "兆華與股惑仔",
+        "date": "2026-12-22",
+        "title": "EP1250｜美國晶片禁令過關，台股反應慢半拍？主流產業強恆強，載板、CCL、散熱哭泣，夢的智邦還是受了傷？ft.型男股神 陳威良",
+        "source": "full_video_validator",
+        "score": 100,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance<=1",
+          "phonetic_top1",
+          "stock_context"
+        ],
+        "context": "有 是對這個族群比較健康的 因為他就是大哥 對 這個族群真的要有大哥 以前上穎就是股性最差的 他的子宮是大贏 我也還比較好一點 對 那這一次的話就不只上穎 很多這個 可能大家第一代的 例如說像視覺的 嘉能 這個索羅門 有在漲 然後最貴的 新代 股王也在漲 其實新代在漲 我覺得也很重要 沒錯 對 新代和上穎 是我會看 這個族群 他的延續性好不好 非常重要的兩檔股票 完全認同 就是說 一個族群 秦賊要秦王 一般來說 你不愛乎就會看 價格最高的股王 那就是新代 那不然就是 權重最大的 那就是上穎 所以這兩檔股票 也是剛好就是 這兩三年全部都在飆 全部都在噴 所以我覺得機器人 也代表說 現在的市場的大"
+      }
+    ],
+    "phonetic_candidates": [
+      {
+        "code": "2374",
+        "name": "佳能",
+        "score": 0.825,
+        "phonetic_similarity": 1.0,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "2067",
+        "name": "嘉鋼",
+        "score": 0.639,
+        "phonetic_similarity": 0.714,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "3016",
+        "name": "嘉晶",
+        "score": 0.639,
+        "phonetic_similarity": 0.714,
+        "text_similarity": 0.5
+      }
+    ],
+    "updated_at": "2026-12-22T21:54:35"
   }
 }
