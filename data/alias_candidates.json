@@ -1503,7 +1503,7 @@
     "correct_name": "力積電",
     "confidence": "high",
     "max_score": 97,
-    "observations": 172,
+    "observations": 173,
     "distinct_videos": 0,
     "video_ids": [],
     "evidence": [
@@ -1548,7 +1548,7 @@
         "text_similarity": 0.333
       }
     ],
-    "updated_at": "2026-12-22T21:43:06"
+    "updated_at": "2026-12-23T21:39:11"
   },
   "創造力|3443": {
     "confidence": "high",
@@ -13219,10 +13219,11 @@
     "correct_name": "生泰",
     "confidence": "high",
     "max_score": 100,
-    "observations": 1,
-    "distinct_videos": 1,
+    "observations": 2,
+    "distinct_videos": 2,
     "video_ids": [
-      "5efa0892-4cb9-4f82-a1fc-21f0a49a2b9c"
+      "5efa0892-4cb9-4f82-a1fc-21f0a49a2b9c",
+      "8b3bf207-e831-4b5a-bca4-f9745adb234a"
     ],
     "evidence": [
       {
@@ -13241,6 +13242,23 @@
           "stock_context"
         ],
         "context": "分擔一些風險 我們幫你做 所以我們幫你把所有周圍的基礎設施 跟一些你不想做的麻煩事 全部都幫你包了 接著讓這些團隊 可以無後顧之憂的往前衝 這就是我們的目標 也非常感謝一下 越來越多夥伴的加入 我們的生態系越來越完整 其實是相信 假以時就應該也不用太久 那大家就可以看到一個 非常強韌的 台灣新創遊戲的生態系 我覺得生態系是非常重要的 那當然我們不是說什麼 在我們之前沒有這樣子的東西 其實有很多前輩 曾經在前面努力過 那只是在我們加入之後 我們希望可以把它做得更好 我們希望可以把他 推到一個更大的舞台 那希望一切都可以順利成功 大概這樣 那也簡單的跟我們的聽眾報告一下 因為是非常感謝我們各位聽眾"
+      },
+      {
+        "video_id": "8b3bf207-e831-4b5a-bca4-f9745adb234a",
+        "channel": "財女珍妮",
+        "date": "2026-12-23",
+        "title": "2026/12/23(三) 費半再崩，輝達被降評，CUDA 護城河鬆動了嗎？",
+        "source": "phonetic-discovery",
+        "score": 100,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance<=1",
+          "phonetic_top1",
+          "stock_context"
+        ],
+        "context": "經繞過了 揮達大部分的軟體互成合 也就是我們所謂的 這個枯擋 但大家想想看 過去我們一直講說 NVJA為什麼他有非常強的互成合 客戶都搶不走的原因 就是因為他的軟硬折合 其實是非常好 你今天這個枯打的生態系 是NVJA花了20年去打造的軟體生態 今天客戶就算他今天覺得 oh AMD的這個硬體很便宜 但是你光是要重寫 這個底層的運算層世好了 你要去調校這種排程 就要燒掉大量工程師的時間 所以最簡單的方式就是 我不要換 反正我就是套在這個NVJA的生態系裡面 他現在能用東西也很好 規格也很高 那我就繼續用 然後在過去這種 我需要大量的算力的時代 那我的訓練就是靠NVJA 所以他的試戰率其實也是很高"
       }
     ],
     "phonetic_candidates": [
@@ -13266,7 +13284,7 @@
         "text_similarity": 0.0
       }
     ],
-    "updated_at": "2026-11-11T23:18:32"
+    "updated_at": "2026-12-23T22:26:49"
   },
   "麗台|2465": {
     "wrong_keyword": "麗台",
