@@ -1503,7 +1503,7 @@
     "correct_name": "力積電",
     "confidence": "high",
     "max_score": 97,
-    "observations": 175,
+    "observations": 176,
     "distinct_videos": 0,
     "video_ids": [],
     "evidence": [
@@ -1548,7 +1548,7 @@
         "text_similarity": 0.333
       }
     ],
-    "updated_at": "2026-12-25T21:40:41"
+    "updated_at": "2026-12-26T20:31:23"
   },
   "創造力|3443": {
     "confidence": "high",
@@ -15422,5 +15422,129 @@
       }
     ],
     "updated_at": "2026-12-22T21:54:35"
+  },
+  "台瀉|1101": {
+    "wrong_keyword": "台瀉",
+    "correct_code": "1101",
+    "correct_name": "台泥",
+    "confidence": "high",
+    "max_score": 100,
+    "observations": 1,
+    "distinct_videos": 1,
+    "video_ids": [
+      "75cd35b2-8a0b-4079-976e-62282d0c8336"
+    ],
+    "evidence": [
+      {
+        "video_id": "75cd35b2-8a0b-4079-976e-62282d0c8336",
+        "channel": "股癌",
+        "date": "2026-12-26",
+        "title": "EP726 | 🎄",
+        "source": "full_video_validator",
+        "score": 100,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance<=1",
+          "phonetic_top1",
+          "stock_context"
+        ],
+        "context": "項目 然後跟中國反制的東西 好像台灣的空間並沒有到很大 但不一定 這個有時候是邊走邊推 才可以找到說 可能有一些契機的產生 類似前陣子我們在聊到 美國這邊可能有一些雷射晶片 不能夠出給中國的時候 其實台瀉的廠商 像是發發個關係器也有搭發 那時候就是有機會 可以去接下 就是這一部分的光通相關的晶片 所以這個都是有機會 在後面會有延伸產生的可能性的 一些契機 就大家可以注意 其實每次的一些壞消息背後 它都會 類似烏雲後面的一道光 一定會有東西可能會因此受惠 但是以短期來說 我覺得市場的不確定性 又在額外的往上跌加 但好在就是觀察夜盤 因為台灣是修盤的一個狀態 觀察夜盤我是覺得好像 沒有特別大的一個",
+        "override_kind": "phonetic",
+        "override_reason": "phonetic_top1_needs_review",
+        "original_code": "2308",
+        "original_name": "台達電",
+        "phonetic_top_score": 0.608,
+        "phonetic_lead": 0.0,
+        "needs_review": true
+      }
+    ],
+    "phonetic_candidates": [
+      {
+        "code": "1101",
+        "name": "台泥",
+        "score": 0.608,
+        "phonetic_similarity": 0.667,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "5353",
+        "name": "台林",
+        "score": 0.608,
+        "phonetic_similarity": 0.667,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "2103",
+        "name": "台橡",
+        "score": 0.581,
+        "phonetic_similarity": 0.625,
+        "text_similarity": 0.5
+      }
+    ],
+    "updated_at": "2026-12-26T20:46:06"
+  },
+  "台坡|1802": {
+    "wrong_keyword": "台坡",
+    "correct_code": "1802",
+    "correct_name": "台玻",
+    "confidence": "high",
+    "max_score": 100,
+    "observations": 1,
+    "distinct_videos": 1,
+    "video_ids": [
+      "221c9503-7667-45f7-aa6d-c899b5a35884"
+    ],
+    "evidence": [
+      {
+        "video_id": "221c9503-7667-45f7-aa6d-c899b5a35884",
+        "channel": "兆華與股惑仔",
+        "date": "2026-12-26",
+        "title": "EP1253｜最後3個月，全年績效從超前變成不達標！知名主力氣到換分點，誰是籌碼贏家？多空都能賺錢的秘訣！ft.權證小哥",
+        "source": "full_video_validator",
+        "score": 100,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance<=1",
+          "phonetic_top1",
+          "stock_context"
+        ],
+        "context": "你的所有資產打九折 你原本可以買一個部位的 現在可以買到三個部位 所以你也是觀察 在高檔的時候 有一些厲害的分點 他們可能就在鬆動了 就高檔出貨的形態 那剛好出貨 例如說像我們在 事務課程裡面提到的台坡 那時候一邊錄影的時候 台坡一邊漲 我們說這個在賣 是怎麼可能會一直漲 我們一邊錄的時候 這個一直漲 後面台坡這整個崩盤 這個剛好都在錄影 我們在錄課中都講到 那台坡它也是有特定分點 在高檔大賣 那我們就遇到中股票 我們都會佈典空單 除了台坡以外 還有我大部分的資金 都留在可承上面 可承這波根本沒啥影響 不是 可承老闆有沒有請你去吃飯 因為我認識小哥 真的沒有 呼籲一下 我認識小哥到現在 他的存",
+        "override_kind": "phonetic",
+        "override_reason": "phonetic_top1_needs_review",
+        "original_code": "4736",
+        "original_name": "泰博",
+        "phonetic_top_score": 0.695,
+        "phonetic_lead": 0.08699999999999997,
+        "needs_review": true
+      }
+    ],
+    "phonetic_candidates": [
+      {
+        "code": "1802",
+        "name": "台玻",
+        "score": 0.695,
+        "phonetic_similarity": 0.8,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "4746",
+        "name": "台耀",
+        "score": 0.608,
+        "phonetic_similarity": 0.667,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "6274",
+        "name": "台燿",
+        "score": 0.608,
+        "phonetic_similarity": 0.667,
+        "text_similarity": 0.5
+      }
+    ],
+    "updated_at": "2026-12-26T20:53:08"
   }
 }
