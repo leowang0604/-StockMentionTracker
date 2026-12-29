@@ -1503,7 +1503,7 @@
     "correct_name": "力積電",
     "confidence": "high",
     "max_score": 97,
-    "observations": 178,
+    "observations": 179,
     "distinct_videos": 0,
     "video_ids": [],
     "evidence": [
@@ -1548,7 +1548,7 @@
         "text_similarity": 0.333
       }
     ],
-    "updated_at": "2026-12-29T00:49:27"
+    "updated_at": "2026-12-29T22:28:45"
   },
   "創造力|3443": {
     "confidence": "high",
@@ -14667,11 +14667,12 @@
     "correct_code": "1294",
     "correct_name": "漢田生技",
     "confidence": "high",
-    "max_score": 82,
-    "observations": 1,
-    "distinct_videos": 1,
+    "max_score": 97,
+    "observations": 2,
+    "distinct_videos": 2,
     "video_ids": [
-      "2f68b59d-5e62-4019-a5ee-a0d6c4875e50"
+      "2f68b59d-5e62-4019-a5ee-a0d6c4875e50",
+      "a21bb466-1e4a-4b11-8e78-db4252ef8b9f"
     ],
     "evidence": [
       {
@@ -14689,6 +14690,30 @@
           "phonetic_top1"
         ],
         "context": "這個金額大概有將近20億美金 那其實 所以從浩鼎就看到 其實他有幾家掛牌的公司 我舉幾家就是已經掛牌 然後最近比較領紅的股票 然後再看他有一些 未來你可以關注 例如說你看浩鼎的這個授權 就看到他一家叫安基生技 那這一家在明年就要掛牌了 那他掛牌的前提就是 他要有一個授權 他要拿到一個授權 他能夠掛牌 所以你就知道說 你基本上你就知道說 未來有一個授權 那他有授權之後才會掛牌 那接著是今天的合同課其實也很強 合同課也很強 那合同課就是做合醫藥的 那其實你就可以去留意 幫他做合醫藥代工的集成生技 他最近正在進牌 那我覺得這個進牌價格 非常的划算 因為他前一次的憲針是半四十六 他這一次進牌居然只用三",
+        "override_kind": "phonetic",
+        "override_reason": "phonetic_top1_needs_review",
+        "original_code": "6589",
+        "original_name": "台康生技",
+        "phonetic_top_score": 0.639,
+        "phonetic_lead": 0.014000000000000012,
+        "needs_review": true
+      },
+      {
+        "video_id": "a21bb466-1e4a-4b11-8e78-db4252ef8b9f",
+        "channel": "兆華與股惑仔",
+        "date": "2026-12-29",
+        "title": "EP1255｜2026年的利空沒解決，但利多也沒消失，底就在這？新舊AI的抉擇，打3折的PCB、還是強恆強的資安、機器人？ft.操盤手 黃豐凱",
+        "source": "full_video_validator",
+        "score": 97,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance=2",
+          "phonetic_top1",
+          "stock_context"
+        ],
+        "context": "過 這盤老爺在休息 其實基因就在 這個資安機器 還有生技的身上 有沒有講耗頂 還記得嗎 耗頂一下就長了一大段 耀華耀也長很多 耀華耀也長了一大段 然後我說 當耗頂長完之後 你還可以留意什麼 還可以留意安基生技 還有台保生技 這些都是今年會長的股票 只是說好的時間點 你自己要去抓 就是股票的時候是這樣 就是說 當他 熱度稍微降一點的時候 你是不是知道 自己該去加碼 還是等到他又再度 漲上去你去追 其實是不一樣的心態 不一樣的心態 就是當他漲一段休息 你去低階 然後等他再漲上去 其實你就可以做一點獲利調節 就好像我們剛才講的立端一樣 其實 我們講他的時候 其實還很低 現在已經是很高了 一樣啊 中華",
         "override_kind": "phonetic",
         "override_reason": "phonetic_top1_needs_review",
         "original_code": "6589",
@@ -14721,7 +14746,7 @@
         "text_similarity": 0.5
       }
     ],
-    "updated_at": "2026-12-11T08:24:37"
+    "updated_at": "2026-12-29T22:42:13"
   },
   "藥娃藥|6446": {
     "wrong_keyword": "藥娃藥",
