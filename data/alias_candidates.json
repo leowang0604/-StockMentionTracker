@@ -1503,7 +1503,7 @@
     "correct_name": "力積電",
     "confidence": "high",
     "max_score": 97,
-    "observations": 177,
+    "observations": 178,
     "distinct_videos": 0,
     "video_ids": [],
     "evidence": [
@@ -1548,7 +1548,7 @@
         "text_similarity": 0.333
       }
     ],
-    "updated_at": "2026-12-27T21:07:50"
+    "updated_at": "2026-12-29T00:49:27"
   },
   "創造力|3443": {
     "confidence": "high",
@@ -15546,5 +15546,60 @@
       }
     ],
     "updated_at": "2026-12-26T20:53:08"
+  },
+  "稱的|4554": {
+    "wrong_keyword": "稱的",
+    "correct_code": "4554",
+    "correct_name": "橙的",
+    "confidence": "high",
+    "max_score": 100,
+    "observations": 1,
+    "distinct_videos": 1,
+    "video_ids": [
+      "0a23af40-0fad-4b6a-8388-d77976848884"
+    ],
+    "evidence": [
+      {
+        "video_id": "0a23af40-0fad-4b6a-8388-d77976848884",
+        "channel": "兆華與股惑仔",
+        "date": "2026-12-28",
+        "title": "EP1254｜晶片出口管制法案會過，川普的無能為力，盤面主流洗牌？AI從半導體、漲價，變成機器人、資安、生技，還有誰？ft.題材獵人 林漢偉",
+        "source": "phonetic-discovery",
+        "score": 100,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance<=1",
+          "phonetic_top1",
+          "stock_context"
+        ],
+        "context": "研究資料翻到 有切不到這一塊 所以他們就是 其實那個報告是做 全球機械人百強 那個一百多頁 對 所以他涵蓋全球的供應鏈 那我覺得台灣可能 不是他們重點研究的產業 所以可能他就沒有把 我們台灣我們常常俗稱的 具備檢出器代表什麼 台灣精銳 職德 都列到裡面去 我覺得反而是有點 可能遺珠之悍 但最好我們講 這一份報告 對核大 對上銀來講 都有加分的效果 上銀 雖然今天一開始 有跌飆升 尾牌也是拉起來 對 那大家會覺得 為什麼核大最近比較強 是因為上銀其實這個越長很多 所以核大是被點名之後 大家發現原來核大也有 還被掌握這樣子 對 就往上拉 才是一個急拉的動作 那我覺得整體上來 代表說整個機械人 我覺"
+      }
+    ],
+    "phonetic_candidates": [
+      {
+        "code": "4554",
+        "name": "橙的",
+        "score": 0.825,
+        "phonetic_similarity": 1.0,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "4123",
+        "name": "晟德",
+        "score": 0.65,
+        "phonetic_similarity": 1.0,
+        "text_similarity": 0.0
+      },
+      {
+        "code": "2641",
+        "name": "正德",
+        "score": 0.557,
+        "phonetic_similarity": 0.857,
+        "text_similarity": 0.0
+      }
+    ],
+    "updated_at": "2026-12-29T01:05:36"
   }
 }
