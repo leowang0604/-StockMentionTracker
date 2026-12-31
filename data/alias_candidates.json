@@ -1503,7 +1503,7 @@
     "correct_name": "力積電",
     "confidence": "high",
     "max_score": 97,
-    "observations": 179,
+    "observations": 180,
     "distinct_videos": 0,
     "video_ids": [],
     "evidence": [
@@ -1548,7 +1548,7 @@
         "text_similarity": 0.333
       }
     ],
-    "updated_at": "2026-12-29T22:28:45"
+    "updated_at": "2026-12-30T23:33:57"
   },
   "創造力|3443": {
     "confidence": "high",
@@ -10435,10 +10435,11 @@
     "correct_name": "榮星",
     "confidence": "high",
     "max_score": 100,
-    "observations": 1,
-    "distinct_videos": 1,
+    "observations": 3,
+    "distinct_videos": 2,
     "video_ids": [
-      "3fdcc477-33fa-465c-8bca-bd8afa18e6fa"
+      "3fdcc477-33fa-465c-8bca-bd8afa18e6fa",
+      "f05a7e40-e38e-4a59-8d80-1ac717161ef9"
     ],
     "evidence": [
       {
@@ -10461,6 +10462,52 @@
         "override_reason": "phonetic_top1_needs_review",
         "original_code": "3037",
         "original_name": "欣興",
+        "phonetic_top_score": 0.663,
+        "phonetic_lead": 0.0,
+        "needs_review": true
+      },
+      {
+        "video_id": "f05a7e40-e38e-4a59-8d80-1ac717161ef9",
+        "channel": "兆華與股惑仔",
+        "date": "2026-12-30",
+        "title": "EP1256｜2027年輝達會被Google超車，ASIC當道？還沒有大漲的純AI股就是電力，年底整理庫存，如何減痛換股？ft.產業隊長 張捷",
+        "source": "full_video_validator",
+        "score": 95,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance<=1",
+          "phonetic_top1"
+        ],
+        "context": "實隊長 只是相互短 然後解決腸痛 也不是我們這是真的孝順 但是我的意思是說 這個問題 我真是覺得大家 真的 趙華問得非常好 因為這個痛點 一定要用專業的來 好 專業的ABC三招 第一個 例如說你手上是星星 本來一千四現在剩四百 你叫我怎麼賣得下去 好 我今天跟隊長工房好了 對 我跟你講 我有看這個達人秀 黃豐凱 是 他說你看投信停損 都被外資接走了 這個外資接一接 我們要long term 長線投資 我們之後就會變贏家 不要像投信那樣斷頭在這裡 你是一直都Hold住就對了 我現在要 來跟隊長工房 我現在要假裝我是投資人 就硬要凹 沒有 我沒有硬凹 但是要跟長線 外資買了 對 外資是買 我今天有",
+        "override_kind": "phonetic",
+        "override_reason": "phonetic_top1_needs_review",
+        "original_code": "3037",
+        "original_name": "欣興",
+        "phonetic_top_score": 0.663,
+        "phonetic_lead": 0.0,
+        "needs_review": true
+      },
+      {
+        "video_id": "f05a7e40-e38e-4a59-8d80-1ac717161ef9",
+        "channel": "兆華與股惑仔",
+        "date": "2026-12-30",
+        "title": "EP1256｜2027年輝達會被Google超車，ASIC當道？還沒有大漲的純AI股就是電力，年底整理庫存，如何減痛換股？ft.產業隊長 張捷",
+        "source": "full_video_validator",
+        "score": 95,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance<=1",
+          "phonetic_top1"
+        ],
+        "context": "實隊長 只是相互短 然後解決腸痛 也不是我們這是真的孝順 但是我的意思是說 這個問題 我真是覺得大家 真的 趙華問得非常好 因為這個痛點 一定要用專業的來 好 專業的ABC三招 第一個 例如說你手上是星星 本來一千四現在剩四百 你叫我怎麼賣得下去 好 我今天跟隊長工房好了 對 我跟你講 我有看這個達人秀 黃豐凱 是 他說你看投信停損 都被外資接走了 這個外資接一接 我們要long term 長線投資 我們之後就會變贏家 不要像投信那樣斷頭在這裡 你是一直都Hold住就對了 我現在要 來跟隊長工房 我現在要假裝我是投資人 就硬要凹 沒有 我沒有硬凹 但是要跟長線 外資買了 對 外資是買 我今天有",
+        "override_kind": "phonetic",
+        "override_reason": "phonetic_top1_needs_review",
+        "original_code": "3661",
+        "original_name": "世芯-KY",
         "phonetic_top_score": 0.663,
         "phonetic_lead": 0.0,
         "needs_review": true
@@ -10489,7 +10536,7 @@
         "text_similarity": 0.5
       }
     ],
-    "updated_at": "2026-10-05T23:29:00"
+    "updated_at": "2026-12-31T00:07:50"
   },
   "經波若微|3163": {
     "wrong_keyword": "經波若微",
@@ -15626,5 +15673,403 @@
       }
     ],
     "updated_at": "2026-12-29T01:05:36"
+  },
+  "家說|6953": {
+    "wrong_keyword": "家說",
+    "correct_code": "6953",
+    "correct_name": "家碩",
+    "confidence": "high",
+    "max_score": 95,
+    "observations": 1,
+    "distinct_videos": 1,
+    "video_ids": [
+      "2b2a1583-1f43-4d9b-8235-1c297be21ea6"
+    ],
+    "evidence": [
+      {
+        "video_id": "2b2a1583-1f43-4d9b-8235-1c297be21ea6",
+        "channel": "股癌",
+        "date": "2026-12-30",
+        "title": "EP727 | 🏈",
+        "source": "phonetic-discovery",
+        "score": 95,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance<=1",
+          "phonetic_top1"
+        ],
+        "context": "有提到 有任何簡單的狀況產生 目前都沒有看到 那其實就連 可能在市場上面 跌得比較重的 被動元件 目前看到的 都還是有漲價的情形產生 反而價格上不去的是 一些像是SSD 這個是已經在過去幾個月 就跟大家說 他的價格可以再往下掉 所以其實是超乎很多人想像 就是有些東西其實還在漲價 但其實他股價漲不動 有些東西 像這些設備廠他們提到 他們的東西都已經被客戶lock in 然後甚至有些人 會已經要到2030區了 然後在未來 他們其實唯一要煩惱的事情 就是如何去挪出更多的產能 而且其實很多事情已經收定金 然後結果竟然還是可以 都一起被當狗殺 那就代表說 這個市場 如果說沒有東西壞掉的話 那他不該是全部"
+      }
+    ],
+    "phonetic_candidates": [
+      {
+        "code": "6953",
+        "name": "家碩",
+        "score": 0.825,
+        "phonetic_similarity": 1.0,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "3189",
+        "name": "景碩",
+        "score": 0.488,
+        "phonetic_similarity": 0.75,
+        "text_similarity": 0.0
+      },
+      {
+        "code": "6491",
+        "name": "晶碩",
+        "score": 0.488,
+        "phonetic_similarity": 0.75,
+        "text_similarity": 0.0
+      }
+    ],
+    "updated_at": "2026-12-30T23:50:44"
+  },
+  "中華治安|7765": {
+    "wrong_keyword": "中華治安",
+    "correct_code": "7765",
+    "correct_name": "中華資安",
+    "confidence": "high",
+    "max_score": 100,
+    "observations": 1,
+    "distinct_videos": 1,
+    "video_ids": [
+      "f0288178-b03b-453c-bca3-b8451b1c6a54"
+    ],
+    "evidence": [
+      {
+        "video_id": "f0288178-b03b-453c-bca3-b8451b1c6a54",
+        "channel": "韭菜畢業班",
+        "date": "2026-12-30",
+        "title": "EP288 | 46萬戶個資外洩，Google模型也被偷！資安股為什麼集體漲停？光通訊漲價是真還是假？",
+        "source": "phonetic-discovery",
+        "score": 100,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance<=1",
+          "phonetic_top1",
+          "stock_context"
+        ],
+        "context": "像是安基資訊 或是說全金軟體 易貨式金層 我不知道金層大有什麼影響 我們之前在聊 台灣大跟金層的一個合併的時候 我們那時候有特別講 就是關於AI接下來要企業化 這一件事情的時候 有特別提到這一家公司 中華治安 如果大家仔細的去研究一下 後面的一個持股背景的話 它其實是中華電信 持股56.68%的一個 算很大的一個控股 那這個控股 其實也象徵一件事 就是說他們現在的籌碼 是相對的集中的 那另外一件事就是 如果你去看中華治安 它的產品線的話 大約接近100% 其實基本上都是跟治安 是有很大的掛勾 像2026年前三季的話 有47%都是來自於 治安的專業服務 中華治安其實也有揭露一件事情 就在前三季的"
+      }
+    ],
+    "phonetic_candidates": [
+      {
+        "code": "7765",
+        "name": "中華資安",
+        "score": 0.863,
+        "phonetic_similarity": 0.923,
+        "text_similarity": 0.75
+      },
+      {
+        "code": "2412",
+        "name": "中華電",
+        "score": 0.725,
+        "phonetic_similarity": 0.846,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "1727",
+        "name": "中華化",
+        "score": 0.675,
+        "phonetic_similarity": 0.769,
+        "text_similarity": 0.5
+      }
+    ],
+    "updated_at": "2026-12-30T23:56:52"
+  },
+  "聯揚|3014": {
+    "wrong_keyword": "聯揚",
+    "correct_code": "3014",
+    "correct_name": "聯陽",
+    "confidence": "high",
+    "max_score": 100,
+    "observations": 1,
+    "distinct_videos": 1,
+    "video_ids": [
+      "f05a7e40-e38e-4a59-8d80-1ac717161ef9"
+    ],
+    "evidence": [
+      {
+        "video_id": "f05a7e40-e38e-4a59-8d80-1ac717161ef9",
+        "channel": "兆華與股惑仔",
+        "date": "2026-12-30",
+        "title": "EP1256｜2027年輝達會被Google超車，ASIC當道？還沒有大漲的純AI股就是電力，年底整理庫存，如何減痛換股？ft.產業隊長 張捷",
+        "source": "full_video_validator",
+        "score": 100,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance<=1",
+          "phonetic_top1",
+          "stock_context"
+        ],
+        "context": "PQC 我以前還在想 COAS都還沒搞懂 你就要PQC 真的 台灣人到底要學多少東西 量子電腦還沒學 PQC又來了 是 但是現在真的講到 PQC又大漲 像我看到一檔IC設計 以前我們當作高質利率股 叫聯揚 就聯揚說他有PQC 樂玉聯揚 對 樂玉聯揚 噴噴噴 好 這個環境 我們要這樣以時俱進 還是我就是 怎麼講 死守 四行倉庫 我會得到勝利 我真心覺得雖然 由鄭子梅來 我真心覺得股貨載的 聽眾很棒 因為照華真的苦迷所苦 你問的問題都是 大家的問題 這個太貴 然後那個太快 然後又不敢追 然後我又忍不下去 今天我們就來給大家 ABC三個步驟 來解決你最大的痛點 你就說 我講我媽媽好了 雖然他應該沒聽",
+        "override_kind": "phonetic",
+        "override_reason": "phonetic_top1_needs_review",
+        "original_code": "3034",
+        "original_name": "聯詠",
+        "phonetic_top_score": 0.825,
+        "phonetic_lead": 0.08099999999999996,
+        "needs_review": true
+      }
+    ],
+    "phonetic_candidates": [
+      {
+        "code": "3014",
+        "name": "聯陽",
+        "score": 0.825,
+        "phonetic_similarity": 1.0,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "3034",
+        "name": "聯詠",
+        "score": 0.744,
+        "phonetic_similarity": 0.875,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "3550",
+        "name": "聯穎",
+        "score": 0.744,
+        "phonetic_similarity": 0.875,
+        "text_similarity": 0.5
+      }
+    ],
+    "updated_at": "2026-12-31T00:07:50"
+  },
+  "華晨|1519": {
+    "wrong_keyword": "華晨",
+    "correct_code": "1519",
+    "correct_name": "華城",
+    "confidence": "high",
+    "max_score": 100,
+    "observations": 1,
+    "distinct_videos": 1,
+    "video_ids": [
+      "f05a7e40-e38e-4a59-8d80-1ac717161ef9"
+    ],
+    "evidence": [
+      {
+        "video_id": "f05a7e40-e38e-4a59-8d80-1ac717161ef9",
+        "channel": "兆華與股惑仔",
+        "date": "2026-12-30",
+        "title": "EP1256｜2027年輝達會被Google超車，ASIC當道？還沒有大漲的純AI股就是電力，年底整理庫存，如何減痛換股？ft.產業隊長 張捷",
+        "source": "full_video_validator",
+        "score": 100,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance<=1",
+          "phonetic_top1",
+          "stock_context"
+        ],
+        "context": "第二季的時候 發生訂單可能有延遲 東西可能兩率 可能有點不夠 毛利率也下滑 有腳電容的問題 對 從第二季他就開始倒楣了 他是最早倒楣的大型圈之股 他也是跟電有關 他現在是不是位階很低 重電這些的 雖然華晨從低點390 漲上來670 也是快五成 可是以他長線的過去高點 在一千塊以上 這個還是非常遠 所以現在回來看電 我覺得是有道理的 你講了兩三年了 股價也從高檔通下來了 那不是應該重新來檢視嗎 其實機器人也是 機器人高點是2025年年初 後來就下來了 現在也是重新再講這個題材 可是更快落地的應該是點 所以非常的認同隊長講 感謝 那要如何 了解隊長講的這些思維 因為我前一陣子常常跟隊長講說 隊長這",
+        "override_kind": "phonetic",
+        "override_reason": "clear_phonetic_winner",
+        "original_code": "1605",
+        "original_name": "華新",
+        "phonetic_top_score": 0.744,
+        "phonetic_lead": 0.19799999999999995
+      }
+    ],
+    "phonetic_candidates": [
+      {
+        "code": "1519",
+        "name": "華城",
+        "score": 0.744,
+        "phonetic_similarity": 0.875,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "1603",
+        "name": "華電",
+        "score": 0.546,
+        "phonetic_similarity": 0.571,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "1605",
+        "name": "華新",
+        "score": 0.546,
+        "phonetic_similarity": 0.571,
+        "text_similarity": 0.5
+      }
+    ],
+    "updated_at": "2026-12-31T00:08:01"
+  },
+  "碩和|3691": {
+    "wrong_keyword": "碩和",
+    "correct_code": "3691",
+    "correct_name": "碩禾",
+    "confidence": "high",
+    "max_score": 100,
+    "observations": 1,
+    "distinct_videos": 1,
+    "video_ids": [
+      "f05a7e40-e38e-4a59-8d80-1ac717161ef9"
+    ],
+    "evidence": [
+      {
+        "video_id": "f05a7e40-e38e-4a59-8d80-1ac717161ef9",
+        "channel": "兆華與股惑仔",
+        "date": "2026-12-30",
+        "title": "EP1256｜2027年輝達會被Google超車，ASIC當道？還沒有大漲的純AI股就是電力，年底整理庫存，如何減痛換股？ft.產業隊長 張捷",
+        "source": "full_video_validator",
+        "score": 100,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance<=1",
+          "phonetic_top1",
+          "stock_context"
+        ],
+        "context": "然太陽能我就更喜歡 因為第一個倒的倒 死的死 寡戰的寡戰 那太陽能我只講三個重點 因為時間的關係 第一個政策力多 中國不補貼了 中國是全世界經濟最捲的 不補貼就是喘一口氣 再來美國補貼在地化 所以你看碩和今天漲停 已經亮兩根漲停了 可是它的美國的這個 加州的這個代工廠 明年還要開一個GIGAWA 今年不到500MGAWA 它產能要開一倍 為什麼 美國在地生產跟補貼 然後它是做模組的 那當然大家也知道 印度甚至一些很多國家 都想要中國以外的 太陽能電池中國加一 所以碩和今年不只虧轉營 甚至有一季度賺到兩三塊 大家去看火力 法人甚至預估到明年有十塊 第二個 營江在德州的產能也要開出來 所以法人基本"
+      }
+    ],
+    "phonetic_candidates": [
+      {
+        "code": "3691",
+        "name": "碩禾",
+        "score": 0.825,
+        "phonetic_similarity": 1.0,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "3617",
+        "name": "碩天",
+        "score": 0.5,
+        "phonetic_similarity": 0.5,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "5016",
+        "name": "松和",
+        "score": 0.5,
+        "phonetic_similarity": 0.5,
+        "text_similarity": 0.5
+      }
+    ],
+    "updated_at": "2026-12-31T00:08:05"
+  },
+  "高麗|8996": {
+    "wrong_keyword": "高麗",
+    "correct_code": "8996",
+    "correct_name": "高力",
+    "confidence": "high",
+    "max_score": 100,
+    "observations": 1,
+    "distinct_videos": 1,
+    "video_ids": [
+      "f05a7e40-e38e-4a59-8d80-1ac717161ef9"
+    ],
+    "evidence": [
+      {
+        "video_id": "f05a7e40-e38e-4a59-8d80-1ac717161ef9",
+        "channel": "兆華與股惑仔",
+        "date": "2026-12-30",
+        "title": "EP1256｜2027年輝達會被Google超車，ASIC當道？還沒有大漲的純AI股就是電力，年底整理庫存，如何減痛換股？ft.產業隊長 張捷",
+        "source": "full_video_validator",
+        "score": 100,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance<=1",
+          "phonetic_top1",
+          "stock_context"
+        ],
+        "context": "上來之後 他們重點是還是要做 把電這件事情搞定 已經有好幾個州 例如說 Amazon 在二害二州跟德州 都有提出說 我們自己要 像馬斯克也有說 我自己要蓋 所謂的氫燃料電池 有可能不論Energy 像高麗 就是我自己很喜歡的股票 700多塊你不買 現在已經有回到三位 但是我覺得 因為最近常常就是跌停漲停 所以像高麗 或者是像 建設這種散熱的龍頭 我自己比較先刪掉 就是說 像雙紅或齊紅 因為畢竟揮打的比重算高 其實建設也有揮打的比重 但是他們有 建設比較有雙化 然後又有這個 防翹曲的問題 跟三片式的問題 籌碼比較集中 但是像高麗就很純 它就是Bloom Energy 還有板式熱膠換氣 這個電是輸"
+      }
+    ],
+    "phonetic_candidates": [
+      {
+        "code": "8996",
+        "name": "高力",
+        "score": 0.825,
+        "phonetic_similarity": 1.0,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "2906",
+        "name": "高林",
+        "score": 0.717,
+        "phonetic_similarity": 0.833,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "5439",
+        "name": "高技",
+        "score": 0.695,
+        "phonetic_similarity": 0.8,
+        "text_similarity": 0.5
+      }
+    ],
+    "updated_at": "2026-12-31T00:08:05"
+  },
+  "建設|2421": {
+    "wrong_keyword": "建設",
+    "correct_code": "2421",
+    "correct_name": "建準",
+    "confidence": "high",
+    "max_score": 100,
+    "observations": 1,
+    "distinct_videos": 1,
+    "video_ids": [
+      "f05a7e40-e38e-4a59-8d80-1ac717161ef9"
+    ],
+    "evidence": [
+      {
+        "video_id": "f05a7e40-e38e-4a59-8d80-1ac717161ef9",
+        "channel": "兆華與股惑仔",
+        "date": "2026-12-30",
+        "title": "EP1256｜2027年輝達會被Google超車，ASIC當道？還沒有大漲的純AI股就是電力，年底整理庫存，如何減痛換股？ft.產業隊長 張捷",
+        "source": "full_video_validator",
+        "score": 100,
+        "reasons": [
+          "known_stock_code",
+          "code_name_match",
+          "original_in_context",
+          "name_distance<=1",
+          "phonetic_top1",
+          "stock_context",
+          "weak_sector_match"
+        ],
+        "context": "像馬斯克也有說 我自己要蓋 所謂的氫燃料電池 有可能不論Energy 像高麗 就是我自己很喜歡的股票 700多塊你不買 現在已經有回到三位 但是我覺得 因為最近常常就是跌停漲停 所以像高麗 或者是像 建設這種散熱的龍頭 我自己比較先刪掉 就是說 像雙紅或齊紅 因為畢竟揮打的比重算高 其實建設也有揮打的比重 但是他們有 建設比較有雙化 然後又有這個 防翹曲的問題 跟三片式的問題 籌碼比較集中 但是像高麗就很純 它就是Bloom Energy 還有板式熱膠換氣 這個電是輸入是瓶頸 像這個滑沉 它也是底部很久 你不要因為一天漲停 就覺得說好像不要追高 你去看那個粥線 它打底打那麼久 然後原本它的題材"
+      }
+    ],
+    "phonetic_candidates": [
+      {
+        "code": "2421",
+        "name": "建準",
+        "score": 0.581,
+        "phonetic_similarity": 0.625,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "2106",
+        "name": "建大",
+        "score": 0.546,
+        "phonetic_similarity": 0.571,
+        "text_similarity": 0.5
+      },
+      {
+        "code": "2506",
+        "name": "太設",
+        "score": 0.546,
+        "phonetic_similarity": 0.571,
+        "text_similarity": 0.5
+      }
+    ],
+    "updated_at": "2026-12-31T00:08:05"
   }
 }
